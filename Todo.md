@@ -1,0 +1,9 @@
+# Shaders
+* BDTFs (eg. dielectric)
+* Choice of shadow types (raytraced/shadow map)
+* Additional glossy distribution functions eg. GGX, Beckmann
+* Solid angle -> filter region calculation for texture lookups
+* Texturable brdf properties (eg. roughness)
+* Point cloud methods:
+** caching illumination, to be read on secondary ray hits rather than shading
+** or older-style reading radiance directly from point cloud
