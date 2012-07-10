@@ -1,9 +1,9 @@
 
 
 
-# Todo
+## Todo
 
-# Shaders
+### Shaders
 * Remove sample precalculation from importance sampled env light
 * BDTFs (eg. dielectric)
 * Choice of shadow types (raytraced/shadow map)
