@@ -1,10 +1,9 @@
 
-
 ## Todo
 
 ### Shaders
 * BDTFs (eg. dielectric)
-* Choice of shadow types (raytraced/shadow map)
+* <s>Choice of shadow types (raytraced/shadow map)</s>
 * Adaptive sampling in integrator
 * QMC/low-discrepancy random number sampling
 * Additional glossy distribution functions eg. GGX, Beckmann
