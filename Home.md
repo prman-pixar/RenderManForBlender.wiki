@@ -1,8 +1,8 @@
-
 ## Todo
 
 ### Shaders
-* BDTFs (eg. dielectric)
+* <s>BDTFs (eg. dielectric)</s>
+* Create glass BSDF, combining BRDF/BTDF
 * <s>Choice of shadow types (raytraced/shadow map)</s>
 * Adaptive sampling in integrator
 * QMC/low-discrepancy random number sampling
@@ -14,3 +14,7 @@
  - or older-style reading radiance directly from point cloud
 * Optimisations:
  - Benchmark/check different methods of sampling, eg. batching vs calling shader methods directly
+
+
+### Addon
+* Catch permission errors, writing to material preview folder
