@@ -2,7 +2,7 @@
 
 ### Shaders
 * <s>BDTFs (eg. dielectric)</s>
-* Create glass BSDF, combining BRDF/BTDF
+* Create glass BSDF, combining BRDF/BTDF -- dependent on coshader support
 * <s>Choice of shadow types (raytraced/shadow map)</s>
 * Adaptive sampling in integrator
 * QMC/low-discrepancy random number sampling
