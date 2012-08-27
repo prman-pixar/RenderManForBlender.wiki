@@ -18,3 +18,5 @@
 
 ### Addon
 * Catch permission errors, writing to material preview folder
+* Point cloud issues on Windows
+http://seliverstoff.blogspot.com.au/2012/08/renderman_25.html
