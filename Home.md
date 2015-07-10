@@ -25,3 +25,6 @@
 * Test all Geometry type
 * Documentation 
 * Tutorials
+* Scene setting presets
+* better UV support
+* txmake options
