@@ -1,5 +1,6 @@
 Welcome to the PRMan-for-Blender wiki!
 
+Before anything else please read the installation.txt and readme files that comes with the zip folder.
 
 If you need help with this plugin go to the renderman forums https://renderman.pixar.com/forum/showthread.php?s=&threadid=28298
 
