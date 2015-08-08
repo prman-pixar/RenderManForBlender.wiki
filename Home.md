@@ -12,17 +12,17 @@
 * Smoke export
 * Motion Blur, Depth of Field, etc
 * Displacement
+* Interactive Rendering
+* OSL support
+* Test all Geometry type
 
 ## Todo
 * Code Cleanup
-* Interactive Rendering
 * Custom display driver for blender (needed for interactive rendering)
 * More pattern nodes
 * Workflow organization
 * Settings cleanup
-* OSL support
 * RIB archive generation
-* Test all Geometry type
 * Documentation 
 * Tutorials
 * Scene setting presets
