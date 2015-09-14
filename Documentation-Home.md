@@ -34,7 +34,7 @@ Standard Blender light types are supported.  Simply translated to the [RenderMan
 * [[Physical Camera|physical_camera]]
 
 # Interactive Rendering
-(explanation of ipr)
+Interactive Rendering is rendering mode that allows instant updates to a render while editing lights, materials.  It performs full lighting and shading calculations in real time to give the actual image one would see from rendering.
 * [[Interactive Features|ipr_features]]
 * [[Using IPR|using_ipr]]
 
