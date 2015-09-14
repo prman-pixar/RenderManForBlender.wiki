@@ -1,7 +1,8 @@
 # Introduction
-(Here will be about what Blender is, what the addon is, etc)
+
 * [[Where to get the addon|get_it]]
 * [[Installing the addon|installation]]
+* [[Issues and support|support]]
 
 # Rendering
 (some rendering background)
