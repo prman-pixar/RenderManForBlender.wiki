@@ -23,6 +23,7 @@ Supporting all the RIS [patterns](https://renderman.pixar.com/resources/current/
 For more information on a specific node please see the [RenderMan documentation](https://renderman.pixar.com/resources/current/RenderMan/risOverview.html) or mouse over a parameter on a node for the tooltips.
 
 # Lamps
+Standard Blender light types are supported.  Simply translated to the [RenderMan equivalent](https://renderman.pixar.com/resources/current/RenderMan/risLights.html)
 * [[Adding a light|adding_lights]]
 * [[Light Types|light_types]]
 * [[Light Shaders|light_shaders]]
