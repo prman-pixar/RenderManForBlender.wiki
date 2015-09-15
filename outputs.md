@@ -25,10 +25,10 @@
 ##Render Layers##
 
 ###Passes###
-<b>Combined</b>, an automatically composited (beauty pass) image.<br>
-<b>Z</b>, depth value of filtered sample(s).<br>
-<b>Normal</b>, direction of normal (as seen through camera).<br>
-<b>Vector</b>, direction and speed of motion. (?)<br>
+<b>Combined</b>, an automatically composited image.<br>
+<b>Z</b>, depth values.<br>
+<b>Normal</b>, directions of normal (as seen through camera).<br>
+<b>Vector</b>, directions and speed of motion. (?)<br>
 <b>UV</b>, values from UV-coordinates. (?)<br>
 <b>Object Index</b>, values specified in Properties > Object > Relations > Pass Index. (?)<br>
 <b>Diffuse Direct</b><br>
