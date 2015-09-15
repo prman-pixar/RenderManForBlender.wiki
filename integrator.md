@@ -9,8 +9,8 @@
 
 # Quick Overview
 <b>Visualizer</b><br>
-Strengths:</i> <br>
-Weaknesses:</i> <br> 
+<i>Strengths:</i> <br>
+<i>Weaknesses:</i> <br> 
 ...
 
 <b>VCM</b><br>
