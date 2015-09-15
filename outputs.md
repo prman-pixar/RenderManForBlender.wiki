@@ -12,7 +12,8 @@
 <i>OpenEXR</i><br>
 ...<br>
 
-<b>Display Image</b><br>
+<b>Display Image</b><br><br>
+
 <i>Examples</i><br>
 $OUT/images/{scene}_####.{file_type}<br>
 ...<br>
