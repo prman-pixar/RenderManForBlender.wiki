@@ -1,7 +1,8 @@
 #General Setup Steps#
 ##[Install Blender](http://www.blender.org/manual/getting_started/installing_blender/index.html)##
-if you haven't already
-##[Download and Install RenderMan](http://rendermansite.pixar.com/view/get-renderman)## At a minimum you need to install RenderMan Pro Server.  For the full experience and to use the Interactive Renderer, select "Show all packages" when installing and install any version of RenderMan Studio (even if you don't have Autodesk's Maya).  If you choose to *not* install RenderMan to the default location you will have to follow an additional step below, thus, it is recommended to install to the defaults.  
+If you haven't already
+##[Download and Install RenderMan](http://rendermansite.pixar.com/view/get-renderman)## 
+At a minimum you need to install RenderMan Pro Server.  For the full experience and to use the Interactive Renderer, select "Show all packages" when installing and install any version of RenderMan Studio (even if you don't have Autodesk's Maya).  If you choose to *not* install RenderMan to the default location you will have to follow an additional step below, thus, it is recommended to install to the defaults.  
 ##Download this addon and install following the steps below.##  
 
 ###Unzip and install the addon folder###
