@@ -28,7 +28,7 @@
 <b>Z</b>, depth values.<br>
 <b>Normal</b>, directions (as seen through camera) stored as color values.<br>
 <b>Vector</b>, direction and speed of geometry (?).<br>
-<b>UV</b><br>, values according to UV-coordinates.<br>
+<b>UV</b>, values from UV-coordinates.<br>
 <b>Object Index</b>, values specified in Properties > Object > Relations > Pass Index<br>
 <b>Diffuse Direct</b><br>
 <b>Diffuse Indirect</b><br>
