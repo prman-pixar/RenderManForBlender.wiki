@@ -24,7 +24,7 @@
 <i>Recommendation:</i> Set OUT (Output Root) to "//../" and place blender files in a subfolder called blend to automatically set each project relative to current blender file. 
 
 <b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized feature used to selectively and brutally reduce noise in a rendered image.<br>
-<i>Recommendation:</i> Use with a high enough amount of samples to avoid artifacts.<br>
+<i>Recommendation:</i> Use with a fairly high enough amount of samples to avoid artifacts.<br>
 
 <br><br><br>
 
