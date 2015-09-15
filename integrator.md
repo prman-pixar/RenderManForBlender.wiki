@@ -1,6 +1,4 @@
-<h2>Integrators<h2>
-
-<b>Overview</b>
+<b>Available Integrators</b>
 * Visualizer
 * VCM
 * ValidateBxdf
@@ -8,4 +6,3 @@
 * DirectLighting
 * Default
 * DebugShadingContext
-
