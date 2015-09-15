@@ -1,4 +1,4 @@
-<b>What is an integrator?</b><br>
+###What is an integrator?###
 ...
 
 <b>Available Integrators</b>
