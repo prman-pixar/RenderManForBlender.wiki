@@ -61,5 +61,5 @@
 <br>
 
 ####Advanced####
-<b>LPE Group</b><br>
-<b>LPE Light Group</b><br>
+<b>LPE Group</b> <i>(String)</i><br>
+<b>LPE Light Group</b> <i>(String)</i><br>
