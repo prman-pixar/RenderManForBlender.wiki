@@ -34,5 +34,43 @@
 ##Render Layers##
 
 ###Passes###
+<i>Combined</i><br>
+<i>Z</i><br>
+<i>Normal</i><br>
+<i>Vector</i><br>
+<i>UV</i><br>
+<i>Object Index</i><br>
+<i>Diffuse Direct</i><br>
+<i>Diffuse Indirect</i><br>
+<i>Diffuse Albedo</i><br>
+<i>Specular Direct</i><br>
+<i>Specular Indirect</i><br>
+<i>Subsurface</i><br>
+<i>Refraction</i><br>
+<i>Emission</i><br>
 
 ###Arbitrary Output Variables (AOVs)###
+<b>Add AOV list</b><br>
+<br>
+
+<b>Channel Name</b><br>
+<b>Channel Type</b><br>
+<i>Refraction</i><br>
+<i>Subsurface</i><br>
+<i>Indirectspecular</i><br>
+<i>Specular</i><br>
+<i>Indirectdiffuse</i><br>
+<i>Diffuse</i><br>
+<i>Reflection</i><br>
+<i>Shadows</i><br>
+<i>Caustics</i><br>
+<i>Custom</i><br>
+
+<br>
+<b>LPE String</b><br>
+<b>LPE String</b><br>
+<br>
+
+<b>Advanced</b><br>
+<b>LPE Group</b><br>
+<b>LPE Light Group</b><br>
