@@ -1,4 +1,4 @@
-*Pixel Variance*<br>
+<b>Pixel Variance</b><br>
 
 *Min Samples*<br>
 
