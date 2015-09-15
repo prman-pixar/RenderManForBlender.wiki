@@ -2,7 +2,7 @@
 * <i>It</i>
 * <i>Files</i>
 * <i>Passes</i>
-* <i>Arbitrary Output Variables</i> (AOVs) 
+* <i>AOVs</i>
 
 <br><br>
 
@@ -41,7 +41,8 @@
 
 <br><br>
 
-###Arbitrary Output Variables (AOVs)###
+###AOVs###
+<i>AOVs</i>, Arbitrary Output Variables.
 <b>AOVs</b> <i>Plus</i>, used to add a channel. <i>Minus</i>, used to remove selected channel.<br>
 <b>Channel Name</b>, used to arbitrarily label a channel.<br>
 <br>
