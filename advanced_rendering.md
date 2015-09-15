@@ -7,7 +7,8 @@
 <i>Size X</i><br>
 <i>Size Y</i><br>
 
-<b>Enable/disable Light Localized Sampling</b><br>
+<b>Light Localized Sampling</b><br>
+<i>Enable/disable</i><br>
 
 <b>Bucket Order</b><br>
 <i>Random</i><br>
