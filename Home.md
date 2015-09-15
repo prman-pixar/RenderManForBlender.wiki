@@ -3,4 +3,4 @@
 Here you will find:
 * [[Documentation|Documentation Home]]
 * [[Tutorials|tutorials]]
-* [[List of features and coming features.|todo]]
+* [[Available and planned features.|todo]]
