@@ -17,7 +17,7 @@
 <br><br><b>Display Image</b><br>
 <i>Example:</i> "$OUT/images/{scene}_####.{file_type}"<br>
 
-<br><b>Denoise Post-Process</b><br>
+<b>Denoise Post-Process</b><br>
 <i>Enable/disable</i><br>
 
 <br><br>
