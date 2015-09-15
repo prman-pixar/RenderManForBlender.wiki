@@ -23,7 +23,7 @@
 <b>Display Image</b> <i>example:</i> "$OUT/images/{scene}_####.{file_type}"<br>, where $OUT is set in the Add-on Preferences (Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences). <br>
 <i>Recommendation:</i> Set OUT (Output Root) to "//../" and place blender files in a subfolder called blend to automatically set each project relative to current blender file. 
 
-<b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized feature used to brutally reduce noise in a rendered image. 
+<b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized feature used to selectively and brutally reduce noise in a rendered image.<br>
 <i>Recommendation:</i> Use with a high enough amount of samples to avoid artifacts.<br>
 
 <br><br><br>
