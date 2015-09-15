@@ -11,7 +11,7 @@
 <b>Display Driver</b><br>
 <i>It,</i> a specialized viewing software.<br>
 <i>PNG</i>, a web-format.<br>
-<i>Tiff</i>, a standard image format.<br>
+<i>TIFF</i>, a standard image format.<br>
 <i>OpenEXR,</i> an image format that supports High Dynamic Range values.<br>
 
 <br><br><b>Display Image</b><br>
