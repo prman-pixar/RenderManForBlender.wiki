@@ -4,6 +4,7 @@
 * Download this addon and install following the steps below.  
 
 **Unzip and install the addon folder**
+
 Option 1:  
 If the file is still zipped, unzip the PRMan-for-Blender-master.zip file. 
 Take the PRMan-for-Blender-master folder and move it to the Addons folder for Blender.  To find this folder go to your Blender installation and navigate to the following area: Blender/2.75/scripts/addons
