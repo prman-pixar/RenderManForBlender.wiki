@@ -1,5 +1,5 @@
 ###What is sampling?###
-<i>Images are precisely painted by a computer program based on numbers. To know what color to draw for each pixel the program needs to perform many calculations and then estimate the final color for that single pixel. The precision in the result is determined by the amount of samples, or computations, performed.</i>
+<i>Images are precisely painted by a computer program based on numbers. To know what color to draw for each pixel the program needs to perform many calculations and then estimate the final color for that single pixel. The precision in the result is determined by the amount of samples, or computations, performed.</i> (Lightyear)
 
 
 ###Properties > Render > Sampling###
