@@ -21,6 +21,4 @@ Open Blender and go to the user preferences screen.  Under the 'addons' tab sele
 
 
 **For OSX:**  
-1. Unzip PRMan-for-Blender-master and copy the entire folder to "/Applications/Blender/2.75/blender.app/Contents/Resources/2.75/scripts/addons/PRMan-for-Blender-master". Adjust if you use another folder. 
-2. Activate the plugin using Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine. 
-3. Optionally Save User Settings. 
+Unzip PRMan-for-Blender-master and copy the entire folder to "/Applications/Blender/2.75/blender.app/Contents/Resources/2.75/scripts/addons/PRMan-for-Blender-master". Adjust if you use another folder. Activate the plugin using Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine. Optionally click on Save User Settings. 
