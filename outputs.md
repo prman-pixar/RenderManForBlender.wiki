@@ -42,8 +42,7 @@
 <br><br>
 
 ###AOVs###
-<i>AOVs</i>, Arbitrary Output Variables.
-<b>AOVs</b> <i>Plus</i>, used to add a channel. <i>Minus</i>, used to remove selected channel.<br>
+<b>AOVs</b> (Arbitrary Output Variables) <i>Plus</i>, used to add a channel. <i>Minus</i>, used to remove selected channel.<br>
 <b>Channel Name</b>, used to arbitrarily label a channel.<br>
 <br>
 <b>Channel Type</b><br>
