@@ -1,3 +1,8 @@
+###What is motion blur?###
+<i>...</i>
+
+<br><br>
+
 <b>Motion Blur</b><br>
 <i>Enable/Disable</i><br>
 ...
