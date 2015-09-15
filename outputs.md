@@ -5,8 +5,9 @@
 <i>OpenEXR</i><br>
 
 <b>Display Image:</b><br>
-<i>Example:</i><br>
+<i>Examples:</i><br>
 $OUT/images/{scene}_####.{file_type}<br>
+...
 
 <b>Enable/disable Denoise Post-Process</b><br>
 ...
