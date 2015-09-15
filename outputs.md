@@ -8,15 +8,6 @@
 
 ##Output##
 
-
-###Display Driver###
-
-####It####
-####PNG####
-####Tiff####
-####OpenEXR####
-
-
 <b>Display Driver</b><br>
 
 <i>It</i>...<br>
