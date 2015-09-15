@@ -23,7 +23,7 @@
 <i>Export RIB and Render</i><br>
 
 <b>RIB Output Path</b><br>
-<i>Example</i><br> //../rib/Scene_####.rib
+<i>Example:</i> "//../rib/Scene_####.rib"
 
 <b>Output Stats</b><br>
 
