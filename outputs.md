@@ -11,7 +11,7 @@
 <b>Display Driver</b><br>
 <i>It,</i> a specialized viewing software.<br>
 <i>PNG</i>, a web-format.<br>
-<i>TIFF</i>, a standard image format.<br>
+<i>TIFF</i>, a standard image data container (format).<br>
 <i>OpenEXR,</i> an image format that supports High Dynamic Range values.<br>
 
 <b>Display Image</b> <i>example:</i> "$OUT/images/{scene}_####.{file_type}"<br>, where $OUT is set in the Add-on Preferences (Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences). <br>
