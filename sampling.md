@@ -1,10 +1,9 @@
-Pixel Variance
+*Pixel Variance*<br>
 
-Min Samples
+*Min Samples*<br>
 
-Max Samples
+*Max Samples*<br>
 
-Specular Depth
+*Specular Depth*<br>
 
-Diffuse Depth
-
+*Diffuse Depth*<br>
