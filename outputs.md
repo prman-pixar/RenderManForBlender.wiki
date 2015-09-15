@@ -26,8 +26,8 @@
 $OUT/images/{scene}_####.{file_type}<br>
 ...<br>
 
-<br><b>Enable/disable Denoise Post-Process</b><br>
-...<br>
+<br><b>Denoise Post-Process</b><br>
+<i>Enable/disable</i><br>
 
 
 
