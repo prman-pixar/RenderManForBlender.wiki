@@ -1,7 +1,8 @@
 <b>Available Outputs</b>
 * <i>It</i> (specialized viewing software)
 * <i>Files</i> (PNG, TIFF, OpenEXR) 
-* <i>Passes</i> and <i>Arbitrary Output Variables</i> (AOVs) 
+* <i>Passes</i>
+* <i>Arbitrary Output Variables</i> (AOVs) 
 
 
 ##Output##
