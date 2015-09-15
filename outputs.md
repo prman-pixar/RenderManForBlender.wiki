@@ -28,7 +28,7 @@
 <b>Combined</b>, an automatically composited (beauty pass) image.<br>
 <b>Z</b>, depth value of filtered sample(s).<br>
 <b>Normal</b>, direction (as seen through camera) stored as color.<br>
-<b>Vector</b>, direction and speed of motion (?).<br>
+<b>Vector</b>, direction and speed of motion. (?)<br>
 <b>UV</b>, values from UV-coordinates. (?)<br>
 <b>Object Index</b>, values specified in Properties > Object > Relations > Pass Index. (?)<br>
 <b>Diffuse Direct</b><br>
