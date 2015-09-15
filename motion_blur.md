@@ -5,7 +5,7 @@
 <br><br>
 
 <b>Motion Blur</b>, <i>enable/disable</i><br>
-<b>Motion Segments</b>, amount of motion samples taken during shutter open time.<br>
+<b>Motion Segments</b>, amount of additional motion samples taken during shutter open time.<br>
 <b>Shutter Open</b>, example 0.25.<br>
 <b>Shutter Close</b>, example 0.75.<br>
 <b>Shutter Open Speed</b>, traditional film is crisp.<br>
