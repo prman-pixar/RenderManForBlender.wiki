@@ -10,7 +10,7 @@
 
 <b>Display Driver</b><br>
 <i>It,</i> a specialized viewing software.<br>
-<i>PNG</i>, an image format with web-support.<br>
+<i>PNG</i>, an image format with web-support and high (lossless) compression.<br>
 <i>TIFF</i>, a standard image data container (format).<br>
 <i>OpenEXR,</i> an image format that supports High Dynamic Range values.<br>
 
