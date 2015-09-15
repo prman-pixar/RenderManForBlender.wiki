@@ -7,7 +7,7 @@
 * <i>Passes</i>
 * <i>AOVs</i>
 
-<br><br>
+<br><br><br>
 
 ###Properties > Render > Output###
 
@@ -25,7 +25,7 @@
 
 <b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized feature used to reduce noise in a rendered image.<br>
 
-<br><br>
+<br><br><br>
 
 ###Properties > Render Layers###
 
