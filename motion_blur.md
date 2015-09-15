@@ -6,7 +6,7 @@
 
 <b>Motion Blur</b>, <i>enable/disable</i><br>
 <b>Motion Segments</b>, amount of additional motion samples taken during shutter open time.<br>
-<b>Shutter Open</b>, example 0.25.<br>
-<b>Shutter Close</b>, example 0.75.<br>
-<b>Shutter Open Speed</b>, traditional film is crisp.<br>
-<b>Shutter Close Speed</b>, a classic film is instant.<br>
+<b>Shutter Open</b>, shutter close time for a frame's duration.<br>
+<b>Shutter Close</b>, shutter close time in a frame's duration.<br>
+<b>Shutter Open Speed</b>, efficiency of opening shutter (fading).<br>
+<b>Shutter Close Speed</b>, efficiency of closing shutter (fading).<br>
