@@ -24,7 +24,7 @@
 ##Render Layers##
 
 ###Passes###
-<i>Combined</i><br>
+<i>Combined</i><br>, an automatically composited image (beauty).
 <i>Z</i><br>
 <i>Normal</i><br>
 <i>Vector</i><br>
