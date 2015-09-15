@@ -14,7 +14,7 @@
 <i>TIFF</i>, a standard image format.<br>
 <i>OpenEXR,</i> an image format that supports High Dynamic Range values.<br>
 
-<br><b>Display Image</b><br>
+<b>Display Image</b><br>
 <i>Example:</i> "$OUT/images/{scene}_####.{file_type}"<br>
 
 <b>Denoise Post-Process</b><br>
