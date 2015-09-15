@@ -26,6 +26,8 @@ Unzip PRMan-for-Blender-master and copy the entire folder to match the following
 (please adjust if you installed Blender differently) "/Applications/Blender/2.75/blender.app/Contents/Resources/2.75/scripts/addons/PRMan-for-Blender-master".  
 Note: Right-click on the "blender" program and choose show package contents.
 
-Activate the plugin using Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine. 
+Activate the plugin with the checkbox. It is found at "Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine". 
 
 Optionally click on Save User Settings. 
+
+Switch render engine using the Info Editor bar. 
