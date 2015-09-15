@@ -33,4 +33,4 @@
 
 <b>Cache RIB Generation</b><br>
 
-<b>Render Threads</b><br>
+<b>Rendering Threads</b><br>
