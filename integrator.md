@@ -9,29 +9,28 @@
 
 # Quick Overview
 <b>Visualizer</b><br>
-Strengths: <br>
-Weaknesses: 
+Strengths:</i> <br>
+Weaknesses:</i> <br> 
 ...
 
-
 <b>VCM</b><br>
-Strengths: <br>
-Weaknesses: 
+<i>Strengths:</i> <br>
+<i>Weaknesses:</i> <br>
 ...
 
 <b>ValidateBxdf</b><br>
-Strengths: <br>
-Weaknesses: 
+<i>Strengths:</i> <br>
+<i>Weaknesses:</i> <br>
 ...
 
 <b>PathTracer</b><br>
-Strengths: <br>
-Weaknesses: 
+<i>Strengths:</i> <br>
+<i>Weaknesses:</i> <br> 
 ...
 
 <b>DirectLighting</b><br>
-Strengths: <br>
-Weaknesses: 
+<i>Strengths:</i> <br>
+<i>Weaknesses:</i> <br>
 ...
 
 <b>Default</b><br>
@@ -39,6 +38,6 @@ See ...
 ...
 
 <b>DebugShadingContext</b><br>
-Strengths: <br>
-Weaknesses: 
+<i>Strengths:</i> <br>
+<i>Weaknesses:</i> <br>
 ...
