@@ -1,6 +1,6 @@
 <b>Available Outputs</b>
-* <i>It</i> (specialized viewing software)
-* <i>Files</i> (PNG, TIFF, OpenEXR) 
+* <i>It</i>
+* <i>Files</i>
 * <i>Passes</i>
 * <i>Arbitrary Output Variables</i> (AOVs) 
 
@@ -9,8 +9,7 @@
 ##Output##
 
 <b>Display Driver</b><br>
-
-<i>It</i>...<br>
+<i>It,</i>a specialized viewing software.<br>
 <i>PNG</i>...<br>
 <i>Tiff</i>...<br>
 <i>OpenEXR</i>...<br>
