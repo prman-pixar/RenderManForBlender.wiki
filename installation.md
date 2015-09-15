@@ -9,7 +9,7 @@ At a minimum you need to install RenderMan Pro Server.  For the full experience 
  
 ##Download this addon and install following the steps below
 
-###Unzip and install the addon folder###
+1    Unzip and install the addon folder
 
 Option 1:  
 If the file is still zipped, unzip the PRMan-for-Blender-master.zip file. 
@@ -19,7 +19,7 @@ For more options of places to install the addon follow [these instructions](http
 Option 2:  
 Open Blender and go to the user preferences screen.  Under the 'addons' tab select 'install from file' and locate the zipped "PRMan-for-Blender-master" folder.  Double click on the zipped folder and the addon will install.  
 
-###Enable the addon###
+2   Enable the addon
 Activate the plugin with the checkbox under Add-ons. It is found at "Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine". 
 
 Optionally click on (User Preferences) Save User Settings. This will activate the addon next time you start Blender as well.
