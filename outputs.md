@@ -9,7 +9,7 @@
 
 <br><br>
 
-##Output##
+###Properties > Render > Output###
 
 ####Display Driver####
 <b>It,</b> a specialized viewing software.<br>
