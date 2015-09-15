@@ -1,4 +1,4 @@
-<b>Pixel Variance</b><br>, a tolerance value used to determine when to automatically calculate additional samples. A lower value may reduce noise at the cost of more sample counts.<br> (?)
+<b>Pixel Variance</b>, a tolerance value used to determine when to automatically calculate additional samples. A lower value may reduce noise at the cost of more sample counts. (?)<br>
 <b>Min Samples</b>, used to set a required minimal level of samples for pixels.<br>
 <b>Max Samples</b>, used to limit the maximum amount of samples for pixels.<br>
 <b>Specular Depth</b>, used to limit specular light-ray bounces.<br> 
