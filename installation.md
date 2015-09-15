@@ -7,6 +7,8 @@ Take the PRMan-for-Blender-master folder and move it to the Addons folder for Bl
 Option 2:  
 Open Blender and go to the user preferences screen.  Under the 'addons' tab select 'install from file' and locate the zipped "PRMan-for-Blender-master" folder.  Double click on the zipped folder and the addon will install.  
 
+
+
 **For Linux:** 
 
 Option 1:  
@@ -15,3 +17,8 @@ Take the PRMan-for-Blender-master folder and move it to the Addons folder for Bl
 
 Option 2:  
 Open Blender and go to the user preferences screen.  Under the 'addons' tab select 'install from file' and locate the zipped "PRMan-for-Blender-master" folder.  Double click on the zipped folder and the addon will install.  
+
+
+
+**For OSX:**  
+Unzip PRMan-for-Blender-master and copy the entire folder to "/Applications/Blender/2.75/blender.app/Contents/Resources/2.75/scripts/addons/PRMan-for-Blender-master". Activate the plugin using Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine. Optionally Save User Settings. 
