@@ -3,6 +3,8 @@
 
 <br><br>
 
+
+###Properties > Render > Motion Blur###
 <b>Motion Blur</b>, <i>enable/disable</i><br>
 <b>Motion Segments</b>, amount of additional motion samples taken during shutter open time.<br>
 <b>Shutter Open</b>, shutter close time for a frame's duration.<br>
