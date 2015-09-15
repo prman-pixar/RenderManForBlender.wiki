@@ -1,5 +1,5 @@
 ###What is sampling?###
-<i>In computer graphics images are precisely painted by a computer program based on numbers. To know what color to draw for each pixel the program needs to perform many calculations and then estimate the final color for that single pixel. The precision in the result is determined by the amount of samples, or computations, performed.</i> (Lightyear)
+<i>In computer graphics images are precisely painted by a computer program based on numbers. To know what color to draw for each pixel the program needs to perform many calculations and then estimate the final color for that single pixel. The precision in the result is determined by the amount of meaningful computations performed which is also called taking samples.</i> (Lightyear)
 
 <br><br>
 
