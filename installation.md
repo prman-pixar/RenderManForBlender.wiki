@@ -30,4 +30,4 @@ Activate the plugin with the checkbox. It is found at "Blender > Info Editor > F
 
 Optionally click on Save User Settings. 
 
-Switch render engine using the Info Editor bar. 
+Switch render engine to PRMan Render using the Info Editor bar. 
