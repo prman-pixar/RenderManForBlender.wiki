@@ -1,6 +1,8 @@
 ###What is sampling?###
 <i>Images are precisely painted by a computer program based on numbers. To know what color to draw for each pixel the program needs to perform many calculations and then estimate the final color for that single pixel. The precision in the result is determined by the amount of samples, or computations, performed.</i> (Lightyear)
 
+<br><br>
+
 
 ###Properties > Render > Sampling###
 <b>Pixel Variance</b>, a tolerance value used to determine when to automatically calculate additional samples. A lower value may reduce noise at the cost of more samples. (?)<br>
