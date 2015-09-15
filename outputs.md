@@ -15,7 +15,7 @@
 <i>OpenEXR,</i> an image format that supports High Dynamic Range values.<br>
 
 <b>Display Image</b> <i>example:</i> "$OUT/images/{scene}_####.{file_type}"<br>, where $OUT is set in the Add-on Preferences (Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences). <br>
-<i>Recommendation:</i> Set OUT (Output Root) to "//../" and place blender files in a subfolder to automatically set each project relative to current blender file. 
+<i>Recommendation:</i> Set OUT (Output Root) to "//../" and place blender files in a subfolder (blend) to automatically set each project relative to current blender file. 
 
 <b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized feature used to reduce noise in a rendered image.<br>
 
