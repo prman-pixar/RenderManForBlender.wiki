@@ -17,7 +17,7 @@
 <b>Display Image</b><br>
 <i>Example:</i> "$OUT/images/{scene}_####.{file_type}"<br>
 
-<b>Denoise Post-Process</b> <i>(Enable/disable)</i>, a specialized post-process feature used to reduce noise in a rendered image.<br>
+<b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized post-process feature used to reduce noise in a rendered image.<br>
 
 <br><br>
 
