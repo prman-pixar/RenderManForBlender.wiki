@@ -1,4 +1,4 @@
-**For Windows:**  
+**For Windows**  
 
 Option 1:  
 If the file is still zipped, unzip it using the Windows ZIP utility (right click on the file and select 'extract all...")  
@@ -9,7 +9,7 @@ Open Blender and go to the user preferences screen.  Under the 'addons' tab sele
 
 
 
-**For Linux:** 
+**For Linux** 
 
 Option 1:  
 If the file is still zipped, unzip it by right clicking on the folder and select 'Extract Here' from the options.  
@@ -20,10 +20,14 @@ Open Blender and go to the user preferences screen.  Under the 'addons' tab sele
 
 
 
-**For OSX:**  
+**For OSX**  
 
 Unzip PRMan-for-Blender-master and copy the entire folder to match the following path:
 (please adjust if you installed Blender differently) "/Applications/Blender/2.75/blender.app/Contents/Resources/2.75/scripts/addons/PRMan-for-Blender-master". To navigate beyond the blender program right-click on "blender" program and choose show package contents.
+
+
+
+**Additional Steps for All Systems**  
 
 Activate the plugin with the checkbox under Add-ons. It is found at "Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine". 
 
