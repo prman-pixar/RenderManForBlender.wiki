@@ -14,8 +14,7 @@
 <i>TIFF</i>, a standard image format.<br>
 <i>OpenEXR,</i> an image format that supports High Dynamic Range values.<br>
 
-<b>Display Image</b><br>
-<i>Example:</i> "$OUT/images/{scene}_####.{file_type}"<br>
+<b>Display Image</b> <i>example:</i> "$OUT/images/{scene}_####.{file_type}"<br>
 
 <b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized feature used to reduce noise in a rendered image.<br>
 
