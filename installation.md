@@ -23,7 +23,7 @@ Open Blender and go to the user preferences screen.  Under the 'addons' tab sele
 **For OSX**  
 
 Unzip PRMan-for-Blender-master and copy the entire folder to match the following path:
-(please adjust if you installed Blender differently) "/Applications/Blender/2.75/blender.app/Contents/Resources/2.75/scripts/addons/PRMan-for-Blender-master". To navigate beyond the blender program right-click on "blender" program and choose show package contents.
+(please adjust if you installed Blender differently) "/Applications/Blender/2.75/blender.app/Contents/Resources/2.75/scripts/addons/PRMan-for-Blender-master". To navigate beyond the Blender program right-click on "blender" program and choose show package contents.
 
 
 
