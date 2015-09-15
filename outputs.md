@@ -25,11 +25,11 @@
 
 ###Passes###
 <i>Combined</i>, an automatically composited image (beauty).<br>
-<i>Z</i><br>
-<i>Normal</i><br>
-<i>Vector</i><br>
+<i>Z</i>, depth values.<br>
+<i>Normal</i>, directions (as seen through camera) stored as color values.<br>
+<i>Vector</i>, direction and speed of geometry (?).<br>
 <i>UV</i><br>
-<i>Object Index</i><br>
+<i>Object Index</i>, values specified in Properties > Object > Relations > Pass Index<br>
 <i>Diffuse Direct</i><br>
 <i>Diffuse Indirect</i><br>
 <i>Diffuse Albedo</i><br>
