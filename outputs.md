@@ -4,7 +4,7 @@
 * Passes and Arbitrary Output Values (AOV) 
 
 
-##Render > Output##
+##Output##
 
 <b>Display Driver</b><br>
 
