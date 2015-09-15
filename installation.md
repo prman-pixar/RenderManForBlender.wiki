@@ -3,41 +3,25 @@
 * [Download and Install RenderMan](http://rendermansite.pixar.com/view/get-renderman) At a minimum you need to install RenderMan Pro Server.  For the full experience and to use the Interactive Renderer, select "Show all packages" when installing and install any version of RenderMan Studio (even if you don't have Autodesk's Maya).  If you choose to *not* install RenderMan to the default location you will have to follow an additional step below, thus, it is recommended to install to the defaults.  
 * Download this addon and install following the steps below.  
 
-**For Windows**  
-
+**Unzip and install the addon folder**
 Option 1:  
-If the file is still zipped, unzip it using the Windows ZIP utility (right click on the file and select 'extract all...")  
+If the file is still zipped, unzip the PRMan-for-Blender-master.zip file. 
 Take the PRMan-for-Blender-master folder and move it to the Addons folder for Blender.  To find this folder go to your Blender installation and navigate to the following area: Blender/2.75/scripts/addons
+For more options of places to install the addon follow [these instructions](http://www.blender.org/manual/getting_started/installing_blender/directorylayout.html)
 
 Option 2:  
 Open Blender and go to the user preferences screen.  Under the 'addons' tab select 'install from file' and locate the zipped "PRMan-for-Blender-master" folder.  Double click on the zipped folder and the addon will install.  
 
-
-
-**For Linux** 
-
-Option 1:  
-If the file is still zipped, unzip it by right clicking on the folder and select 'Extract Here' from the options.  
-Take the PRMan-for-Blender-master folder and move it to the Addons folder for Blender.  To find this folder go to your Blender installation and navigate to the following area: Blender/2.75/scripts/addons
-
-Option 2:  
-Open Blender and go to the user preferences screen.  Under the 'addons' tab select 'install from file' and locate the zipped "PRMan-for-Blender-master" folder.  Double click on the zipped folder and the addon will install.  
-
-
-
-**For OSX**  
-
-Unzip PRMan-for-Blender-master and copy the entire folder to match the following path:
-(please adjust if you installed Blender differently) "/Applications/Blender/2.75/blender.app/Contents/Resources/2.75/scripts/addons/PRMan-for-Blender-master". To navigate beyond the Blender program right-click on "blender" program and choose show package contents.
-
-
-
-**Additional Steps for All Systems**  
-
+**Enable the addon**
 Activate the plugin with the checkbox under Add-ons. It is found at "Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine". 
 
-Optionally click on (User Preferences) Save User Settings. 
+Optionally click on (User Preferences) Save User Settings. This will activate the addon next time you start Blender as well.
 
+**Switch Renderer in blender**
 Switch render engine to PRMan Render using the Info Editor bar. 
 
-Optionally click on Info Editor > File > Save Startup File.
+Optionally click on Info Editor > File > Save Startup File.  This will save PRMan as the renderer when starting Blender.
+
+**Advanced Setup**
+*As a note, this is ONLY needed if Pixar's RenderMan Pro Server was installed to a non-default location*
+The PRMan for Blender addon automatically finds the latest version of RenderMan Pro Server and sets itself up to use that.  However, if you installed RenderMan Pro Server to a non-default directory or want to use a specific version (not just the latest installed) you need an additional step.  Simply set the RMANTREE environment variable to point at the director where RenderMan Pro Server is set.  Instructions for setting environment variables for RenderMan are [here](https://renderman.pixar.com/resources/current/RenderMan/install.html). 
