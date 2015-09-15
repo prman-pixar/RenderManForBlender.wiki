@@ -1,4 +1,4 @@
-###Sampling###
+###What is sampling?###
 Images are precisely painted by a computer program based on numbers. 
 
 <b>Pixel Variance</b>, a tolerance value used to determine when to automatically calculate additional samples. A lower value may reduce noise at the cost of more samples. (?)<br>
