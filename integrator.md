@@ -1,3 +1,6 @@
+<b>What is an integrator?</b><br>
+...
+
 <b>Available Integrators</b>
 * Visualizer
 * VCM
