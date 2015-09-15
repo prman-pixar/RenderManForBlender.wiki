@@ -13,6 +13,7 @@
 <b>PNG</b>, an image format with web-support and high (lossless) compression.<br>
 <b>TIFF</b>, a standard image data container (format).<br>
 <b>OpenEXR</b>, an image format that supports High Dynamic Range values.<br>
+<br>
 
 <b>Display Image</b> <i>example:</i> "$OUT/images/{scene}_####.{file_type}"<br>, where $OUT is set in the Add-on Preferences (Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences). <br>
 <i>Recommendation:</i> Set OUT (Output Root) to "//../" and place blender files in a subfolder called blend to automatically set each project relative to current blender file. 
