@@ -24,5 +24,7 @@ Switch render engine to PRMan Render using the Info Editor bar.
 Optionally click on Info Editor > File > Save Startup File.  This will save PRMan as the renderer when starting Blender.
 
 **Advanced Setup**
+
 *As a note, this is ONLY needed if Pixar's RenderMan Pro Server was installed to a non-default location*
+
 The PRMan for Blender addon automatically finds the latest version of RenderMan Pro Server and sets itself up to use that.  However, if you installed RenderMan Pro Server to a non-default directory or want to use a specific version (not just the latest installed) you need an additional step.  Simply set the RMANTREE environment variable to point at the director where RenderMan Pro Server is set.  Instructions for setting environment variables for RenderMan are [here](https://renderman.pixar.com/resources/current/RenderMan/install.html). 
