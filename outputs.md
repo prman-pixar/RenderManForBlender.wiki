@@ -42,12 +42,11 @@
 <br><br>
 
 ###Arbitrary Output Variables (AOVs)###
-<b>Add AOV list</b><br>
+<b>Add/remove AOV channel</b><br>
 <br>
 
 <b>Channel Name</b><br>
 <br>
-
 <b>Channel Type</b><br>
 <i>Refraction</i><br>
 <i>Subsurface</i><br>
