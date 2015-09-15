@@ -31,7 +31,7 @@ Unzip PRMan-for-Blender-master and copy the entire folder to match the following
 
 Activate the plugin with the checkbox under Add-ons. It is found at "Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine". 
 
-Optionally click on Save User Settings. 
+Optionally click on (User Preferences) Save User Settings. 
 
 Switch render engine to PRMan Render using the Info Editor bar. 
 
