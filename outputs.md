@@ -36,4 +36,4 @@ $OUT/images/{scene}_####.{file_type}<br>
 
 ###Passes###
 
-###RenderMan AOVs###
+###Arbitrary Output Variables (AOVs)###
