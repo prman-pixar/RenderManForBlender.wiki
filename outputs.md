@@ -25,7 +25,7 @@
 ##Render Layers##
 
 ###Passes###
-<b>Combined</b>, an automatically composited image (beauty).<br>
+<b>Combined</b>, an automatically composited (beauty pass) image.<br>
 <b>Z</b>, depth value of filtered sample(s).<br>
 <b>Normal</b>, direction (as seen through camera) stored as color.<br>
 <b>Vector</b>, direction and speed (?).<br>
