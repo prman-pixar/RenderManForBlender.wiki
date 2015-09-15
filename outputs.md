@@ -8,7 +8,7 @@
 
 ##Output##
 
-###Display Driver###
+####Display Driver####
 <b>It,</b> a specialized viewing software.<br>
 <b>PNG</b>, an image format with web-support and high (lossless) compression.<br>
 <b>TIFF</b>, a standard image data container (format).<br>
