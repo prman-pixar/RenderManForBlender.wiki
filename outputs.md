@@ -25,9 +25,9 @@
 
 <br><br>
 
-##Render Layers##
+###Properties > Render Layers###
 
-###Passes###
+####Passes####
 <b>Combined</b>, an automatically composited image.<br>
 <b>Z</b>, depth values.<br>
 <b>Normal</b>, directions of normal (as seen through camera).<br>
@@ -45,7 +45,7 @@
 
 <br><br>
 
-###AOVs###
+####AOVs####
 <b>AOVs</b> (Arbitrary Output Variables) <i>Plus</i>, used to add a channel. <i>Minus</i>, used to remove selected channel.<br>
 <b>Channel Name</b>, used to arbitrarily label a channel.<br>
 <br>
@@ -64,6 +64,6 @@
 <b>LPE String</b><br>
 <br>
 
-####Advanced####
+#####Advanced#####
 <b>LPE Group</b> <i>(string)</i><br>
 <b>LPE Light Group</b> <i>(string)</i><br>
