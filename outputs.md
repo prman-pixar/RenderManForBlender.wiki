@@ -1,7 +1,7 @@
 <b>Available Outputs</b>
-* It (specialized viewing software)
-* File (PNG, TIFF, OpenEXR) 
-* Passes and Arbitrary Output Values (AOV) 
+* <i>It</i> (specialized viewing software)
+* <i>Files</i> (PNG, TIFF, OpenEXR) 
+* <i>Passes</i> and <i>Arbitrary Output Values</i> (AOVs) 
 
 
 ##Output##
