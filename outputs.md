@@ -71,7 +71,7 @@
 <i>Custom</i><br>
 
 <br>
-<b>LPE String</b><br>
+
 <b>LPE String</b><br>
 <br>
 
