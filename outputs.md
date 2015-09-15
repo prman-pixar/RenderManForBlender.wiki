@@ -15,7 +15,6 @@
 <i>OpenEXR,</i> an image format that supports High Dynamic Range values.<br>
 
 <br><br><b>Display Image</b><br>
-
 <i>Example:</i> "$OUT/images/{scene}_####.{file_type}"<br>
 
 <br><b>Denoise Post-Process</b><br>
