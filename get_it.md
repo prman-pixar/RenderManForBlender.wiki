@@ -1,6 +1,6 @@
 **Download options**
 
-*Direct link (recommended)*
+*Direct link (recommended)* \n
 https://github.com/bsavery/PRMan-for-Blender/archive/master.zip
 
 *GitHub page*
