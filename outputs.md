@@ -9,7 +9,7 @@
 ##Output##
 
 <b>Display Driver</b><br>
-<i>It,</i>a specialized viewing software.<br>
+<i>It,</i> a specialized viewing software.<br>
 <i>PNG</i>...<br>
 <i>Tiff</i>...<br>
 <i>OpenEXR</i>...<br>
