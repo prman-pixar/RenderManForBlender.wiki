@@ -1,6 +1,5 @@
 ###What is motion blur?###
-<i>In traditional motion picture photography the shutter is a rotating disc with an opening the size of a given angle. For 24 FPS a rather natural shutter angle is 180 degrees, which allows blurring of moving objects during half of a frame's duration. More would create too much blur, while less looks stepped.</i>
- (Lightyear)
+<i>In traditional motion picture photography the shutter is a rotating disc with an opening the size of a given angle. For 24 FPS a rather natural shutter angle is 180 degrees, which allows blurring of moving objects during half of a frame's duration. </i> (Lightyear)
 
 <br><br>
 
