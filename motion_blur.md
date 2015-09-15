@@ -11,3 +11,5 @@
 <b>Shutter Close</b>, shutter close time in a frame's duration.<br>
 <b>Shutter Open Speed</b>, efficiency of opening shutter (fading).<br>
 <b>Shutter Close Speed</b>, efficiency of closing shutter (fading).<br>
+
+<i>Motion Blur Shutter</i> times are specified with values ranging from 0.00 to 1.00, where 0.50 is in the middle of a frame's duration.
