@@ -24,20 +24,20 @@
 ##Render Layers##
 
 ###Passes###
-<i>Combined</i>, an automatically composited image (beauty).<br>
-<i>Z</i>, depth values.<br>
-<i>Normal</i>, directions (as seen through camera) stored as color values.<br>
-<i>Vector</i>, direction and speed of geometry (?).<br>
-<i>UV</i><br>
-<i>Object Index</i>, values specified in Properties > Object > Relations > Pass Index<br>
-<i>Diffuse Direct</i><br>
-<i>Diffuse Indirect</i><br>
-<i>Diffuse Albedo</i><br>
-<i>Specular Direct</i><br>
-<i>Specular Indirect</i><br>
-<i>Subsurface</i><br>
-<i>Refraction</i><br>
-<i>Emission</i><br>
+<b>Combined</b>, an automatically composited image (beauty).<br>
+<b>Z</b>, depth values.<br>
+<b>Normal</b>, directions (as seen through camera) stored as color values.<br>
+<b>Vector</b>, direction and speed of geometry (?).<br>
+<b>UV</b><br>, values according to UV-coordinates.<br>
+<b>Object Index</b>, values specified in Properties > Object > Relations > Pass Index<br>
+<b>Diffuse Direct</b><br>
+<b>Diffuse Indirect</b><br>
+<b>Diffuse Albedo</b><br>
+<b>Specular Direct</b><br>
+<b>Specular Indirect</b><br>
+<b>Subsurface</b><br>
+<b>Refraction</b><br>
+<b>Emission</b><br>
 
 <br><br>
 
