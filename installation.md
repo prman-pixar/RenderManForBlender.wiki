@@ -30,3 +30,5 @@ Activate the plugin with the checkbox under Add-ons. It is found at "Blender > I
 Optionally click on Save User Settings. 
 
 Switch render engine to PRMan Render using the Info Editor bar. 
+
+Optionally click on Info Editor > File > Save Startup File.
