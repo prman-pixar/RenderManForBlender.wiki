@@ -1,4 +1,5 @@
-<b>Enable/Disable Motion Blur</b><br>
+<b>Motion Blur</b><br>
+<i>Enable/Disable</i><br>
 ...
 
 <b>Motion Segments</b><br>
