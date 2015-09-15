@@ -24,20 +24,20 @@
 ##Render Layers##
 
 ###Passes###
-<i>Combined</i><br>
-<i>Z</i><br>
-<i>Normal</i><br>
-<i>Vector</i><br>
-<i>UV</i><br>
-<i>Object Index</i><br>
-<i>Diffuse Direct</i><br>
-<i>Diffuse Indirect</i><br>
-<i>Diffuse Albedo</i><br>
-<i>Specular Direct</i><br>
-<i>Specular Indirect</i><br>
-<i>Subsurface</i><br>
-<i>Refraction</i><br>
-<i>Emission</i><br>
+<b>Combined</b><br>
+<b>Z</b><br>
+<b>Normal</b><br>
+<b>Vector</b><br>
+<b>UV</b><br>
+<b>Object Index</b><br>
+<b>Diffuse Direct</b><br>
+<b>Diffuse Indirect</b><br>
+<b>Diffuse Albedo</b><br>
+<b>Specular Direct</b><br>
+<b>Specular Indirect</b><br>
+<b>Subsurface</b><br>
+<b>Refraction</b><br>
+<b>Emission</b><br>
 
 <br><br>
 
