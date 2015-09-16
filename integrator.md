@@ -1,6 +1,6 @@
 #Introduction#
 <b><i>What is an integrator?</i></b><br>
-...
+In simple terms, the integrator responsible for solving the way light travels through the scene, which is the first stage in turning a virtual 3D scene into a 2D image.  Because light is capable of many complex effects, most rendering integrators only look for a subset of these effects in order to keep rendering times reasonable.  Renderman RIS has several available raytracing integrators, and each one is tuned for different uses and lighting situations.  
 <br><br>
 
 ####Available Integrators####
@@ -25,9 +25,9 @@
 <br>
 
 ####VCM####
-<i>Features:</i> <br>
-<i>Strengths:</i> <br>
-<i>Weaknesses:</i> <br>
+<i>Features:</i> Bi-Directional path tracing with additional vertex merging.  Light paths are created from both the camera and a light source and traced independently.  Once both paths are finished a second stage attempts to connect those paths together at every bounce point.<br>
+<i>Strengths:</i> Good at rendering images with caustic effects or 'difficult' lighting (such as an indoor scene with recessed light sources).<br>
+<i>Weaknesses:</i> Less control over sampling.  Takes longer per sample than the Path Tracer, so should not be used in scenarios where the path tracer excels (outdoor or otherwise 'easy' lighting with no caustics). <br>
 <br>
 
 ####ValidateBxdf####
