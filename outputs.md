@@ -64,17 +64,18 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 <b>AOVs</b> (Arbitrary Output Variables) <i>Plus</i>, used to add a channel. <i>Minus</i>, used to remove selected channel.<br>
 <b>Channel Name</b>, used to arbitrarily label a channel.<br>
 <br>
-<b>Channel Type</b><br>
-<i>Refraction</i><br>
-<i>Subsurface</i><br>
-<i>Indirectspecular</i><br>
-<i>Specular</i><br>
-<i>Indirectdiffuse</i><br>
-<i>Diffuse</i><br>
-<i>Reflection</i><br>
-<i>Shadows</i><br>
-<i>Caustics</i>, reflected and refracted light projected on receiving surfaces.<br>
-<i>Custom</i><br>
+
+####Channel Type####
+<b>Refraction</b><br>
+<b>Subsurface</b><br>
+<b>Indirectspecular</b><br>
+<b>Specular</b><br>
+<b>Indirectdiffuse</b><br>
+<b>Diffuse</b><br>
+<b>Reflection</b><br>
+<b>Shadows</b><br>
+<b>Caustics</b>, reflected and refracted light projected on receiving surfaces.<br>
+<b>Custom</b><br>
 
 <b>LPE String</b><br>
 <br>
