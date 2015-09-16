@@ -27,14 +27,12 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 <b>OpenEXR</b>, an image format that supports High Dynamic Range values.<br>
 <br>
 
-<b>Display Image</b> <i>example:</i> "$OUT/images/{scene}_####.{file_type}"<br>, where $OUT is set in the Add-on Preferences. <br>
-
-<i>Add-on Preferences: Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences</i><br>
+<b>Display Image</b> <i>example:</i> "$OUT/images/{scene}_####.{file_type}"<br>, where $OUT is set in the Add-on Preferences (Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences). The final file name will pull in the {scene} and {file_type} parameters from your Blender file and output preferences.  The #### tags are filled in with the frame number (allowing animations to be rendered).<br>
 
 <i>Recommendation:</i> Projects may be organized in folders and blender files stored in a subfolder called blend. With <i>OUT (Output Root)</i> set to "//../" each project path will be automatically changed relative to the current blender file. Additionally, <i>Save Versions</i> set to 32 automatically keeps track of file iterations during production and can be very helpful when troubleshooting. It is found in <i>Info > File > User Preferences > File</i>.
 
-<b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized feature used to selectively and brutally reduce certain noise in the end of a rendering process.<br>
-<i>Recommendation:</i> Use with a fairly high enough amount of samples to avoid artifacts.<br>
+<b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized post process feature used to selectively and brutally reduce certain noise in the end of a rendering process.<br>
+<i>Recommendation:</i> Use with a fairly high enough amount of samples to avoid artifacts.  if you are running the render from inside Blender, this feature can cause significant slowdowns unless the 'it' display driver is used.<br>
 
 <br><br><br>
 
@@ -49,11 +47,11 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 <b>Object Index</b>, values specified in <i>Properties > Object > Relations > Pass Index</i>. (?)<br>
 <b>Diffuse Direct</b>, dull light without any bouncing.<br>
 <b>Diffuse Indirect</b>, dull bounced light.<br>
-<b>Diffuse Albedo</b><br>
+<b>Diffuse Albedo</b>, underlying color of dull materials with no lighting effects applied.<br>
 <b>Specular Direct</b>, reflections and refractions of light without any bouncing.<br>
 <b>Specular Indirect</b>, reflections and refractions of light when bounced.<br>
 <b>Subsurface</b>, effect of light scattered beneath a surface.<br>
-<b>Refraction, (?)</b><br>
+<b>Refraction</b>, light transmitted through a surface that causes a change in index of refraction (glass).<br>
 <b>Emission</b>, effect of illuminating sources prior to bounces.<br>
 
 <br><br>
@@ -66,20 +64,21 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 <br>
 
 ####Channel Type####
-<b>Refraction</b><br>
-<b>Subsurface</b><br>
-<b>Indirectspecular</b><br>
-<b>Specular</b><br>
-<b>Indirectdiffuse</b><br>
-<b>Diffuse</b><br>
-<b>Reflection</b><br>
-<b>Shadows</b><br>
-<b>Caustics</b>, reflected and refracted light projected towards receiving (diffuse) surfaces.<br>
-<b>Custom</b><br>
+<b>Refraction</b>, displays light transmitted through a refractive surface (glass).<br>
+<b>Subsurface</b>, displays light scattered beneath a surface.<br>
+<b>Indirectspecular</b>, displays the indirect (bounced) illumination from a specular (shiny) object.  Identical to Reflection AOV.<br>
+<b>Specular</b>, displays the illumination that hits a specular (shiny) object directly from a light source (no bounce lighting).<br>
+<b>Indirectdiffuse</b>, displays the indirect (bounced) illumination from a diffuse (dull) object.<br>
+<b>Diffuse</b>, displays the illumination that hits a diffuse (dull) object directly from a light source 
+(no bounce lighting).<br>
+<b>Reflection</b>, displays the illumination bounced off a reflective (specular) object.  Identical to IndirectSpecular AOV.<br>
+<b>Shadows</b>, displays a grayscale image of the shadows cast in the scene.<br>
+<b>Caustics</b>, displays reflected and refracted light projected towards receiving (diffuse) surfaces.<br>
+<b>Custom</b>, a customized AOV that can contain any combination of passes.<br>
 
-<b>LPE String</b><br>
+<b>LPE String</b> <i>(string)</i>.  Box used to enter custom AOV variables and arguments (<i>for advanced users</i>).<br>
 <br>
 
 ####Advanced####
-<b>LPE Group</b> <i>(string)</i><br>
-<b>LPE Light Group</b> <i>(string)</i><br>
+<b>LPE Group</b> <i>(string)</i>.  A holdout group name can be entered here.  Only the objects in this group will appear in the AOV.<br>
+<b>LPE Light Group</b> <i>(string)</i>.  A light group name can be entered here.  Only illumination from this group will appear in the AOV.<br>
