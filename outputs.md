@@ -1,7 +1,7 @@
-#Introduction>
+#Introduction#
 <b><i>What is output?</b></i><br>
 ...
-<i>Interactive preview </i>mode is available, but does not store images, and therefore not considered to be an <i>output</i>.
+An <i>Interactive Rendering </i>mode is also available, but does not store images, and is therefore not considered to be an actual <i>output</i>.
 
 <br><br>
 
