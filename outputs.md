@@ -47,14 +47,14 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 <b>Vector</b>, directions and speed of motion. (?)<br>
 <b>UV</b>, values from UV-coordinates. (?)<br>
 <b>Object Index</b>, values specified in <i>Properties > Object > Relations > Pass Index</i>. (?)<br>
-<b>Diffuse Direct, dull light without any bouncing.</b><br>
-<b>Diffuse Indirect, dull bounced light.</b><br>
+<b>Diffuse Direct</b>, dull light without any bouncing.<br>
+<b>Diffuse Indirect</b>, dull bounced light.<br>
 <b>Diffuse Albedo</b><br>
-<b>Specular Direct, reflections and refractions of light without any bouncing.</b><br>
-<b>Specular Indirect, reflections and refractions of light when bounced.</b><br>
-<b>Subsurface, effect of light scattered beneath a surface.</b><br>
+<b>Specular Direct</b>, reflections and refractions of light without any bouncing.<br>
+<b>Specular Indirect</b>, reflections and refractions of light when bounced.<br>
+<b>Subsurface</b>, effect of light scattered beneath a surface.<br>
 <b>Refraction, (?)</b><br>
-<b>Emission, effect of light illuminating sources.</b><br>
+<b>Emission</b>, effect of light illuminating sources.<br>
 
 <br><br>
 
