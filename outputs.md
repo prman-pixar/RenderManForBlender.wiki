@@ -54,7 +54,7 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 <b>Specular Indirect</b>, reflections and refractions of light when bounced.<br>
 <b>Subsurface</b>, effect of light scattered beneath a surface.<br>
 <b>Refraction, (?)</b><br>
-<b>Emission</b>, effect of light illuminating sources.<br>
+<b>Emission</b>, effect of illuminating sources prior to bounces.<br>
 
 <br><br>
 
