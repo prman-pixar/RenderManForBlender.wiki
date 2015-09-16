@@ -1,6 +1,7 @@
 #Introduction#
 <b><i>What is an integrator?</i></b><br>
 ...
+<br><br>
 
 ####Available Integrators####
 * Visualizer
