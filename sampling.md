@@ -1,11 +1,11 @@
-###Introduction###
+#Introduction#
 <b><i>What is sampling?</i></b><br>
 <i>In computer graphics images are precisely painted by a computer program based on numbers. To know what color to draw for each pixel the program needs to perform many calculations and then estimate the final color for that single pixel. The precision in the result is determined by the amount of meaningful computations performed which is also called taking samples.</i> (Lightyear)
 
 <br><br>
 
 
-###Sampling Settings###
+#Sampling Settings#
 <b><i>Properties > Render > Sampling</i></b><br>
 <b>Pixel Variance</b>, a tolerance value used to determine when to automatically calculate additional samples. A lower value may reduce noise at the cost of more samples. (?)<br>
 <b>Min Samples</b>, used to set a required minimal level of samples for each pixel.<br>
