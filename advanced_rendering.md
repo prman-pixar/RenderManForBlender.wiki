@@ -16,8 +16,6 @@
 <b>Gaussian</b><br>
 <b>Sinc</b><br>
 <b>Box</b><br>
-<br>
-
 <b>Size X</b><br>
 <b>Size Y</b><br>
 <br>
