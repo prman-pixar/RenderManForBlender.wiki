@@ -1,6 +1,6 @@
 #Introduction#
 <b><i>What is output?</b></i><br>
-...
+...<br><br>
 An <i>Interactive Rendering </i>mode is also available, but does not store images, and is therefore not considered to be an actual <i>output</i>.
 
 <br><br>
