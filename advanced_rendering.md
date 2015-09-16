@@ -50,4 +50,4 @@
 <b>Cache RIB Generation</b> <i>(enable/disable)</i><br>
 <br>
 
-<b>Rendering Threads</b> <i>(whole number)</i>, used to limit the amount of processor cores available to the rendering program. A value of -1 will use all cores except one, which may allow better interactivity <i>during</i> rendering.<br>
+<b>Rendering Threads</b> <i>(whole number)</i>, used to limit the amount of processor cores available to the rendering program. A value of -1 will use all cores except one, which may allow better interactivity <i>during</i> rendering. The number 0 will use all available cores.<br>
