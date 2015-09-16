@@ -14,4 +14,4 @@
 <b>Specular Depth</b>, used to limit the maximum amount of bounces for reflections and refractions.<br> 
 <b>Diffuse Depth</b>, used to limit the maximum allowed bounces for diffuse (dull) light-rays.<br>
 
-The sampling <i>Depth</i> budgets may be overridden with <i>Trace sets</i> or object attributes specificly in <i>Properties > Object > Ray Tracing > Override Default Ray Tracing</i>. 
+The sampling <i>Depth</i> budgets may be overridden with <i>Trace sets</i> or object attributes in <i>Properties > Object > Ray Tracing > Override Default Ray Tracing</i>. 
