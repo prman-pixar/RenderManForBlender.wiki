@@ -10,7 +10,11 @@
 * Default
 * DebugShadingContext
 
-# Quick Overview
+<br><br>
+
+# Quick Overview #
+
+<b><i>Properties > Render > Sampling > Integrator</i></b>
 
 <b>Visualizer</b><br>
 <i>Features:</i> <br>
@@ -44,3 +48,22 @@ See ...
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
+
+<br><br>
+
+# Integrators in Depth #
+
+##Visualizer##
+
+##VCM##
+
+##ValidateBxdf##
+
+##PathTracer##
+
+##DirectLighting##
+
+##Default##
+See ...
+
+##DebugShadingContext##
