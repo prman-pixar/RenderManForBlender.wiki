@@ -1,7 +1,7 @@
-###What is an integrator?###
+#What is an integrator?#
 ...
 
-<b>Available Integrators</b>
+#Available Integrators#
 * Visualizer
 * VCM
 * ValidateBxdf
