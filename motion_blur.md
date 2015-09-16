@@ -8,10 +8,10 @@
 <b><i>Properties > Render > Motion Blur</b></i><br>
 <br>
 <b>Motion Blur</b>, <i>enable/disable</i><br>
-<b>Motion Segments</b>, amount of additional motion snapshots taken during shutter open time. The blurring effect will be a continuous straight movement along the segments, where values more than one allow smoother and very fast rounded motion in the blurred effect.<br>
-<b>Shutter Open</b>, shutter close time for a frame's duration.<br>
-<b>Shutter Close</b>, shutter close time in a frame's duration.<br>
-<b>Shutter Open Speed</b>, efficiency of opening shutter (fading).<br>
-<b>Shutter Close Speed</b>, efficiency of closing shutter (fading).<br>
+<b>Motion Segments</b>, amount of additional motion snapshots taken during shutter open time. The blurring effect will be a continuous straight movement along the segments, where values more than one allow smoother and very fast rounded motion in the blurred effect. A value of two will create a total of three linear segments during the shutter's open time.<br>
+<b>Shutter Open</b>, when to open shutter for the first motion segment in a frame's duration.<br>
+<b>Shutter Close</b>, determines when the last motion segment is taken during a frame's duration.<br>
+<b>Shutter Open Speed</b>, softness of the shutter opening where values above zero fades the beginning of motion blur.<br>
+<b>Shutter Close Speed</b>, hardness of the closing shutter where values below one fades the end of motion blur effect.<br>
 
 <i>Motion Blur Shutter times</i> are specified with values ranging from 0.00 to 1.00, where 0.50 is in the middle of a frame's duration.
