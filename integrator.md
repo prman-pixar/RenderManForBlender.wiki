@@ -48,14 +48,14 @@
 <br>
 
 ####Default####
-See ...
+See ...<br>
 <br>
 
 ####DebugShadingContext####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
-<br><br><br>
+<br><br><br><br>
 
 # Integrators in Depth #
 
