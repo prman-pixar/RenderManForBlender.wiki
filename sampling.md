@@ -7,6 +7,7 @@
 
 #Sampling Settings#
 <b><i>Properties > Render > Sampling</i></b><br>
+<br>
 <b>Pixel Variance</b>, a tolerance value used to determine when to automatically calculate additional samples. A lower value may reduce noise at the cost of more samples. (?)<br>
 <b>Min Samples</b>, used to set a required minimal level of samples for each pixel.<br>
 <b>Max Samples</b>, used to limit the maximum amount of samples any pixel may receive.<br>
