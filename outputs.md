@@ -17,7 +17,7 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 
 <br>
 
-#Output Settings#
+#Output#
 <b><i>Properties > Render > Output</b></i><br>
 <br>
 ##Display Driver##
