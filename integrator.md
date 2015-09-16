@@ -15,7 +15,7 @@
 
 # Quick Overview #
 
-<b><i>Properties > Render > Sampling > Integrator</i></b>
+<b><i>Properties > Render > Sampling > Integrator</i></b><br>
 
 ####Visualizer####
 <i>Features:</i> <br>
