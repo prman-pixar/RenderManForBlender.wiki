@@ -1,4 +1,5 @@
-#What is an integrator?#
+#Introduction#
+<b><i>What is an integrator?</i></b>
 ...
 
 #Available Integrators#
