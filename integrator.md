@@ -60,14 +60,14 @@ See ...
 
 ##Visualizer##
 ####Style####
-<b>st</b><br>
+<b>st</b>, normalized st-coordinates<br>
 <b>normals</b><br>
-<b>flat</b><br>
-<b>shaded</b><br>
-<b>bxdf</b><br>
+<b>flat</b>, a random flat color is used for each <i>Trace set</i> or object pass <i>id<i>.<br> (?)
+<b>shaded</b>, simple N dot V shading providing camera <i>facing ratio</i>. Inverted normals are flipped.<br>
+<b>bxdf</b>, as if the scene was lit by a single light attached very close to the camera.<br>
 
-<b>Wireframe</b>, <i>enable/disable</i><br>
-<b>normalCheck</b>, <i>enable/disable</i><br>
+<b>Wireframe</b>, <i>enable/disable</i>, used to overlay image with wireframe.<br>
+<b>normalCheck</b>, <i>enable/disable</i>, used to reveal inverted normals as bright orange.<br>
 
 ##VCM##
 
