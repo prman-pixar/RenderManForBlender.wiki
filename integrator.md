@@ -17,35 +17,35 @@
 
 <b><i>Properties > Render > Sampling > Integrator</i></b>
 
-<b>Visualizer</b><br>
+####Visualizer####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
 
-<b>VCM</b><br>
+####VCM####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
 
-<b>ValidateBxdf</b><br>
+####ValidateBxdf####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
 
-<b>PathTracer</b><br>
+####PathTracer####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br> 
 
-<b>DirectLighting</b><br>
+####DirectLighting####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
 
-<b>Default</b><br>
+####Default####
 See ...
 
-<b>DebugShadingContext</b><br>
+####DebugShadingContext####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
