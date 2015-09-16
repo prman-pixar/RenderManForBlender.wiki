@@ -1,19 +1,26 @@
-###What is output?###
+#Introduction>
+<b><i>What is output?</b></i><br>
 ...
+<i>Interactive preview </i>mode is available, but does not store images, and therefore not considered to be an <i>output</i>.
+
+<br><br>
 
 <b>Available Outputs</b>
 * <i>It</i>
-* <i>Files</i>
+* <i>Automatically composited file(s)</i>
 * <i>Passes</i>
 * <i>AOVs</i>
 
-<br><br><br>
 
-###Properties > Render > Output###
+
+<br><br><br>
 
 <br>
 
-####Display Driver####
+#Output Settings#
+<b><i>Properties > Render > Output</b></i><br>
+<br>
+##Display Driver##
 <b>It,</b> a specialized viewing software.<br>
 <b>PNG</b>, an image format with web-support and high (lossless) compression.<br>
 <b>TIFF</b>, a standard image data container (format).<br>
@@ -28,11 +35,9 @@
 
 <br><br><br>
 
-###Properties > Render Layers###
+#Passes#
+<b><i>Properties > Render Layers</b></i><br><br>
 
-<br><br>
-
-####Passes####
 <b>Combined</b>, an automatically composited image.<br>
 <b>Z</b>, depth values.<br>
 <b>Normal</b>, directions of normal (as seen through camera).<br>
@@ -50,7 +55,9 @@
 
 <br><br>
 
-####AOVs####
+##AOVs##
+<b><i>Properties > Render Layers > RenderMan AOVs</b></i><br><br>
+
 <b>AOVs</b> (Arbitrary Output Variables) <i>Plus</i>, used to add a channel. <i>Minus</i>, used to remove selected channel.<br>
 <b>Channel Name</b>, used to arbitrarily label a channel.<br>
 <br>
