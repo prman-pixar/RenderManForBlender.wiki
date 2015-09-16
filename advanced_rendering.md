@@ -1,10 +1,13 @@
 #Introduction#
 <b><i>Why advanced settings?</i></b><br>
+...<br>
+
+<br><br><br>
 
 
+#Advanced#
+<b><i>Properties > Render > Advanced</i></b><br>
 <br><br>
-
-
 
 <b>Shading Rate</b><br>
 
