@@ -68,16 +68,23 @@ See ...
 
 <b>Wireframe</b>, <i>enable/disable</i>, used to overlay image with wireframe.<br>
 <b>normalCheck</b>, <i>enable/disable</i>, used to reveal inverted normals as bright orange.<br>
+<br><br>
 
 ##VCM##
+<br><br>
 
 ##ValidateBxdf##
+<br><br>
 
 ##PathTracer##
+<br><br>
 
 ##DirectLighting##
+<br><br>
 
 ##Default##
 See ...
+<br><br>
 
 ##DebugShadingContext##
+<br><br>
