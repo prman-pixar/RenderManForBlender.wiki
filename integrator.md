@@ -67,8 +67,8 @@ See ...<br>
 
 ####Style####
 <b>st</b>, normalized st-coordinates (?).<br>
-<b>normals</b>(?)<br> 
-<b>flat</b>, a random flat color is used for each <i>Trace set</i> or object pass <i>id<i>. (?)<br>
+<b>normals</b><br> 
+<b>flat</b>, a random flat color is used for each <i>Trace set</i> or object pass <i>id</i>. (?)<br>
 <b>shaded</b>, simple N dot V shading providing camera <i>facing ratio</i>. Inverted normals are flipped.(?)<br>
 <b>bxdf</b>, as if the scene was lit by a single light attached very close to the camera.(?)<br><br>
 
