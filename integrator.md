@@ -54,8 +54,11 @@ See ...
 
 # Integrators in Depth #
 
+<b><i>Properties > Render > Sampling > Integrator</i></b><br><br>
+
+<br><br>
+
 ##Visualizer##
-###PxrVisualizer Settings###
 ####Style####
 <b>st</b><br>
 <b>normals</b><br>
@@ -63,8 +66,8 @@ See ...
 <b>shaded</b><br>
 <b>bxdf</b><br>
 
-<b>Wireframe</b><br>
-<b>normalCheck</b><br>
+<b>Wireframe</b>, <i>enable/disable</i><br>
+<b>normalCheck</b>, <i>enable/disable</i><br>
 
 ##VCM##
 
