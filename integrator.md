@@ -21,36 +21,41 @@
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
+<br>
 
 ####VCM####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
+<br>
 
 ####ValidateBxdf####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
+<br>
 
 ####PathTracer####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br> 
+<br>
 
 ####DirectLighting####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
+<br>
 
 ####Default####
 See ...
+<br>
 
 ####DebugShadingContext####
 <i>Features:</i> <br>
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
-
-<br><br>
+<br><br><br>
 
 # Integrators in Depth #
 
