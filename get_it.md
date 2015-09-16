@@ -8,6 +8,8 @@ https://github.com/bsavery/PRMan-for-Blender/archive/master.zip
 *GitHub page*<br>
 https://github.com/bsavery/PRMan-for-Blender
 
+<br>
+
 **Other Parts**
 
 The PRMan for Blender addon works as a bridge between Pixar's RenderMan and the Blender animation software.  As such, you need both these pieces to use the addon.
