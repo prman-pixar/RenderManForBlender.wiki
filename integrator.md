@@ -2,7 +2,7 @@
 <b><i>What is an integrator?</i></b><br>
 ...
 
-#Available Integrators#
+####Available Integrators####
 * Visualizer
 * VCM
 * ValidateBxdf
