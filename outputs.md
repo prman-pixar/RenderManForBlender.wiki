@@ -46,15 +46,15 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 <b>Normal</b>, directions of normal (as seen through camera).<br>
 <b>Vector</b>, directions and speed of motion. (?)<br>
 <b>UV</b>, values from UV-coordinates. (?)<br>
-<b>Object Index</b>, values specified in Properties > Object > Relations > Pass Index. (?)<br>
-<b>Diffuse Direct</b><br>
-<b>Diffuse Indirect</b><br>
+<b>Object Index</b>, values specified in <i>Properties > Object > Relations > Pass Index</i>. (?)<br>
+<b>Diffuse Direct, dull light without any bouncing.</b><br>
+<b>Diffuse Indirect, dull bounced light.</b><br>
 <b>Diffuse Albedo</b><br>
-<b>Specular Direct</b><br>
-<b>Specular Indirect</b><br>
-<b>Subsurface</b><br>
-<b>Refraction</b><br>
-<b>Emission</b><br>
+<b>Specular Direct, reflections and refractions of light without any bouncing.</b><br>
+<b>Specular Indirect, reflections and refractions of light when bounced.</b><br>
+<b>Subsurface, effect of light scattered beneath a surface.</b><br>
+<b>Refraction, (?)</b><br>
+<b>Emission, effect of light illuminating sources.</b><br>
 
 <br><br>
 
@@ -73,12 +73,12 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 <i>Diffuse</i><br>
 <i>Reflection</i><br>
 <i>Shadows</i><br>
-<i>Caustics</i><br>
+<i>Caustics</i>, reflected and refracted light projected on receiving surfaces.<br>
 <i>Custom</i><br>
 
 <b>LPE String</b><br>
 <br>
 
-#####Advanced#####
+####Advanced####
 <b>LPE Group</b> <i>(string)</i><br>
 <b>LPE Light Group</b> <i>(string)</i><br>
