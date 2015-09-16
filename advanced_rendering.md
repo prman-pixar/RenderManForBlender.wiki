@@ -1,3 +1,11 @@
+#Introduction#
+<b><i>Why advanced settings?</i></b><br>
+
+
+<br><br>
+
+
+
 <b>Shading Rate</b><br>
 
 <b>Pixel Filter</b><br>
