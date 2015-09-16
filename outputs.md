@@ -74,7 +74,7 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 <b>Diffuse</b><br>
 <b>Reflection</b><br>
 <b>Shadows</b><br>
-<b>Caustics</b>, reflected and refracted light projected on receiving surfaces.<br>
+<b>Caustics</b>, reflected and refracted light projected towards receiving (diffuse) surfaces.<br>
 <b>Custom</b><br>
 
 <b>LPE String</b><br>
