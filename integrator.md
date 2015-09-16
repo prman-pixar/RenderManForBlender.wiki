@@ -1,5 +1,5 @@
 #Introduction#
-<b><i>What is an integrator?</i></b>
+<b><i>What is an integrator?</i></b><br>
 ...
 
 #Available Integrators#
