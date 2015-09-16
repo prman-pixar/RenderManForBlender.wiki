@@ -30,6 +30,7 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 <b>Display Image</b> <i>example:</i> "$OUT/images/{scene}_####.{file_type}"<br>, where $OUT is set in the Add-on Preferences. <br>
 
 <i>Add-on Preferences: Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences</i><br>
+
 <i>Recommendation:</i> Set OUT (Output Root) to "//../" and place blender files in a subfolder called blend to automatically set each project relative to current blender file. 
 
 <b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized feature used to selectively and brutally reduce certain noise in the end of a rendering process.<br>
