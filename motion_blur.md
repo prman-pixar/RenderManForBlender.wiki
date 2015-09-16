@@ -1,10 +1,12 @@
-###What is motion blur?###
-<i>In traditional motion picture photography the shutter is a rotating disc with an opening the size of a given angle. For 24 FPS a rather natural shutter angle is 180 degrees, which allows blurring of moving objects during half of a frame's duration. </i> (Lightyear)
+#Introduction#
+<b><i>What is motion blur?</i></b><br>
+<i>In traditional motion picture photography the shutter is a rotating disc with an opening the size of a given angle. For 24 FPS a rather natural shutter angle is 180 degrees, which allows blurring of moving objects during half of a frame's duration. </i>
 
 <br><br>
 
-
-###Properties > Render > Motion Blur###
+#Motion Blur Settings#
+<b><i>Properties > Render > Motion Blur</b></i><br>
+<br>
 <b>Motion Blur</b>, <i>enable/disable</i><br>
 <b>Motion Segments</b>, amount of additional motion samples taken during shutter open time.<br>
 <b>Shutter Open</b>, shutter close time for a frame's duration.<br>
