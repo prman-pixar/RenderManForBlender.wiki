@@ -10,16 +10,20 @@
 <br><br>
 
 <b>Shading Rate</b> <i>(decimal number)</i>, where lower values provide finer details and values above one can be useful for faster preview calculations. May be overridden by attributes found in <i>Properties > Object > Shading and Visibility > Override Default Shading Rate</i>.<br>
+<br>
 
 ####Pixel Filter####
 <b>Gaussian</b><br>
 <b>Sinc</b><br>
 <b>Box</b><br>
+<br>
 
 <b>Size X</b><br>
 <b>Size Y</b><br>
+<br>
 
 <b>Light Localized Sampling</b>, <i>(enable/disable)</i><br>
+<br>
 
 ####Bucket Order####
 <b>Random</b><br>
@@ -29,10 +33,12 @@
 <b>Reverse Horizontal</b><br>
 <b>Vertical</b><br>
 <b>Horizontal</b><br>
+<br>
 
 ####Action####
 <b>Export RIB Only</b><br>
 <b>Export RIB and Render</b><br>
+<br>
 
 <b>RIB Output Path</b> <i>(text, example) </i> "//../rib/Scene_####.rib", where // is path of current blender file and #### is current frame prefixed by zeroes as needed.<br>
 
@@ -45,4 +51,3 @@
 <b>Cache RIB Generation</b> <i>(enable/disable)</i><br>
 
 <b>Rendering Threads</b> <i>(whole number)</i>, used to limit the amount of processor cores available to the rendering program. A value of -1 will use all cores except one, which may allow better interactivity <i>during</i> rendering.<br>
-
