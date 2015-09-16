@@ -31,7 +31,7 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 
 <i>Add-on Preferences: Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences</i><br>
 
-<i>Recommendation:</i> Projects may be organized in folders and blender files stored in a subfolder called blend. With <i>OUT (Output Root)</i> set to "//../" each project path will be automatically changed relative to the current blender file. Additionally, <i>Save Versions</i> set to 32 automatically keeps track of file iterations during production and can be very helpful. It is found in <i>Info > File > User Preferences > File</i>.
+<i>Recommendation:</i> Projects may be organized in folders and blender files stored in a subfolder called blend. With <i>OUT (Output Root)</i> set to "//../" each project path will be automatically changed relative to the current blender file. Additionally, <i>Save Versions</i> set to 32 automatically keeps track of file iterations during production and can be very helpful when troubleshooting. It is found in <i>Info > File > User Preferences > File</i>.
 
 <b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized feature used to selectively and brutally reduce certain noise in the end of a rendering process.<br>
 <i>Recommendation:</i> Use with a fairly high enough amount of samples to avoid artifacts.<br>
