@@ -55,6 +55,16 @@ See ...
 # Integrators in Depth #
 
 ##Visualizer##
+###PxrVisualizer Settings###
+####Style####
+<b>st</b><br>
+<b>normals</b><br>
+<b>flat</b><br>
+<b>shaded</b><br>
+<b>bxdf</b><br>
+
+<b>Wireframe</b><br>
+<b>normalCheck</b><br>
 
 ##VCM##
 
