@@ -73,8 +73,8 @@ See ...<br>
 <b>shaded</b>, simple N dot V shading providing camera <i>facing ratio</i>. Inverted normals are flipped.(?)<br>
 <b>bxdf</b>, as if the scene was lit by a single light attached very close to the camera.(?)<br><br>
 
-<b>Wireframe</b>, <i>enable/disable</i>, used to overlay image with wireframe.<br>
-<b>normalCheck</b>, <i>enable/disable</i>, used to reveal inverted normals as bright orange.<br>
+<b>Wireframe</b>, <i>(enable/disable)</i> used to overlay image with wireframe.<br>
+<b>normalCheck</b>, <i>(enable/disable)</i> used to reveal inverted normals as bright orange.<br>
 <br><br>
 
 ##VCM##
