@@ -5,7 +5,7 @@ An <i>Interactive Rendering </i>mode is also available, but is limited and does 
 
 <br><br>
 
-<b>Available Outputs</b>
+####Available Outputs####
 * <i>It</i>
 * <i>Automatically composited file(s)</i>
 * <i>Passes</i>
