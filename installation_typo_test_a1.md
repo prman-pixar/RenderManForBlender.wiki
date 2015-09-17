@@ -1,5 +1,5 @@
 #Simple Installation#
-*For most users*
+**For most users**
 
 <br>
 
