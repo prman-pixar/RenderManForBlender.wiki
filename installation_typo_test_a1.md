@@ -1,27 +1,29 @@
 #General Setup#
+
+###Blender###
 <b>[Install Blender](http://www.blender.org/manual/getting_started/installing_blender/index.html)</b>, if you haven't already. The add-on require at least Blender version 2.75a.<br>
+
+###RenderMan###
 <b>[Download and Install RenderMan](http://rendermansite.pixar.com/view/get-renderman)</b>. At a minimum you need to install RenderMan Pro Server.  For the full experience and to use the Interactive Renderer, select "Show all packages" when installing and install any version of RenderMan Studio (even if you don't have Autodesk's Maya).  If you choose to *not* install RenderMan to the default location you will have to follow an additional step below, thus, it is recommended to install to the defaults.<br>
-<b>[Download this addon](https://github.com/bsavery/PRMan-for-Blender/archive/master.zip)</b><br>
 
-####Unzip and install the addon folder
 
-Option 1:  
+###Add-on###
+<b>[Download this add-on](https://github.com/bsavery/PRMan-for-Blender/archive/master.zip)</b><br>
+
+<b>Unzip and install the addon folder</b><br>
+
+<i>Option 1</i>
 If the file is still zipped, unzip the PRMan-for-Blender-master.zip file. 
 Take the PRMan-for-Blender-master folder and move it to the Addons folder for Blender.  To find this folder go to your Blender installation and navigate to the following area: Blender/2.75/scripts/addons
 For more options of places to install the addon follow [these instructions](http://www.blender.org/manual/getting_started/installing_blender/directorylayout.html)
 
-Option 2:  
+<i>Option 2</i>
 Open Blender and go to the user preferences screen.  Under the 'addons' tab select 'install from file' and locate the zipped "PRMan-for-Blender-master" folder.  Double click on the zipped folder and the addon will install.  
 
-####Enable the addon
-Activate the plugin with the checkbox under Add-ons. It is found at "Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine". 
-
+<b>Enable the addon</b>. Activate the plugin with the checkbox under Add-ons. It is found at "Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine". 
 Optionally click on (User Preferences) Save User Settings. This will activate the addon next time you start Blender as well.
 
-####Switch Renderer in blender
-Switch render engine to PRMan Render using the Info Editor bar. 
-
-Optionally click on Info Editor > File > Save Startup File.  This will save PRMan as the renderer when starting Blender.
+<b>Switch Renderer in blender</b>, switch render engine to PRMan Render using the Info Editor bar. Optionally click on Info Editor > File > Save Startup File. This will save PRMan as the renderer when starting Blender.
 
 <br><br>
 
