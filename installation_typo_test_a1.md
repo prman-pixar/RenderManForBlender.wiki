@@ -6,9 +6,12 @@
 ###Blender###
 <b>[Install Blender](http://www.blender.org/manual/getting_started/installing_blender/index.html)</b>, if you haven't already. The add-on require at least Blender version 2.75a.<br>
 
+<br>
+
 ###RenderMan###
 <b>[Download and Install RenderMan](http://rendermansite.pixar.com/view/get-renderman)</b>. At a minimum you need to install RenderMan Pro Server.  For the full experience and to use the Interactive Renderer, select "Show all packages" when installing and install any version of RenderMan Studio (even if you don't have Autodesk's Maya).  If you choose to *not* install RenderMan to the default location you will have to follow an additional step below, thus, it is recommended to install to the defaults.<br>
 
+<br>
 
 ###Add-on###
 <b>[Download this add-on](https://github.com/bsavery/PRMan-for-Blender/archive/master.zip)</b><br>
@@ -23,12 +26,14 @@ For more options of places to install the addon follow [these instructions](http
 <i>Option 2</i>
 Open Blender and go to the user preferences screen.  Under the 'addons' tab select 'install from file' and locate the zipped "PRMan-for-Blender-master" folder.  Double click on the zipped folder and the addon will install.  
 
+<br>
+
 <b>Enable the addon</b>. Activate the plugin with the checkbox under Add-ons. It is found at "Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine". 
 Optionally click on (User Preferences) Save User Settings. This will activate the addon next time you start Blender as well.
 
 <b>Switch Renderer in blender</b>, switch render engine to PRMan Render using the Info Editor bar. Optionally click on Info Editor > File > Save Startup File. This will save PRMan as the renderer when starting Blender.
 
-<br><br>
+<br><br><br>
 
 #Advanced Installation#
 ***Only use if Pixar's RenderMan Pro Server was installed to a non default location***
