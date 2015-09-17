@@ -1,7 +1,7 @@
 #Introduction#
 <b><i>Why advanced settings?</i></b><br><br>
 
-There are miscellaneous render settings that do not belong to any other category. These are collected in the Advanced section at <i>Properties > Render > Advanced</i>. They provide settings for general optimization as well as changing the behavior of the rendering process. <br>
+There are miscellaneous render settings that do not belong to any other category. These are collected in the <i>Advanced</i> section at <i>Properties > Render > Advanced</i>. They provide settings for general optimization as well as changing the behavior of the rendering process. <br>
 
 <br><br><br>
 
