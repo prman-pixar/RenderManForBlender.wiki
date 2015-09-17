@@ -17,9 +17,9 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 <br>
 
 ####Wordlist####
-<i>diffuse</i>, a dull material surface.<br>
+<i>diffuse</i>, a dull material surface. A layer of material characteristics that does not depend on the position of the observer.<br>
 <i>indirect</i>, bounced.<br>
-<i>specular</i>, a shiny reflective surface and/or transparent refractive material like glass or water.<br>
+<i>specular</i>, a shiny reflective surface and/or transparent refractive material like glass or water. A layer of material properties that dramatically depends on the position of the camera.<br>
 
 <br><br><br><br>
 
