@@ -1,6 +1,6 @@
 #Introduction#
 <b><i>What is an integrator?</i></b><br>
-In simple terms, the integrator responsible for solving the way light travels through the scene, which is the first stage in turning a virtual 3D scene into a 2D image.  Because light is capable of many complex effects, most rendering integrators only look for a subset of these effects in order to keep rendering times reasonable.  Renderman RIS has several available raytracing integrators, and each one is tuned for different uses and lighting situations.  
+In simple terms, the integrator is responsible for solving the way light travels through the scene, which is the first stage in turning a virtual 3D scene into a 2D image. Because light is capable of many complex effects, most rendering integrators only look for a subset of these effects in order to keep rendering times reasonable. RenderMan RIS has several available raytracing integrators, and each one is tuned for different uses and lighting situations.  
 <br><br>
 
 ####Available Integrators####
