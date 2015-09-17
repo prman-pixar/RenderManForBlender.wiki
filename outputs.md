@@ -1,6 +1,9 @@
 #Introduction#
 <b><i>What is output?</b></i><br>
-...<br><br>
+As the computer program use numbers to paint images the resulting color for each pixel can be observed in a viewing program as well as stored in an image format. This may be the combined result of the many various calculations. It is also possible to allow more flexible and precise control to image adjustments after initial rendering. This is done by additionally storing selected numbers from the image calculation process and using several images to dramatically or subtly adjust the image. 
+
+Be aware that storing additional values in images may add to the initial rendering time, data storage use, and introduce additional workflow complexity. However, in certain cases it may also remove the need to re-render frames or sequences while still achieving the desired result. 
+
 An <i>Interactive Rendering </i>mode is also available, but is limited and does not store images, and is therefore not considered to be an actual <i>output</i>.
 
 <br><br>
