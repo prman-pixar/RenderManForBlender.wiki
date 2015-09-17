@@ -14,11 +14,12 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 * <i>Passes</i>
 * <i>AOVs</i>
 
+#####Wordlist#####
+<i>diffuse</i>, dull.<br>
+<i>specular</i>, a shiny reflective surface or transparent refractive material (e.g. like glass).<br>
+<i>indirect</i>, bounced.<br>
 
-
-<br><br><br>
-
-<br>
+<br><br><br><br>
 
 #Output#
 <b><i>Properties > Render > Output</b></i><br>
@@ -77,11 +78,6 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 <b>Shadows</b>, displays a grayscale image of the shadows cast in the scene.<br>
 <b>Caustics</b>, displays reflected and refracted light projected towards receiving (diffuse) surfaces.<br>
 <b>Custom</b>, a customized AOV that can contain any combination of passes.<br>
-
-#####Wordlist#####
-<i>diffuse</i>, dull.<br>
-<i>specular</i>, a shiny reflective surface or transparent refractive material (e.g. like glass).<br>
-<i>indirect</i>, bounced.<br>
 
 <b>LPE String</b> <i>(string)</i>.  Box used to enter custom AOV variables and arguments (<i>for advanced users</i>).<br>
 <br>
