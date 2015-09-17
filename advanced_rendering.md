@@ -8,8 +8,8 @@ There are render settings that do not belong to any other category or section. T
 ####Wordlist####
 <i>Cache</i><br>
 <i>Cores</i><br>
-<i>RIB</i><br>
 <i>Recompile</i><br>
+<i>RIB</i><br>
 <i>Threads</i><br>
 
 <br><br><br><br>
