@@ -20,8 +20,7 @@ There are render settings that do not belong to any other category or section. T
 <b><i>Properties > Render > Advanced</i></b><br>
 <br><br>
 
-<b>Shading Rate</b> <i>(decimal number)</i>, where lower values provide finer details and values above one can be useful for faster preview calculations. May be overridden by attributes found in <i>Properties > Object > Shading and Visibility > Override Default Shading Rate</i>.<br>
-<br>
+<b>Shading Rate</b> <i>(decimal number)</i>, a value of one will provide near pixel level details as seen from the render camera. Lower values provide additionally finer details and values above one can be useful for faster preview calculations. May be overridden by attributes found in <i>Properties > Object > Shading and Visibility > Override Default Shading Rate</i>.<br><br>
 
 ####Pixel Filter####
 <b>Gaussian</b><br>
