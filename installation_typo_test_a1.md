@@ -26,8 +26,6 @@ For more options of places to install the addon follow [these instructions](http
 <i>Option 2</i>
 Open Blender and go to the user preferences screen.  Under the 'addons' tab select 'install from file' and locate the zipped "PRMan-for-Blender-master" folder.  Double click on the zipped folder and the addon will install.  
 
-<br>
-
 <b>Enable the addon</b>. Activate the plugin with the checkbox under Add-ons. It is found at "Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine". 
 Optionally click on (User Preferences) Save User Settings. This will activate the addon next time you start Blender as well.
 
