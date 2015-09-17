@@ -12,6 +12,16 @@ In simple terms, the integrator responsible for solving the way light travels th
 * Default
 * DebugShadingContext
 
+<br>
+
+####Wordlist####
+<i>Bi-Directional</i><br>
+<i>BXDF</i><br>
+<i>Debug</i><br>
+<i>Path Trace</i><br>
+<i>Vertex merging</i><br>
+
+
 <br><br>
 
 # Quick Overview #
@@ -26,8 +36,8 @@ In simple terms, the integrator responsible for solving the way light travels th
 
 ####VCM####
 <i>Features:</i> Bi-Directional path tracing with additional vertex merging.  Light paths are created from both the camera and a light source and traced independently.  Once both paths are finished a second stage attempts to connect those paths together at every bounce point.<br>
-<i>Strengths:</i> Good at rendering images with caustic effects or 'difficult' lighting (such as an indoor scene with recessed light sources).<br>
-<i>Weaknesses:</i> Less control over sampling.  Takes longer per sample than the Path Tracer, so should not be used in scenarios where the path tracer excels (outdoor or otherwise 'easy' lighting with no caustics). <br>
+<i>Strengths:</i> Good at rendering images with caustic effects or 'difficult' lighting, for example an indoor scene with recessed light sources.<br>
+<i>Weaknesses:</i> Less control over sampling. Takes longer per sample than the Path Tracer, so should not be used in scenarios where <i>PathTracer</i> excels, such as outdoor or otherwise 'easy' lighting without caustics.<br>
 <br>
 
 ####ValidateBxdf####
