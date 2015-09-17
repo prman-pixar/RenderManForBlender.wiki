@@ -1,6 +1,5 @@
 #General Setup#
-####[Install Blender](http://www.blender.org/manual/getting_started/installing_blender/index.html) 
-if you haven't already. The add-on require at least Blender version 2.75a. <br><br>
+<b>[Install Blender](http://www.blender.org/manual/getting_started/installing_blender/index.html)</b>, if you haven't already. The add-on require at least Blender version 2.75a. <br><br>
 
 ####[Download and Install RenderMan](http://rendermansite.pixar.com/view/get-renderman)
 
