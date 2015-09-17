@@ -1,4 +1,7 @@
 #Simple Installation#
+*For most users*
+
+<br>
 
 ###Blender###
 <b>[Install Blender](http://www.blender.org/manual/getting_started/installing_blender/index.html)</b>, if you haven't already. The add-on require at least Blender version 2.75a.<br>
@@ -28,7 +31,8 @@ Optionally click on (User Preferences) Save User Settings. This will activate th
 <br><br>
 
 #Advanced Installation#
+*Only use if Pixar's RenderMan Pro Server was installed to a non default location*
 
-*As a note, this is ONLY needed if Pixar's RenderMan Pro Server was installed to a non-default location*
+<br>
 
-The PRMan for Blender addon automatically finds the latest version of RenderMan Pro Server and sets itself up to use that.  However, if you installed RenderMan Pro Server to a non-default directory or want to use a specific version (not just the latest installed) you need an additional step.  Simply set the RMANTREE environment variable to point at the director where RenderMan Pro Server is set.  Instructions for setting environment variables for RenderMan are [here](https://renderman.pixar.com/resources/current/RenderMan/install.html). 
+The PRMan for Blender addon automatically finds the latest version of RenderMan Pro Server and sets itself up to use that. However, if you installed RenderMan Pro Server to a non-default directory or want to use a specific version (not just the latest installed) you need an additional step. Simply set the RMANTREE environment variable to point at the director where RenderMan Pro Server is set. Instructions for setting environment variables for RenderMan are [here](https://renderman.pixar.com/resources/current/RenderMan/install.html). 
