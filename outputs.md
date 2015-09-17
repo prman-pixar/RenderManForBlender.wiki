@@ -33,7 +33,7 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 <b>OpenEXR</b>, an image format that supports High Dynamic Range values.<br>
 <br>
 
-<b>Display Image</b>, <i>example:</i> "$OUT/images/{scene}_####.{file_type}"<br>. The final file name will pull in the {scene} and {file_type} parameters from the current blender filename and output preferences. The "####" tags are filled in with different frame numbers allowing animations to be rendered. The identifier $OUT is set in the Add-on Preferences at <i>Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences</i><br>
+<b>Display Image</b>, <i>example:</i> "$OUT/images/{scene}_####.{file_type}". The final file name will pull in the {scene} and {file_type} parameters from the current blender filename and output preferences. The "####" tags are filled in with different frame numbers allowing animations to be rendered. The identifier $OUT is set in the Add-on Preferences at <i>Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences</i>.<br>
 
 <i>Recommendation for projects:</i> Projects may be organized in folders and blender files stored in a subfolder called blend. With <i>OUT (Output Root)</i> set to "//../" each project path will be automatically changed relative to the current blender file. Additionally, <i>Save Versions</i> set to 32 automatically keeps track of file iterations during production and can be very helpful when troubleshooting. It is found in <i>Info > File > User Preferences > File</i>. 
 
