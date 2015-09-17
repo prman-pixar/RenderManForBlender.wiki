@@ -19,7 +19,7 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 ####Wordlist####
 <i>diffuse</i>, a dull material surface.<br>
 <i>indirect</i>, bounced.<br>
-<i>specular</i>, a shiny reflective surface or transparent refractive material like glass or water.<br>
+<i>specular</i>, a shiny reflective surface and/or transparent refractive material like glass or water.<br>
 
 <br><br><br><br>
 
