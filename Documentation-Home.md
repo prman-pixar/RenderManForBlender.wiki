@@ -1,7 +1,6 @@
 # Introduction
 This is the home of the PRMan for Blender addon.  The addon is a free way to try and learn how to use [Pixar's RenderMan](http://renderman.pixar.com/view/renderman) rendering software within the [Blender](http://www.blender.org/).  If you're just getting started, take a look at the links below. 
-* [[Where to get the addon|get_it]]
-* [[Installing the addon|installation]]
+* [[Downloading and installing the addon|installation]]
 * [[Issues and support|support]]
 
 # Rendering
