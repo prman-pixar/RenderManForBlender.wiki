@@ -27,7 +27,7 @@ For more options of places to install the addon follow [these instructions](http
 <b>Enable the addon</b>. Activate the plugin with the checkbox under Add-ons. It is found at *"Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine"*. 
 Optionally click on (User Preferences) *Save User Settings*. This will activate the addon next time you start Blender as well.
 
-<b>Switch Renderer in blender</b>, switch render engine to *PRMan Render* using the *Info Editor* bar. Optionally click on *Info Editor > File > Save Startup File*. This will save PRMan as the renderer when starting Blender.
+<b>Switch Renderer in blender</b>, switch render engine to *PRMan Render* using the *Info Editor* bar. Optionally click on *Info Editor > File > Save Startup File*. This will save PRMan as the default renderer when starting Blender.
 
 <br><br><br>
 
