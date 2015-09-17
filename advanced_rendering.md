@@ -3,7 +3,17 @@
 
 There are render settings that do not belong to any other category or section. They provide access to general optimization as well as changing the overall behavior of the rendering process. <br>
 
-<br><br><br>
+<br>
+
+####Wordlist####
+<i>Cache</i><br>
+<i>Cores</i><br>
+<i>RIB</i><br>
+<i>Recompile</i><br>
+<i>Threads</i><br>
+
+<br><br><br><br>
+
 
 
 #Advanced#
