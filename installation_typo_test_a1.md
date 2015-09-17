@@ -31,7 +31,7 @@ Optionally click on (User Preferences) Save User Settings. This will activate th
 <br><br>
 
 #Advanced Installation#
-*Only use if Pixar's RenderMan Pro Server was installed to a non default location*
+***Only use if Pixar's RenderMan Pro Server was installed to a non default location***
 
 <br>
 
