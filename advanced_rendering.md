@@ -44,14 +44,14 @@ There are render settings that do not belong to any other category or section. T
 <br>
 
 ####Action####
-<b>Export RIB Only</b>, exports .rib files for the scene but does not render them.  This allows a user to render the file at a later point using the PRMan command line utility.<br>
-<b>Export RIB and Render</b>, exports .rib files for the scene and then runs PRMan to render them.  Depending on the display driver selection, the rendered result will appear in either Blender's image editor or the 'it' viewer.<br>
+<b>Export RIB Only</b>, exports <i>.rib</i> files for the scene but does not render them.  This allows a user to render the file at a later point using the <i>PRMan command line utility</i>.<br>
+<b>Export RIB and Render</b>, exports <i>.rib</i> files for the scene and then runs <i>PRMan</i> to render them.  Depending on the display driver selection, the rendered result will appear in either Blender's image editor or the 'it' viewer.<br>
 <b>RIB Output Path</b> <i>(text, example) </i> "//../rib/Scene_####.rib", where "//" is the path of current blender file and the number signs "####" will be replaced by the current animation frame prefixed by zeroes as needed.<br>
 <br>
 
 ####Misc####
 <b>Output Stats</b> <i>(enable/disable)</i> used to print statistics to /tmp/stats.txt after rendering <br>
 <b>Open Last Stats</b>, used to conveniently open statistics file (if it exists).<br>
-<b>Always Recompile Textures</b> <i>(enable/disable)</i>.  Under normal circumstances the exporter will decide whether or not to run the <i>txmake</i> utility based on whether any textures have been changed since the last render.  Enabling this checkbox forces the utility to run every time the <i>render</i> button is pressed.<br>
-<b>Cache RIB Generation</b> <i>(enable/disable)</i><br>
+<b>Always Recompile Textures</b> <i>(enable/disable)</i>.  Under normal circumstances the exporter will run the <i>txmake</i> utility only on textures that have changed since the last render.  This saves valuable time during the export process.  Enabling this checkbox forces the utility to run on each texture every time the <i>render</i> button is pressed.<br>
+<b>Cache RIB Generation</b> <i>(enable/disable)</i>.  Under normal circumstances, the exporter will only generate <i>.rib</i> files for the geometry and/or materials that have been changed since the last render.  This can also save time during the export process.  Enabling this checkbox forces the exporter to generate <i>.rib</i> files for all objects and materials every time the <i>render</i> button is pressed.<br>
 <b>Rendering Threads</b> <i>(whole number)</i>, used to limit the amount of processor cores available to the rendering program. A value of -1 will use all cores except one, which may allow better interactivity <i>during</i> rendering. The number 0 will use all available cores.<br>
