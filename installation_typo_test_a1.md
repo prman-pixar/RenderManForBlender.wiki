@@ -1,15 +1,13 @@
-#General Setup Steps#
-##[Install Blender](http://www.blender.org/manual/getting_started/installing_blender/index.html)
+#General Setup#
+####[Install Blender](http://www.blender.org/manual/getting_started/installing_blender/index.html) if you haven't already. Please make sure to use at least version 2.75a. 
 
-If you haven't already
-
-##[Download and Install RenderMan](http://rendermansite.pixar.com/view/get-renderman)
+####[Download and Install RenderMan](http://rendermansite.pixar.com/view/get-renderman)
 
 At a minimum you need to install RenderMan Pro Server.  For the full experience and to use the Interactive Renderer, select "Show all packages" when installing and install any version of RenderMan Studio (even if you don't have Autodesk's Maya).  If you choose to *not* install RenderMan to the default location you will have to follow an additional step below, thus, it is recommended to install to the defaults.
  
-##Download this addon and install following the steps below
+####Download this addon and install following the steps below
 
-###Unzip and install the addon folder
+####Unzip and install the addon folder
 
 Option 1:  
 If the file is still zipped, unzip the PRMan-for-Blender-master.zip file. 
@@ -19,15 +17,17 @@ For more options of places to install the addon follow [these instructions](http
 Option 2:  
 Open Blender and go to the user preferences screen.  Under the 'addons' tab select 'install from file' and locate the zipped "PRMan-for-Blender-master" folder.  Double click on the zipped folder and the addon will install.  
 
-###Enable the addon
+####Enable the addon
 Activate the plugin with the checkbox under Add-ons. It is found at "Blender > Info Editor > File > User Preferences > Add-ons > (Categories) Render > Render: PRMan Render Engine". 
 
 Optionally click on (User Preferences) Save User Settings. This will activate the addon next time you start Blender as well.
 
-###Switch Renderer in blender
+####Switch Renderer in blender
 Switch render engine to PRMan Render using the Info Editor bar. 
 
 Optionally click on Info Editor > File > Save Startup File.  This will save PRMan as the renderer when starting Blender.
+
+<br><br>
 
 #Advanced Setup#
 
