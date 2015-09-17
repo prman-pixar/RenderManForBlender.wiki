@@ -1,5 +1,5 @@
 #Introduction#
-<b><i>What is sampling?</i></b><br>
+<b><i>What is sampling?</i></b><br><br>
 
 <i>In computer graphics images are precisely painted by a computer program based on numbers. To know what color to draw for each pixel the program needs to perform many calculations and then estimate the final color for that single pixel. The precision in the result is determined by the amount of meaningful computations performed which is also called taking samples.</i>
 
