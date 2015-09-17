@@ -1,4 +1,4 @@
-#General Setup#
+#Simple Installation#
 
 ###Blender###
 <b>[Install Blender](http://www.blender.org/manual/getting_started/installing_blender/index.html)</b>, if you haven't already. The add-on require at least Blender version 2.75a.<br>
@@ -27,7 +27,7 @@ Optionally click on (User Preferences) Save User Settings. This will activate th
 
 <br><br>
 
-#Advanced Setup#
+#Advanced Installation#
 
 *As a note, this is ONLY needed if Pixar's RenderMan Pro Server was installed to a non-default location*
 
