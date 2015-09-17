@@ -9,7 +9,7 @@
 <br>
 
 ###RenderMan###
-<b>[Download and Install RenderMan](http://rendermansite.pixar.com/view/get-renderman)</b>. At a minimum you need to install RenderMan Pro Server.  For the full experience and to use the Interactive Renderer, select "Show all packages" when installing and install any version of RenderMan Studio (even if you don't have Autodesk's Maya). If you choose to *not* install RenderMan to the default location you will have to additionally follow an advanced step below, thus, it is *recommended* to install to the defaults.<br>
+<b>[Download and Install RenderMan](http://rendermansite.pixar.com/view/get-renderman)</b>. At a minimum you need to install RenderMan Pro Server.  For the full experience and to use the Interactive Renderer, select "Show all packages" when installing and install any version of RenderMan Studio (even if you don't have Autodesk's Maya). If you choose to *not* install RenderMan to the default location you will have to additionally follow an advanced step below, thus, it is *recommended* to install to the default paths.<br>
 
 <br>
 
