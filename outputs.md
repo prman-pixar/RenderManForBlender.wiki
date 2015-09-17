@@ -14,6 +14,8 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 * <i>Passes</i>
 * <i>AOVs</i>
 
+<br>
+
 ####Wordlist####
 <i>diffuse</i>, a dull material surface.<br>
 <i>indirect</i>, bounced.<br>
