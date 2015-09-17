@@ -50,15 +50,9 @@ There are render settings that do not belong to any other category or section. T
 <b>RIB Output Path</b> <i>(text, example) </i> "//../rib/Scene_####.rib", where "//" is the path of current blender file and the number signs "####" will be replaced by the current animation frame prefixed by zeroes as needed.<br>
 <br>
 
-<b>Output Stats</b> <i>(enable/disable)</i> used to print statistics to /tmp/stats.txt after rendering.<br>
-
+####Misc####
+<b>Output Stats</b> <i>(enable/disable)</i> used to print statistics to /tmp/stats.txt after rendering <br>
 <b>Open Last Stats</b>, used to conveniently open statistics file (if it exists).<br>
-<br>
-
 <b>Always Recompile Textures</b> <i>(enable/disable)</i><br>
-<br>
-
 <b>Cache RIB Generation</b> <i>(enable/disable)</i><br>
-<br>
-
 <b>Rendering Threads</b> <i>(whole number)</i>, used to limit the amount of processor cores available to the rendering program. A value of -1 will use all cores except one, which may allow better interactivity <i>during</i> rendering. The number 0 will use all available cores.<br>
