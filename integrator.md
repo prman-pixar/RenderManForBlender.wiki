@@ -48,9 +48,9 @@ In simple terms, the integrator is responsible for solving the way light travels
 <br>
 
 ####PathTracer####
-<i>Features:</i> <br>
-<i>Strengths:</i> <br>
-<i>Weaknesses:</i> <br> 
+<i>Features:</i> Unidirectional path tracer with direct light sampling.  A ray is sent from the camera into the scene.  When it hits an object, the ray is either deflected, transmitted through, or absorbed depending on the characteristics of the object surface.  This behavior continues until the paths' energy runs out or a certain number of 'bounces' is hit.  At each bounce point the integrator also shoots a ray directly at a light source to see if that source is visible from the point.<br>
+<i>Strengths:</i> Can produce highly realistic images.  Naturally shows phenomenon that must be faked with other engines, such as indirect lighting, reflection and depth of field.<br>
+<i>Weaknesses:</i> Does not handle scenes with high degrees of indirect illumination well.  Does not render scenes with caustic effects well.  The <i>VCM</i> integrator should be used in these situations.<br> 
 <br>
 
 ####DirectLighting####
