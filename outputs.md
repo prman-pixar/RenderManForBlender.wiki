@@ -67,17 +67,21 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 <br>
 
 ####Channel Type####
-<b>Refraction</b>, displays light transmitted through a refractive surface (glass).<br>
+<b>Refraction</b>, displays light transmitted through a refractive surface.<br>
 <b>Subsurface</b>, displays light scattered beneath a surface.<br>
-<b>Indirectspecular</b>, displays the indirect (bounced) illumination from a specular (shiny) object.  Identical to Reflection AOV.<br>
-<b>Specular</b>, displays the illumination that hits a specular (shiny) object directly from a light source (no bounce lighting).<br>
-<b>Indirectdiffuse</b>, displays the indirect (bounced) illumination from a diffuse (dull) object.<br>
-<b>Diffuse</b>, displays the illumination that hits a diffuse (dull) object directly from a light source 
-(no bounce lighting).<br>
-<b>Reflection</b>, displays the illumination bounced off a reflective (specular) object.  Identical to IndirectSpecular AOV.<br>
+<b>Indirectspecular</b>, displays the indirect illumination from a specular object. Identical to Reflection AOV.<br>
+<b>Specular</b>, displays the illumination that hits a specular object directly from a light source without bounce lighting.<br>
+<b>Indirectdiffuse</b>, displays the indirect illumination from a diffuse object.<br>
+<b>Diffuse</b>, displays the illumination that hits a diffuse object directly from a light source without bounce lighting.<br>
+<b>Reflection</b>, displays the illumination bounced off a reflective (specular) object. It is identical to IndirectSpecular AOV.<br>
 <b>Shadows</b>, displays a grayscale image of the shadows cast in the scene.<br>
 <b>Caustics</b>, displays reflected and refracted light projected towards receiving (diffuse) surfaces.<br>
 <b>Custom</b>, a customized AOV that can contain any combination of passes.<br>
+
+#####Wordlist#####
+<i>diffuse</i>, dull.<br>
+<i>specular</i>, a shiny reflective surface or transparent refractive material (e.g. like glass).<br>
+<i>indirect</i>, bounced.<br>
 
 <b>LPE String</b> <i>(string)</i>.  Box used to enter custom AOV variables and arguments (<i>for advanced users</i>).<br>
 <br>
