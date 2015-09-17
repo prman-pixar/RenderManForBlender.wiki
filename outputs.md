@@ -1,5 +1,5 @@
 #Introduction#
-<b><i>What is output?</b></i><br>
+<b><i>What is output?</b></i><br><br>
 As the computer program use numbers to paint images the resulting color for each pixel can be observed in a viewing program as well as stored in an image format. This may be the <i>combined</i> and expected result of the many various calculations. It is also possible to allow more flexible and precise control to image adjustments after initial rendering. This is done by additionally storing selected numbers from the image calculation process and using several images to dramatically or subtly adjust the resulting image. These may be standard <i>passes</i> or any <i>arbitrary output variables</i>.
 
 Be aware that storing additional values in images may have some undesired consequences. Those may be adding to the initial rendering time and data storage use, introducing additional workflow complexity, and more or less break the theoretically ideal WYSIWYG-workflow and the flexibility of creating art in real 3D-space, become a hinder to moving the camera or making larger changes in 3D, and then increase the additional calculation time. However, in certain cases and workflows it may also remove the need to re-render frames or sequences while still achieving the desired result. 
