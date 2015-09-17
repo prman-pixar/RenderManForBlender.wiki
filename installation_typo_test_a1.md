@@ -1,6 +1,6 @@
 #General Setup#
 ####[Install Blender](http://www.blender.org/manual/getting_started/installing_blender/index.html) 
-if you haven't already. Please make sure to use at least version 2.75a. 
+if you haven't already. Please make sure to use at least version 2.75a. <br>br>
 
 ####[Download and Install RenderMan](http://rendermansite.pixar.com/view/get-renderman)
 
