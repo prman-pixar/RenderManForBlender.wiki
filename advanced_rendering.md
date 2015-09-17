@@ -37,7 +37,7 @@ There are render settings that do not belong to any other category or section. T
 ####Action####
 <b>Export RIB Only</b><br>
 <b>Export RIB and Render</b><br>
-<b>RIB Output Path</b> <i>(text, example) </i> "//../rib/Scene_####.rib", where // is path of current blender file and #### is current frame prefixed by zeroes as needed.<br>
+<b>RIB Output Path</b> <i>(text, example) </i> "//../rib/Scene_####.rib", where "//" is the path of current blender file and the number signs "####" will be replaced by the current animation frame prefixed by zeroes as needed.<br>
 <br>
 
 <b>Output Stats</b> <i>(enable/disable)</i> used to print statistics to /tmp/stats.txt after rendering.<br>
