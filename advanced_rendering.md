@@ -1,7 +1,7 @@
 #Introduction#
 <b><i>Why advanced settings?</i></b><br><br>
 
-There are render settings that do not belong to any other category or section. They provide settings for general optimization as well as changing the overall behavior of the rendering process. <br>
+There are render settings that do not belong to any other category or section. They provide control for general optimization as well as changing the overall behavior of the rendering process. <br>
 
 <br><br><br>
 
