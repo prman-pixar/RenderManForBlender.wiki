@@ -4,7 +4,7 @@ As the computer program use numbers to paint images the resulting color for each
 
 Be aware that storing additional values in images may have some undesired consequences. Those may be adding to the initial rendering time and data storage use, introducing additional workflow complexity, and more or less break the theoretically ideal WYSIWYG-workflow and the flexibility of creating art in real 3D-space, become a hinder to moving the camera or making larger changes in 3D, and then increase the additional calculation time in compositing. However, in certain cases and workflows it may also remove the need to re-render frames or sequences while still achieving the desired result. 
 
-An <i>Interactive Rendering </i>mode is also available, and is used to allow previewing and some interactive control over the expected output. However, since <i>interactive</i> control require dramatic computational limitations this mode does not show the full quality of the result and is therefore not considered to be an actual <i>output</i>. There are many techniques available to speed up rendering of previews in order to gain control over the <i>output</i>. 
+An <i>Interactive Rendering </i>mode is also available, and is used to allow previewing and some interactive control over the expected <i>output</i>. However, since <i>interactive</i> control require dramatic computational limitations this mode does not show the full quality of the result and is therefore not considered to be an actual <i>output</i>. There are many techniques available to speed up rendering of previews in order to gain control over the <i>output</i>. 
 
 <br><br>
 
