@@ -1,7 +1,7 @@
 #Introduction#
 <b><i>What is motion blur?</i></b><br><br>
 
-<i>In traditional motion picture photography the shutter is a rotating disc with an opening the size of a given angle. <i>Motion Blur Shutter times</i> are specified with values ranging from 0.00 to 1.00, where 0.50 is in the middle of a frame's duration. </i>
+<i>In traditional motion picture photography the shutter is a rotating disc with an opening the size of a given angle. <i>Motion Blur Shutter times</i> are specified with values ranging from 0.00 to 1.00. </i>
 
 <br><br>
 
