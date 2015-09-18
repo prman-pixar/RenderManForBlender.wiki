@@ -46,7 +46,7 @@ There are render settings that do not belong to any other category or section. T
 ####Action####
 <b>Export RIB Only</b>, exports <i>.rib</i> files for the scene but does not render them.  This allows a user to render the file at a later point using the <i>PRMan command line utility</i>.<br>
 <b>Export RIB and Render</b>, exports <i>.rib</i> files for the scene and then runs <i>PRMan</i> to render them.  Depending on the display driver selection, the rendered result will appear in either Blender's image editor or the 'it' viewer.<br>
-<b>RIB Output Path</b> <i>(text, example) </i> "//../rib/Scene_####.rib", where "//" is the path of current blender file and the number signs "####" will be replaced by the current animation frame prefixed by zeroes as needed.<br>
+<b>RIB Output Path</b> <i>(text, example) </i> //../rib/{blend}_####.rib, where "//" is the path of current blender file. *".."* means go up one folder. *"/rib/"* is a useful subfolder for scene description files. The identifier *{blend}* is conveniently labeled with the matching scene name. The number signs "####" will be replaced by the current animation frame prefixed by zeroes as needed. Alternatively the identifier *$OUT* can be used instead of *"//"*, which is set in the add-on preferences.<br>
 <br>
 
 ####Misc####
