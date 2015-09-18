@@ -48,19 +48,21 @@ In simple terms, the integrator is responsible for solving the way light travels
 <br>
 
 ####PathTracer####
-<i>Features:</i> Unidirectional path tracer with direct light sampling.  A ray is sent from the camera into the scene.  When it hits an object, the ray is either deflected, transmitted through, or absorbed depending on the characteristics of the object surface.  This behavior continues until the paths' energy runs out or a certain number of 'bounces' is hit.  At each bounce point the integrator also shoots a ray directly at a light source to see if that source is visible from the point.<br>
-<i>Strengths:</i> Can produce highly realistic images.  Naturally shows phenomenon that must be faked with other engines, such as indirect lighting, reflection and depth of field.<br>
-<i>Weaknesses:</i> Does not handle scenes with high degrees of indirect illumination well.  Does not render scenes with caustic effects well.  The <i>VCM</i> integrator should be used in these situations.<br> 
+<i>Features:</i> Unidirectional path tracer with direct light sampling.  A light ray is sent from the camera into the scene.  When it hits an object, the ray is either deflected, transmitted through, or absorbed depending on the characteristics of the object surface.  This behavior continues until the paths' energy runs out or a certain number of 'bounces' is hit.  At each bounce point the integrator also shoots a ray directly at a light source to see if that source is visible from the point.<br>
+<i>Strengths:</i> Produces realistically lit scenes without having to spend time manually adding in phenomena such as bounce lighting or reflections.<br>
+<i>Weaknesses:</i> Does not handle scenes with high amounts of indirect illumination well.  Also does not do well with caustic effects, although they can be enabled if desired.  If your scenes have either of these, the <i>VCM</i> integrator is often more efficient.<br> 
 <br>
 
 ####DirectLighting####
-<i>Features:</i> <br>
-<i>Strengths:</i> <br>
-<i>Weaknesses:</i> <br>
+<i>Features:</i> Direct lighting engine.  A ray is sent from the camera into the scene.  When the ray hits an object, the integrator will send a new ray in the direction of a light source to determine if the point will be visible to the source.<br>
+<i>Strengths:</i> Quick results.  Creates images with less noise than the <i>PathTracer</i> or <i>VCM</i> integrators.  Good for preview images.  Very simple controls.<br>
+<i>Weaknesses:</i> Does not account for indirect lighting, volumetric, reflection or refraction effects.<br>
 <br>
 
 ####Default####
-See ...<br>
+<i>Features:</i> Shadeless lighting engine.  Places a light in the scene at the same location as the camera and then uses a raytracing method similar to <i>DirectLighting</i>.<br>
+<i>Strengths:</i> Very fast.  Useful for tracking down the source of image issues by removing the lighting element.<br>
+<i>Weaknesses:</i> Highly unrealistic lighting.  Not only ignores all light sources in the scene, but also ignores shadow, indirect lighting, volumetric, reflection and refraction effects.
 <br>
 
 ####DebugShadingContext####
