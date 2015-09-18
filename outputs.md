@@ -1,9 +1,9 @@
 #Introduction#
 <b><i>What is output?</b></i><br><br>
 
-As the computer program use numbers to paint images the resulting color for each pixel can be observed in a viewing program as well as stored in an image format. This may be the <i>combined</i> and expected result of the many various calculations. It is also possible to allow more flexible and precise control over image adjustments after initial rendering. This is done by additionally storing selected numbers from the image calculation process and using several images to dramatically or subtly adjust the resulting image. These may be standard <i>passes</i> or any <i>arbitrary output variables</i>.
+As the computer program use numbers to paint images the resulting color for each pixel can be observed in a viewing program as well as stored in an image format. This may be the <i>combined</i> and expected result of the many various calculations. It is also possible to allow more flexible and precise control over image adjustments after initial rendering. This is done by additionally storing selected numbers from the image calculation process. These may be standard <i>passes</i> or any <i>arbitrary output variables</i>.
 
-An <i>Interactive Rendering </i>mode is also available, and is used to allow previewing and some interactive control over the expected <i>output</i>. However, since <i>interactive</i> control require dramatic computational limitations this mode does not show the full quality of the result and is therefore not considered to be an actual <i>output</i>. There are many techniques available to speed up rendering of previews in order to gain control over the <i>output</i>. 
+An <i>Interactive Rendering </i>mode is also available, and is used to allow previewing and some interactive control over the expected <i>output</i>. However, since <i>interactive</i> control require dramatic computational limitations this mode does not show the full quality of the result and is therefore not considered to be an actual <i>output</i>.  
 
 <br><br>
 
