@@ -1,7 +1,7 @@
 #Introduction#
 <b><i>What is motion blur?</i></b><br><br>
 
-<i>In traditional motion picture photography the shutter is a rotating disc with an opening the size of a given angle. For 24 FPS a rather natural shutter angle is 180 degrees, which allows blurring of moving objects during half of a frame's duration. </i>
+<i>In traditional motion picture photography the shutter is a rotating disc with an opening the size of a given angle. <i>Motion Blur Shutter times</i> are specified with values ranging from 0.00 to 1.00, where 0.50 is in the middle of a frame's duration. </i>
 
 <br><br>
 
@@ -16,5 +16,3 @@
 <b>Shutter Close</b>, determines when the last motion segment ends during a frame's duration.<br>
 <b>Shutter Open Speed</b>, softness of the shutter opening where values above zero fades the beginning of motion blur.<br>
 <b>Shutter Close Speed</b>, hardness of the closing shutter where values below one fades the end of motion blur effect.<br>
-
-<i>Motion Blur Shutter times</i> are specified with values ranging from 0.00 to 1.00, where 0.50 is in the middle of a frame's duration.
