@@ -40,7 +40,7 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 
 <b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized post process feature used to selectively and brutally reduce certain noise in the end of a rendering process.<br>
 <i>Recommendation:</i> if you are running the render from inside Blender, this feature can cause significant slowdowns unless the 'it' display driver is used.<br>
-*Weaknesses:* One pixel thin bright edges may be chewed. Denoise still need a fairly high enough amount of samples to avoid artifacts. 
+*Weaknesses:* One pixel thin bright edges may be chewed. Denoise still need a fairly high enough amount of samples to avoid artifacts. In some cases other tricks are more effective.
 
 <br><br><br>
 
