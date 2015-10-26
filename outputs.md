@@ -29,10 +29,10 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 <b>It,</b> a specialized viewing software.<br>
 <b>PNG</b>, an image format with web-support and high (lossless) compression.<br>
 <b>TIFF</b>, a standard image data container (format).<br>
-<b>OpenEXR</b>, an image format that supports High Dynamic Range values.<br>
+<b>OpenEXR</b>, an standard image container (format) that supports High Dynamic Range values.<br>
 <br>
 
-<b>Display Image</b>, <i>example:</i> "$OUT/images/{blend}_####.{file_type}". The identifier "$OUT" is set in the Add-on Preferences at <i>Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences</i>. "/images/" will organize the images in this folder. Using {scene} as filename will name them with the current matching blender filename. The number tags "####" are filled in with different frame numbers allowing animations to be rendered. Finally, by using ".{file_type}" the correct suffix according to chosen <i>Display Driver </i> will be automatically set.<br>
+<b>Display Image</b>, <i>example:</i> "$OUT/images/{blend}_####.{file_type}". The identifier "$OUT" is set in the Add-on Preferences at <i>Info Editor > User Preferences > Add-ons > Render: PRMan Render Engine > Preferences</i>. "/images/" will organize the images in this folder. The identifier {blend} will automatically be replaced with the current matching blender filename. The number tags "####" are filled in with different frame numbers allowing an animation to be rendered as an image sequence. Finally, by using ".{file_type}" the correct suffix according to chosen <i>Display Driver </i> will be automatically set.<br>
 
 <i>Recommendation for projects:</i> Projects may be organized in folders and blender files stored in a subfolder called blend. With <i>OUT (Output Root)</i> set to "//../" each project path will be automatically changed relative to the current blender file. Additionally, <i>Save Versions</i> set to 32 automatically keeps track of file iterations during production and can be very helpful when troubleshooting. It is found in <i>Info > File > User Preferences > File</i>. This safer approach to production require a project folder and a blend subfolder to avoid an inconvenient mess of files. A *"Default"* project folder with a *"blend"* subfolder is practical for simple tests. 
 
