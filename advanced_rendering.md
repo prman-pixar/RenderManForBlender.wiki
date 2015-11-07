@@ -25,9 +25,9 @@ There are render settings that do not belong to any other category or section. T
 ####Pixel Filter####
 <b>Gaussian</b>  This filter changes each pixels color by averaging it with the surrounding pixels.  This is a good all around filter to use although it sometimes blurs out fine detail.</i><br>
 <b>Sinc</b>  This filter works to remove high frequency noise while leaving details intact.  Can cause ringing artifacts around high contrast areas though.</i><br>
-<b>Box</b><i>  This filter also changes a pixels color by averaging it with the surrounding pixels, but in a different way than Gaussian filtering.</i><br>
-<b>Size X</b>  <i>The size of the horizontal region the filter will sample from.</i><br>
-<b>Size Y</b>  <i>The size of the vertical region the filter will sample from.</i><br>
+<b>Box</b>  This filter also changes a pixels color by averaging it with the surrounding pixels, but in a different way than Gaussian filtering.<br>
+<b>Size X</b>  The size of the horizontal region the filter will sample from.<br>
+<b>Size Y</b>  The size of the vertical region the filter will sample from.<br>
 <br>
 
 <b>Light Localized Sampling</b>, <i>(enable/disable)</i> This feature is designed to reduce noise in scenes with multiple light sources.<br>
