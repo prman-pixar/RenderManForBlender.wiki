@@ -34,13 +34,13 @@ There are render settings that do not belong to any other category or section. T
 <br>
 
 ####Bucket Order####
-<b>Random</b><br>
-<b>Spiral Rendering</b><br>
-<b>Hilber Spacefilling Curve</b><br>
-<b>Reverse Vertical</b><br>
-<b>Reverse Horizontal</b><br>
-<b>Vertical</b><br>
-<b>Horizontal</b><br>
+<b>Random</b>  Render boxes will appear across the image in a random order.<br>
+<b>Spiral Rendering</b>  Render boxes will appear in the center of the image and expand in a clockwise spiral.<br>
+<b>Hilber Spacefilling Curve</b>  Render boxes will appear in 'groups' across the image.<br>
+<b>Reverse Vertical</b>  Opposite of <i>vertical</i>, lines move from bottom to top.<br>
+<b>Reverse Horizontal</b>  Opposite of <i>Horizontal</i>, lines move from right to left.<br>
+<b>Vertical</b>  Render boxes will move down the image one row at a time top to bottom.<br>
+<b>Horizontal</b>  Render boxes will move across the image one column at a time left to right.<br>
 <br>
 
 ####Action####
