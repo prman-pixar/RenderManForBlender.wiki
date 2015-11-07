@@ -16,10 +16,10 @@ In simple terms, the integrator is responsible for solving the way light travels
 <br>
 
 ####Wordlist####
-<i>Bi-Directional</i><br>
-<i>BXDF</i><br>
+<i>Path Trace</i> Path Tracing is the main method PRMan's RIS mode uses to render a scene.  A virtual light ray is sent into the scene from the camera.  That light ray then strikes an object in the scene.  Depending on the BXDF assigned to the object, the light ray will either be reflected or transmitted.  The ray will continue to bounce around until it either runs out of energy or reaches a 'bounce' limit set by the user.  To aid in rendering the direct illumination, at each bounce point the renderer will also attempt to connect that point directly to a light source.<br>
+<i>Bi-Directional Path Tracing</i> BDPT is a more complex version of <i>Path Tracing</i>.  In addition to the light rays traced from the camera, rays are also sent into the scene from the light sources.  Once both of these rays have reached their maximum bounces, the renderer then attempts to connect the bounce points of each path together.<br>
+<i>BXDF</i> is an acronym for <i>bi-directional scattering distribution function</i>.  A BXDF is assigned to an object surface and tells the renderer how light is scattered when it hits that object.<br>
 <i>Debug</i><br>
-<i>Path Trace</i><br>
 <i>Vertex merging</i><br>
 
 
@@ -36,7 +36,7 @@ In simple terms, the integrator is responsible for solving the way light travels
 <br>
 
 ####VCM####
-<i>Features:</i> Bi-Directional path tracing with additional vertex merging.  Light paths are created from both the camera and a light source and traced independently.  Once both paths are finished a second stage attempts to connect those paths together at every bounce point.<br>
+<i>Features:</i> Bi-Directional path tracing with additional vertex merging.<br>
 <i>Strengths:</i> Good at rendering images with caustic effects or 'difficult' lighting, for example an indoor scene with recessed light sources.<br>
 <i>Weaknesses:</i> Less control over sampling. Takes longer per sample than the Path Tracer, so should not be used in scenarios where <i>PathTracer</i> excels, such as outdoor or otherwise 'easy' lighting without caustics.<br>
 <br>
@@ -48,7 +48,7 @@ In simple terms, the integrator is responsible for solving the way light travels
 <br>
 
 ####PathTracer####
-<i>Features:</i> Unidirectional path tracer with direct light sampling.  A light ray is sent from the camera into the scene.  When it hits an object, the ray is either deflected, transmitted through, or absorbed depending on the characteristics of the object surface.  This behavior continues until the paths' energy runs out or a certain number of 'bounces' is hit.  At each bounce point the integrator also shoots a ray directly at a light source to see if that source is visible from the point.<br>
+<i>Features:</i> Unidirectional path tracer with direct light sampling.<br>
 <i>Strengths:</i> Produces realistically lit scenes without having to spend time manually adding in phenomena such as bounce lighting or reflections.<br>
 <i>Weaknesses:</i> Does not handle scenes with high amounts of indirect illumination well.  Also does not do well with caustic effects, although they can be enabled if desired.  If your scenes have either of these, the <i>VCM</i> integrator is often more efficient.<br> 
 <br>
