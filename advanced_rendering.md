@@ -6,11 +6,11 @@ There are render settings that do not belong to any other category or section. T
 <br>
 
 ####Wordlist####
-<i>Cache</i><br>
-<i>Cores</i><br>
+<i>Cache</i> is a component that stores data so future requests for that data can be served faster; the data stored in a cache might be the result of an earlier computation, or the duplicate of data stored elsewhere.<br>
+<i>Core</i> is the main processing machine inside a computer's central processing unit (CPU).  Most modern CPU's have multiple cores.<br>
 <i>Recompile</i><br>
-<i>RIB</i><br>
-<i>Threads</i><br>
+<i>RIB</i> is a file that PRMan uses to store information about the scene it is rendering.  RIB files can contain geometry information, lights, materials, camera information, animation data and even references to other RIBs.<br>
+<i>Threads</i>are individual tasks that a program executes.  With modern CPUs, multiple threads can be run in parallel.<br>
 
 <br><br><br><br>
 
