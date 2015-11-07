@@ -30,7 +30,7 @@ There are render settings that do not belong to any other category or section. T
 <b>Size Y</b><br>
 <br>
 
-<b>Light Localized Sampling</b>, <i>(enable/disable)</i> This feature is designed to reduce noise in scenes with multiple light sources, however it currently causes problems with PxrLayered materials so it may be beneficial to disable it.<br>
+<b>Light Localized Sampling</b>, <i>(enable/disable)</i> This feature is designed to reduce noise in scenes with multiple light sources.<br>
 <br>
 
 ####Bucket Order####
