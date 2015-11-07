@@ -23,9 +23,9 @@ There are render settings that do not belong to any other category or section. T
 <b>Shading Rate</b> <i>(decimal number)</i>, a value of one will provide near pixel level details as seen from the render camera. Lower values provide additionally finer details and values above one can be useful for faster preview calculations. May be overridden by attributes found in <i>Properties > Object > Shading and Visibility > Override Default Shading Rate</i>.<br><br>
 
 ####Pixel Filter####
-<b>Gaussian</b><br>
-<b>Sinc</b><br>
-<b>Box</b><br>
+<b>Gaussian</b>This filter changes each pixels color by averaging it with the surrounding pixels.  This is a good all around filter to use although it sometimes blurs out fine detail.</i><br>
+<b>Sinc</b>This filter works to remove high frequency noise while leaving details intact.  Can cause ringing artifacts around high contrast areas though.</i><br>
+<b>Box</b><i>This filter also changes a pixels color by averaging it with the surrounding pixels, but in a different way than Gaussian filtering.</i><br>
 <b>Size X</b><br>
 <b>Size Y</b><br>
 <br>
