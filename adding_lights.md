@@ -1,3 +1,4 @@
-#Introduction<br>
+#Overview<br>
 The different lamps in PRMan are very similar to those used in Cycles, and are added in the same way.<br><br>
-In the 3D scene window press <i>shift-A</i> and select one of the lamp types from the dropdown list.  This will add the lamp along with pre-selecting the light type in the lamps parameter tab.  In order to access the rest of the lamp's settings, click on the 'Add Renderman Node Tree' button.
+In the 3D scene window press <i>shift-A</i> and select one of the lamp types from the dropdown list.  This will add the lamp along with pre-selecting the light type in the lamps parameter tab.  In order to access the rest of the lamp's settings, click on the 'Add Renderman Node Tree' button.<br><br>
+If you have the node page open you will notice that the appropriate PRMan light node is automatically created and linked.  If you change the light type, a node will be created and linked for the new light type, but the old one will remain on the page, unlinked.
