@@ -5,4 +5,13 @@ PRMan has several different lamp types, each one geared towards a specific use.<
 * <i>Rectangular</i>: The light is a 2D rectangular shape with dimensions set by the <i>sizeX</i> and <i>sizeY</i> parameters.<br>
 * <i>Disk</i>: The light is a 2D circular disk with the radius set by the <i>radius</i> parameter.<br>
 * <i>Sphere</i>:  The light is a 3D sphere with the radius set by the <i>radius</i> parameter.<br>
-* <i>Cylindrical</i>:  The light is a 3D cylinder with the radius and length set by the <i>radius</i> and <i>length</i> parameters.<br>
+* <i>Cylindrical</i>:  The light is a 3D cylinder with the radius and length set by the <i>radius</i> and <i>length</i> parameters.
+
+
+<i>Spot</i>: This lamp is a classic spotlight shape.  The cone angle and inner cone penumbra are set using the <i>angle</i> and <i>blend</i> settings in the blender light object tab.
+
+<i>Distant</i>: This lamp is the equivalent of Cycles <i>sun</i> lamp.  it sends parallel light rays into a scene from an infinitely far distance away.  Useful for simulating sunlight.
+
+<i>Point</i>: PRMan has no true point light, so this setting is mainly for maintaining compatibility with pre existing Blender projects.  It creates a very small invisible sphere light in the scene.
+
+
