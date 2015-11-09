@@ -14,4 +14,6 @@ PRMan has several different lamp types, each one geared towards a specific use.<
 
 <i>Point</i>: PRMan has no true point light, so this setting is mainly for maintaining compatibility with pre existing Blender projects.  It creates a very small invisible sphere light in the scene.
 
+<i>Environment</i>: This light surrounds the scene and illuminates it from an infinitely far distance away.  It can either have a solid color or a lat-long environment map driving the illumination.  <i>See 'Light Shaders' for more information</i>
 
+<i>Sky</i>: This creates a realistic clear sky background with an integrated sun light source.  <i>See 'Light Shaders' for more information</i>
