@@ -6,5 +6,5 @@ If you have the node page open you will notice that the appropriate PRMan light 
 ##Lamp Object Data options
 * <i>Shape</i>: This option selects the lamp type.  The various options are explained on the [Light Types](https://github.com/bsavery/PRMan-for-Blender/wiki/light_types) page.
 * <i>Node Tree</i>: This gives the name of the node tree assigned to this lamp.
-* <i>Illuminates by default</i>: This ties into the [light linking](https://github.com/bsavery/PRMan-for-Blender/wiki/light_linking) function.
+* <i>Illuminates by default</i>: This setting ties in with the [light linking](https://github.com/bsavery/PRMan-for-Blender/wiki/light_linking) function and determines how the lamp affects objects..
 * <i>Shading rate</i>: This determines the quality of the light shading.  If you notice banding effects this should be lowered, however this will increase render times.
