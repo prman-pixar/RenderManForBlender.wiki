@@ -6,4 +6,4 @@ If you have the node page open you will notice that the appropriate PRMan light 
 ##Lamp Object Data options
 * <i>Shape</i>: This option selects the lamp type.  The various options are explained on the <i>[Light Types](https://github.com/bsavery/PRMan-for-Blender/wiki/light_types)</i> page.
 * <i>Node Tree</i>: This gives the name of the node tree assigned to this lamp.
-* <i>Illuminates by default</i>: This ties into the light linking function.
+* <i>Illuminates by default</i>: This ties into the <i>[light linking](https://github.com/bsavery/PRMan-for-Blender/wiki/light_linking)</i> function.
