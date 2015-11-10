@@ -4,4 +4,6 @@ In the 3D scene window press <i>shift-A</i> and select one of the lamp types fro
 If you have the node page open you will notice that the appropriate PRMan light shader node is automatically created and linked.  If you change the light type, a shader node will be created and linked for the new light type, but the old one will remain on the page, unlinked.
 
 ##Lamp Object Data options
-* <i>Shape</i>: This option selects the lamp type.  The various options are explained on the <i>[
+* <i>Shape</i>: This option selects the lamp type.  The various options are explained on the <i>[Light Types](https://github.com/bsavery/PRMan-for-Blender/wiki/light_types)</i> page.
+* <i>Node Tree</i>: This gives the name of the node tree assigned to this lamp.
+* <i>Illuminates by default</i>: This ties into the light linking function.
