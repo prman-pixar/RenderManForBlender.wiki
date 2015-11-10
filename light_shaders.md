@@ -13,4 +13,3 @@ Each light object in the scene has a <i>Light Shader</i> applied to it.  This sh
 * <i>Exposure</i>: This sets the power of the light.  Each whole number effectively doubles the illumination of the one before it.
 * <i>Color Temperature</i>: If selected this option overrides the main color swatch and substitutes a blackbody color that is set with the temperature option.
 * <i>Emission Texture</i>: Colors the light's emission with a texture map.  The resolution sliders should be set to the resolution of the image used.  The scale and offset sliders have the same function as they do in the PxrTexture node.
-* <i>Component Weights</i>: These two sliders scale the lights <i>diffuse</i> and <i>specular</i> influence.
