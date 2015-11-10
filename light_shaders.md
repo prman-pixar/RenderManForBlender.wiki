@@ -8,4 +8,4 @@ Each light object in the scene has a <i>Light Shader</i> applied to it.  This sh
 * <i>PxrStdEnvMapLight</i>: This light shader is valid whenever the <i>Environment Light</i> lamp is selected.
 
 ##Shader options
-Please refer to the [Renderman documentation](https://renderman.pixar.com/resources/current/RenderMan/risLights.html) for more information on the shader settings and what they do.
+Please refer to the [Renderman documentation](http://renderman.pixar.com/resources/current/RenderMan/risLights.html) for more information on the shader settings and what they do.
