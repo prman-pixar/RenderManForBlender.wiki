@@ -16,11 +16,11 @@ In simple terms, the integrator is responsible for solving the way light travels
 <br>
 
 ####Wordlist####
-<i>Path Tracing:</i> Path Tracing is the main method PRMan's RIS mode uses to render a scene.  A virtual light ray is sent into the scene from the camera.  That light ray then strikes an object in the scene.  Depending on the BXDF assigned to the object, the light ray will either be reflected or transmitted.  The ray will continue to bounce around until it either runs out of energy or reaches a 'bounce' limit set by the user.  To aid in rendering the direct illumination, at each bounce point the renderer will also attempt to connect that point directly to a light source.<br>
+<i>Path Tracing:</i> Path Tracing is the main method PRMan's RIS mode uses to render a scene.  A virtual light ray is sent into the scene from the camera.  That light ray then strikes an object in the scene.  Depending on the BXDF assigned to the object, the light ray will either be reflected, absorbed, or transmitted.  The ray will continue to bounce around until it either runs out of energy or reaches a 'bounce' limit set by the user.  To aid in rendering the direct illumination, at each bounce point the renderer will also attempt to fire a ray from that point directly to one of the light sources in the scene.  This source is picked through a sophisticated procedure that looks at a lights intensity, its distance to the object, and its distance to the camera.<br>
 <i>Bi-Directional Path Tracing:</i> BDPT is a more complex version of <i>Path Tracing</i>.  In addition to the light rays traced from the camera, rays are also sent into the scene from the light sources.  Once both of these rays have reached their maximum bounces, the renderer then attempts to connect the bounce points of each path together.<br>
 <i>BXDF:</i> An acronym for <i>bi-directional scattering distribution function</i>.  A BXDF is assigned to an object surface and tells the renderer how light is scattered when it hits that object.<br>
 <i>Debug</i><br>
-<i>Vertex merging</i><br>
+<i>Vertex Merging:</i> An advanced method for solving difficult specular and caustic light paths.  Based on a variation of progressive photon mapping and usually combined with a bi-directional path tracer.<br>
 
 
 <br><br>
