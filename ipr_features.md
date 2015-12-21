@@ -16,4 +16,4 @@ It should be mentioned that not all scene edits will be immediately reflected in
 <b>Edits that require a restart of IPR:</b><br>
 *Changes in light types (area to spot, etc..)<br>
 *Any changes in geometry.  This includes moving objects, adding or deleting them, or changing settings in the displacement shader<br>
-*Changes to camera parameters such as DOF (depth of Field) or motion blur<br>
+*Changes to camera parameters such as DOF (depth of field) or motion blur<br>
