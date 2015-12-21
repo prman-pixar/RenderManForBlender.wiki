@@ -1,0 +1,2 @@
+#Using Interactive Preview Rendering (IPR)<br><br>
+<i>RenderMan Studio for Maya</i> must be installed in order to use IPR, as the 'it' viewer is part of that installation.  Please refer to the [Installation instructions](https://github.com/bsavery/PRMan-for-Blender/wiki/installation#renderman) for how to install RenderMan Studio for Maya.<br>
