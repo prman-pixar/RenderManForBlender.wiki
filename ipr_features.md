@@ -10,10 +10,10 @@ PRMan's new RIS engine allows for an artist to see a realtime preview of what th
 It should be mentioned that not all scene edits will be immediately reflected in the IPR session.  In some cases the session must be closed and restarted to see changes.<br><br>
 <b>Edits that result in instantaneous updates:</b><br>
 *Changes to material BXDF's, BXDF parameters, and pattern nodes<br>
-*Changes in lighting intensity/color<br>
+*Changes in lighting intensity, color and position<br>
 *Changes in camera position<br>
 *Lights are added to scene<br><br>
-<b>Edits that require a restart of IPR:</b><br>
-*Changes in light types (area to spot, etc..)<br>
-*Any changes in geometry.  This includes moving objects, adding or deleting them, or changing settings in the displacement shader<br>
+<b>Edits that require a restart:</b><br>
+*Changes in light geometry (size, type)<br>
+*Any changes in scene geometry.  This includes moving objects, adding or deleting them, or changing settings in the displacement shader<br>
 *Changes to camera parameters such as DOF (depth of field) or motion blur<br>
