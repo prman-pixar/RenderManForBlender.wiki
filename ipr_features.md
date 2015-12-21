@@ -11,7 +11,7 @@ It should be mentioned that not all scene edits will be immediately reflected in
 <b>Edits that result in instantaneous updates:</b><br>
 *Changes to material BXDF's, BXDF parameters, and pattern nodes<br>
 *Changes in lighting intensity/color<br>
-*Changes incamera position<br>
+*Changes in camera position<br>
 *Lights are added to scene<br><br>
 <b>Edits that require a restart of IPR:</b><br>
 *Changes in light types (area to spot, etc..)<br>
