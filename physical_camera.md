@@ -6,6 +6,7 @@ Some of the effects the physical camera can display are:
 * <i>Vignetting</i>.  This is a slight darkening of the image edges due to lens artifacts or the shadow cast by a lens hood.<br>
 * <i>Lens Distortion</i>.  This is an image distorion that is created by the lens of the camera.  In severe cases it can cause straight lines to appear curved and completely alter the proportions of an image.<br>
 * <i>Shutter Artifacts</i>.  A camera shutter can be either a global shutter or a rolling shutter.  Rolling shutters are common on digital cameras and can introduce a specific 'leaning' image distortion on moving objects.<br>
-* <i>Tilt Lens</i>.  Tilt lenses are commonly used in architecture photography and allow a picture to be taken looking 'up' without the normal vanishing point distortion that angle causes.<br>
+* <i>Tilt Lens</i>.  Tilt lenses are commonly used in architecture photography and allow a picture to be taken looking 'up' without the normal vanishing point distortion that angle causes.<br><br>
+Descriptions of the camera parameters and what they control can be found in the official [Renderman Documentation](https://renderman.pixar.com/resources/current/RenderMan/PxrCamera.html)
 
 <b>Example Photos</b>:TODO
