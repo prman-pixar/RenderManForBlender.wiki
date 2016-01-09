@@ -16,7 +16,7 @@ _Note_ Pixel Variance only applies to adaptive sampling, When pixelvariance is g
 <b>Max Samples</b>, used to limit the maximum amount of samples any pixel may receive.  Rendering will stop at this point even if the pixel variance value is not reached.  if the pixel variance is set to 0 then every pixel will render for this many samples.<br>
 <b>Specular Depth</b>, used to limit the maximum amount of bounces for reflections and refractions.<br> 
 <b>Diffuse Depth</b>, used to limit the maximum allowed bounces for diffuse (dull) light-rays.<br>
-<b>Integrator</b>, used to select the rendering algorithm for sampling the 3D scene and produce an image.  For more details refer to the [*Integrator*](https://github.com/bsavery/PRMan-for-Blender/wiki/integrator) page. In general, <i>PathTracer</i> and <i>VCM</i> are most useful.<br.<br>
+<b>Integrator</b>, used to select the rendering algorithm for sampling the 3D scene and produce an image.  For more details refer to the [*Integrator*](https://github.com/bsavery/PRMan-for-Blender/wiki/integrator) page. In general, <i>PathTracer</i> and <i>VCM</i> are most useful.<br><br>
 <i>Helpful Tip</i>: The max depths don't need to be set very high in order to capture most lighting interactions.  Unless you have transparent/refractive objects (like glass) both diffuse and specular depth limits can be set as low as 2 or 3.<br><br>
 
 The sampling <i>Depth</i> budgets may be <i>overridden</i> with <i>Trace sets</i> or per object in <i>Properties > Object > Ray Tracing > Override Default Ray Tracing</i>. Integrator specific attributes may also limit their effect.
