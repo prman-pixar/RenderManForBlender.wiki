@@ -4,6 +4,8 @@
 In simple terms, the integrator is responsible for solving the way light travels through the scene, which is the first stage in turning a virtual 3D scene into a 2D image. Because light is capable of many complex effects, most rendering integrators only look for a subset of these effects in order to keep rendering times reasonable. RenderMan RIS has several available raytracing integrators, and each one is tuned for different uses and lighting situations.<br>
 A brief summary of each integrator is listed below.  If you are looking for detailed information on the settings for each integrator, links into the main Renderman documentation are also provided.  
 <br><br>
+<i>Helpful Tip</i>: The Path Tracer and the VCM integrator are the only two options designed to create realistic images.  All of the other integrators are designed for troubleshooting or debugging.<br>
+<i>Helpful Tip 2</i>: While this is not a hard and fast rule, in many cases the Path Tracer excels at outdoor scenes or scenes lit with Image Based Lighting (IBL).  The VCM integrator is more useful for interior scenes or other situations with complex indirect lighting.
 
 ####Available Integrators####
 * [Visualizer](https://renderman.pixar.com/resources/current/RenderMan/PxrVisualizer.html)
