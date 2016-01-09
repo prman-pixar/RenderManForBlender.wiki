@@ -1,17 +1,18 @@
 #Introduction#
 <b><i>What is an integrator?</i></b><br><br>
 
-In simple terms, the integrator is responsible for solving the way light travels through the scene, which is the first stage in turning a virtual 3D scene into a 2D image. Because light is capable of many complex effects, most rendering integrators only look for a subset of these effects in order to keep rendering times reasonable. RenderMan RIS has several available raytracing integrators, and each one is tuned for different uses and lighting situations.  
+In simple terms, the integrator is responsible for solving the way light travels through the scene, which is the first stage in turning a virtual 3D scene into a 2D image. Because light is capable of many complex effects, most rendering integrators only look for a subset of these effects in order to keep rendering times reasonable. RenderMan RIS has several available raytracing integrators, and each one is tuned for different uses and lighting situations.<br>
+A brief summary of each integrator is listed below.  If you are looking for detailed information on the settings for each integrator, links into the main Renderman documentation are also provided.  
 <br><br>
 
 ####Available Integrators####
-* Visualizer
-* VCM
-* ValidateBxdf
-* PathTracer
-* DirectLighting
-* Default
-* DebugShadingContext
+* [Visualizer](https://renderman.pixar.com/resources/current/RenderMan/PxrVisualizer.html)
+* [VCM](https://renderman.pixar.com/resources/current/RenderMan/PxrVCM.html)
+* [ValidateBxdf](https://renderman.pixar.com/resources/current/RenderMan/PxrValidateBxdf.html)
+* [PathTracer](https://renderman.pixar.com/resources/current/RenderMan/PxrPathTracer.html)
+* [DirectLighting](https://renderman.pixar.com/resources/current/RenderMan/PxrDirectLighting.html)
+* [Default](https://renderman.pixar.com/resources/current/RenderMan/PxrDefault.html)
+* [DebugShadingContext](https://renderman.pixar.com/resources/current/RenderMan/PxrDefault.html)
 
 <br>
 
@@ -25,7 +26,7 @@ In simple terms, the integrator is responsible for solving the way light travels
 
 <br><br>
 
-# Quick Overview #
+# Overview #
 
 <b><i>Properties > Render > Sampling > Integrator</i></b><br><br>
 
@@ -70,41 +71,3 @@ In simple terms, the integrator is responsible for solving the way light travels
 <i>Strengths:</i> <br>
 <i>Weaknesses:</i> <br>
 <br><br><br><br>
-
-# Integrators in Depth #
-
-<b><i>Properties > Render > Sampling > Integrator</i></b><br><br>
-
-<br><br>
-
-##Visualizer##
-
-####Style####
-<b>st</b>, normalized st-coordinates (?).<br>
-<b>normals</b><br> 
-<b>flat</b>, a random flat color is used for each <i>Trace set</i> or object pass <i>id</i>. (?)<br>
-<b>shaded</b>, simple N dot V shading providing camera <i>facing ratio</i>. Inverted normals are flipped.(?)<br>
-<b>bxdf</b>, as if the scene was lit by a single light attached very close to the camera.(?)<br><br>
-
-<b>Wireframe</b>, <i>(enable/disable)</i> used to overlay image with wireframe.<br>
-<b>normalCheck</b>, <i>(enable/disable)</i> used to reveal inverted normals as bright orange.<br>
-<br><br>
-
-##VCM##
-<br><br>
-
-##ValidateBxdf##
-<br><br>
-
-##PathTracer##
-<br><br>
-
-##DirectLighting##
-<br><br>
-
-##Default##
-See ...
-<br><br>
-
-##DebugShadingContext##
-<br><br>
