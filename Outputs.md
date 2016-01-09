@@ -37,7 +37,7 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 <i>Recommendation for projects:</i> Projects may be organized in folders and blender files stored in a subfolder called blend. With <i>OUT (Output Root)</i> set to "//../" each project path will be automatically changed relative to the current blender file. Additionally, <i>Save Versions</i> set to 32 automatically keeps track of file iterations during production and can be very helpful when troubleshooting. It is found in <i>Info > File > User Preferences > File</i>. This safer approach to production require a project folder and a blend subfolder to avoid an inconvenient mess of files. A *"Default"* project folder with a *"blend"* subfolder is practical for simple tests. 
 
 <b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized post process feature used to selectively and brutally reduce certain noise in the end of a rendering process.<br>
-<i>Recommendation:</i> if you are running the render from inside Blender, this feature can cause significant slowdowns unless the 'it' display driver is used.<br>
+<i>Helpful Tip:</i> if you are running the render from inside Blender, you should select the 'IT' output to use the denoiser.  Due to the way Renderman feeds images back to Blender, use of the denoiser and any other option from within Blender will cause a significant slowdown that will outweigh any advantages.  If you select the 'IT' output the image is not fed back into Blender and this issue is avoided.<br>
 *Weaknesses:* One pixel thin bright edges may be chewed. Denoise still need a fairly high enough amount of samples to avoid artifacts. In some cases other tricks are more effective.
 
 <br><br><br>
