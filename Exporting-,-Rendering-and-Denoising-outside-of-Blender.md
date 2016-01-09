@@ -12,4 +12,4 @@ Why would you want to render this way?<br>
 * Render the .rib file(s)<br>
 ** For Windows: Locate the PRMan executable.  If you performed a default installation it will be located at C:\Program Files\Pixar\RenderManProServer-20.x\bin.  Once you have located the .exe you can select all the .rib files and drag them onto the PRMan icon.  It will then batch render the files one at a time.<br>
 ** For Linux:  the PRMan executable.  If you performed a default installation it will be located at \opt\pixar\RenderManProServer-20.x\bin.  Linux does not have drag and drop capability so you will have to enter each filename individually or use some kind of script generator to do batch rendering.<br>
-Commands to use to start rendering: ./prman -cwd <i>Path to .rib file</i> <i>Path to next .rib file</i> <i>etc....</i>
+Commands to use to start rendering: ./prman -cwd <i>(path to .rib file)</i> <i>(path to next .rib file)</i> <i>etc....</i>
