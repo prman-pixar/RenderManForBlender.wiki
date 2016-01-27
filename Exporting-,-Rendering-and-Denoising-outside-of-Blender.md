@@ -17,7 +17,7 @@ Commands to use to start rendering: ./prman -cwd <i>(path to the directory the .
 * After PRMan finishes its rendering, you will find multiple images in the output directory you specified.<br><br>
 
 #External Denoising Workflow#
-* If you selected the 'denoise post process' button on the output tab, you will find a series of large EXR files in the same directory as your output images.  These images contain a number of specialized Arbitrary Output Variables (AOV) that the denoiser uses to clean up an image.  In order to manually use the denoiser, first create a .txt text file that has the path name of every EXR you want to denoise.  For example, if you have 10 frames you want to denoise at C:/Program Files/Renderman you would enter the following:<br><br>
+* If you selected the 'denoise post process' button on the output tab, you will find a series of large EXR files in the same directory as your output images.  These images contain a number of specialized Arbitrary Output Variables (AOV) that the denoiser needs.  In order to manually use the denoiser, first create a .txt text file that has the path name of every EXR you want to denoise.  For example, if you have 10 frames you want to denoise at C:/Program Files/Renderman you would enter the following into a blank text file:<br><br>
 C:/Program Files/Renderman/frame_0001_denoise.exr<br>
 C:/Program Files/Renderman/frame_0002_denoise.exr<br>
 Etc......<br><br>
@@ -25,4 +25,5 @@ Etc......<br><br>
 * Navigate to the location of the denoise executable.  It is in the same 'bin' folder as the PRMan executable.
 * Run the denoiser in batch mode with crossframe denoising on the image sequence:<br>
 "denoise --crossframe -v variance -b on C:/Program Files/Renderman/framelist.txt" <i>(without quotes)</i>
-* After the denoiser has run on the images, a new set of image files will be created that have '_filtered' on the end of the filename.  These are the resulting denoised images.
+* After the denoiser has run on the images, a new set of image files will be created that have '_filtered' on the end of the filename.  These are the resulting denoised images.<br><br>
+<i>The steps to use the denoiser are the same for Linux, just use Linux paths in place of the Windows ones.
