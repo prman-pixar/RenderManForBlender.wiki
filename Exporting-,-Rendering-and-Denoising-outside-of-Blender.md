@@ -9,8 +9,12 @@ Why would you want to render this way?<br>
 <i>Note</i>: While the <i>txmake</i> executable was mentioned above, thanks to recent additions to the exporter virtually all of it's options can be accessed from within Blender.<br><br>
 
 #External Rendering Workflow#
-* Set Blender to only export the .rib files.  This option is found in the 'advanced' dropdown of the Rendering options tab.  Remember if you're rendering an animation you should put '####' in the output file name to allow for frame numbers to be added.<br>
-* Render the .rib file(s)<br>
+* Set Blender to only export the .rib files.  This option is found in the 'advanced' dropdown of the Rendering options tab.  Remember, if you're rendering an animation you should add '_####' in the output file name to allow for frame numbers to be inserted.  if you wish to use the denoiser, be sure to select the 'denoise post process' option in the output panel.  Be aware that this will not automatically run the denoiser after rendering, rather it tells PRMan to generate several AOV's in the output image that the denoiser needs to work properly.<br>
+* Render the .rib file(s) by pressing the 'animation' button.<br>
 ** For Windows: Locate the PRMan executable.  If you performed a default installation it will be located at C:\Program Files\Pixar\RenderManProServer-20.x\bin.  Once you have located the .exe you can select all the .rib files and drag them onto the PRMan icon.  It will then batch render the files one at a time.<br>
-** For Linux: Navigate to the PRMan executable.  If you performed a default installation it will be located at \opt\pixar\RenderManProServer-20.x\bin.  Linux does not have drag and drop capability so you will have to enter each filename individually or use some kind of script generator to do batch rendering.<br>
-Commands to use to start rendering: ./prman -cwd <i>(path to .rib file)</i> <i>(path to next .rib file)</i> <i>etc....</i>
+** For Linux: Navigate to the PRMan executable through a terminal window.  If you performed a default installation it will be located at \opt\pixar\RenderManProServer-20.x\bin.  Linux does not have drag and drop capability so you will have to enter each filename individually or use some kind of script generator to do batch rendering.<br>
+Commands to use to start rendering: ./prman -cwd <i>(path to the directory the .rib files are in) (path to .rib file) (path to next .rib file) etc....</i><br>
+* After PRMan finishes its rendering, you will find multiple images in the output directory you specified.<br><br>
+
+#External Denoising Workflow#
+* If you selected the 'denoise post process' button on the output tab, you will find a series of large EXR files in the same directory as your output images.
