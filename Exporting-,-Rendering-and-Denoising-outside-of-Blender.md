@@ -24,6 +24,6 @@ Etc......<br><br>
 * Once this file is created save it to the same directory as your EXR files.
 * Navigate to the location of the denoise executable.  It is in the same 'bin' folder as the PRMan executable.
 * Run the denoiser in batch mode with crossframe denoising on the image sequence:<br>
-"denoise --crossframe -v variance -b on C:/Program Files/Renderman/framelist.txt" <i>(without quotes)</i>
+"denoise --crossframe -v variance -b on C:/Program Files/Renderman/<i>name of framelist file</i>.txt" <i>(without quotes)</i>
 * After the denoiser has run on the images, a new set of image files will be created that have '_filtered' on the end of the filename.  These are the resulting denoised images.<br><br>
 <i>The steps to use the denoiser are the same for Linux, just use Linux paths in place of the Windows ones.
