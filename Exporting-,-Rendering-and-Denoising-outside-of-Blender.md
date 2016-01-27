@@ -17,4 +17,7 @@ Commands to use to start rendering: ./prman -cwd <i>(path to the directory the .
 * After PRMan finishes its rendering, you will find multiple images in the output directory you specified.<br><br>
 
 #External Denoising Workflow#
-* If you selected the 'denoise post process' button on the output tab, you will find a series of large EXR files in the same directory as your output images.
+* If you selected the 'denoise post process' button on the output tab, you will find a series of large EXR files in the same directory as your output images.  These images contain a number of specialized Arbitrary Output Variables (AOV) that the denoiser uses to clean up an image.  In order to manually use the denoiser, first create a .txt text file that has the path name of every EXR you want to denoise.  For example, if you have 10 frames you want to denoise at C:/Program Files/Renderman you would enter the following:<br><br>
+C:/Program Files/Renderman/frame_0001_denoise.exr<br>
+C:/Program Files/Renderman/frame_0002_denoise.exr<br>
+Etc......<br>
