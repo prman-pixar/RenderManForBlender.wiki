@@ -12,7 +12,8 @@ It should be mentioned that not all scene edits will be immediately reflected in
 *Changes to material BXDF's, BXDF parameters, and pattern nodes<br>
 *Changes in lighting intensity, color and position<br>
 *Changes in camera position<br>
-*Lights are added to scene<br><br>
+*Lights are added to scene<br>
+*Lights are deleted from a scene<br><br>
 <b>Edits that require a restart:</b><br>
 *Changes in light geometry (size, type)<br>
 *Any changes in scene geometry.  This includes moving objects, adding or deleting them, or changing settings in the displacement shader<br>
