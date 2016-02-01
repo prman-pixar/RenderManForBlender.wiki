@@ -1,7 +1,8 @@
 #Introduction
 <b><i>What is Interactive Rendering?</i></b><br><br>
 
-PRMan's new RIS engine allows for an artist to see a realtime preview of what the final render will look like.  This is called <i>Interactive Preview Rendering</i>.  It is a special mode where PRMan is actively running (typically at lower sample/quality settings) while aspects of a scene are still being modified.  This is especially helpful for creating shaders and lights, as the image displayed during the IPR session is an actual render, not a simulation or approximation.<br><br>
+PRMan's new RIS engine allows for an artist to see a realtime preview of what the final render will look like.  This is called <i>Interactive Preview Rendering</i>, and is very similar to Cycles' live viewport feature.  It is a special mode where PRMan is actively running while aspects of a scene are still being modified.  Like Cycles, the sampling level can be independently set at a lower level than the main render.  These settings can be found in the 'Interactive and Preview Rendering' tab.<br><br>
+This mode is especially helpful for creating shaders and lights, as the image displayed during the IPR session is an actual render, not a simulation or approximation.<br><br>
 
 
 #IPR Features
