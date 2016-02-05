@@ -17,11 +17,15 @@
 * Test all Geometry type
 
 ## Todo
-* Custom display driver for blender (needed for interactive rendering)
 * More pattern nodes
 * Workflow organization
 * Settings cleanup
-* RIB archive generation
 * Documentation 
 * Tutorials
 * Scene setting presets
+
+## InProgress
+* RIB archive generation
+* Custom display driver for blender (needed for interactive rendering)
+* Macro System
+* Renderman Self UI
