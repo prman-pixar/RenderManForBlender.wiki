@@ -58,4 +58,5 @@ Interactive Rendering is rendering mode that allows instant updates to a render 
 * [[Object Settings|object_settings]]
 * [[Light Linking|light_linking]]
 * [[OSL|osl]]
+* [[Meta Operators|metaOperators]]
 
