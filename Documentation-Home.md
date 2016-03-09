@@ -57,5 +57,5 @@ Interactive Rendering is rendering mode that allows instant updates to a render 
 * [[Rendering Smoke/Flame|smoke]]
 * [[Object Settings|object_settings]]
 * [[Light Linking|light_linking]]
-
+* [[OSL|osl]]
 
