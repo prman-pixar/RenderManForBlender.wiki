@@ -13,7 +13,7 @@ If you are used to [rendering in Blender](https://www.blender.org/manual/render/
 * [[Outputs (AOVs)|outputs]]
 * [[Advanced Settings|advanced_rendering]]
 * [[Exporting , Rendering and Denoising outside of Blender]]
-* [[Sampling settings and suggestions]]
+* [[Path tracing, sampler settings and noise reduction tips]]
 
 <br>
 
@@ -60,4 +60,3 @@ Interactive Rendering is rendering mode that allows instant updates to a render 
 * [[Light Linking|light_linking]]
 * [[OSL|osl]]
 * [[Meta Operators|metaOperators]]
-
