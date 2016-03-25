@@ -22,3 +22,5 @@ The simplest and most direct way of reducing noise is to increase the max sample
 * Look at the edges of any shadows and the highlights on any specular materials.  Are they noisy?  If so increase both the  'numLightSamples' and 'numBxdfSamples' parameters in powers of two until both clean up.  While you can set the light/BXDF parameters to different numbers, often this will create additional noise rather than clean it up.  For all intents the numbers should always be the same.
 * Switch over to the PxrPathTracer and update the 'maxSamples' 'numLightSamples' and 'numBxdfSamples' to the same numbers you had set in the DirectLighting integrator.
 * Render again and this time look at any indirectly lit areas.  If there is noise you should raise the 'numIndirectSamples' parameter in powers of two until this disappears.
+
+While this method of tweaking does take some time to perform, the differences in render time over merely increasing the max samples can often be significant.  Especially if you also use the adaptive sampler.
