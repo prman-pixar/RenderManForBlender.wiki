@@ -38,7 +38,7 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 
 <b>Denoise Post-Process</b> <i>(enable/disable)</i>, a specialized post process feature used to selectively and brutally reduce certain noise in the end of a rendering process.<br>
 <i>Helpful Tip:</i> if you are running the render from inside Blender, you should select the 'IT' output to use the denoiser.  Due to the way Renderman feeds images back to Blender, use of the denoiser and any other option from within Blender will cause a significant slowdown that will outweigh any advantages.  If you select the 'IT' output the image is not fed back into Blender and this issue is avoided.<br>
-*Weaknesses:* One pixel thin bright edges may be chewed. Denoise still need a fairly high enough amount of samples to avoid artifacts. In some cases other tricks are more effective.
+*Weaknesses:* The denoiser is not a magic pill for removing noise, and if it is used with extremely grainy images artifacting can occur.  For best results an image should be rendered to relatively high quality and the denoiser used to remove the last traces of noise.
 
 <br><br><br>
 
