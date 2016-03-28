@@ -14,7 +14,7 @@ There are several different types of rays used in PRMan depending on what part o
 Image noise is an unfortunate side effect of the path tracing process.  It occurs when pixels aren't sampled enough times to account for every possible light path in a scene.  Doing so is pretty much impossible, so the goal is to reduce the noise to a level where it isn't perceptible.  There are several different sources of noise, and each one can be reduced using certain parameters in the sampler settings.  The following parameter examples use the PxrPathTracer integrator.
 * <i>Aliasing noise, DoF noise and motion blur noise</i>: This noise is caused by an insufficient number of camera rays being traced.
 * <i>Diffuse/Specular/Refraction/Subsurface indirect noise</i>: This noise is caused by insufficient indirect rays being fired for a particular surface type.  this noise is most noticeable in shadowed or indirectly lit areas.
-* <i>Specular/Shadow noise</i>: This noise is caused by insufficient light/BXDF samples.
+* <i>Specular highlight/Shadow edge noise</i>: This noise is caused by insufficient light/BXDF samples.
 
 #Reducing Noise#
 The simplest and most direct way of reducing noise is to increase the max samples parameter, however this is not ideal and can lead to massive render times.  Camera rays are the most expensive ray to generate, but they themselves are not responsible for many of the noise sources in a scene, so the goal should be to keep the max sample parameter as low as possible and use the indirect and light/BXDF sample parameters to reduce most of the noise.  A sample workflow is as follows:
