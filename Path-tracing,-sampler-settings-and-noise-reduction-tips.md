@@ -26,4 +26,4 @@ The simplest and most direct way of reducing noise is to increase the max sample
 * Switch over to the PxrPathTracer and update the 'maxSamples' 'numLightSamples' and 'numBxdfSamples' to the same numbers you had set in the DirectLighting integrator.
 * Render again and this time look at any indirectly lit areas.  If there is noise you should raise the 'numIndirectSamples' parameter in powers of two until this noise is reduced to an acceptable level.
 
-While this method of tweaking does take some time to perform, the differences in render time over merely increasing the max samples can often be significant, especially when images have large amounts of fine geometry, motion blur or DoF.
+While this method of rendering doesn't lead to much (if any) time reduction in simple scenes like a Cornell Box, once you start adding in heavy displacement, geometry, motion blur and DoF the benefits in render time can be significant.
