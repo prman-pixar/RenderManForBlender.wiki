@@ -40,7 +40,13 @@ Examples:<br><br>
 ![](https://github.com/jdent02/wiki-images/blob/master/4bxdf.png)<br>
 At 4 bxdf/light samples the shadow edge is clean enough to continue.
 * Switch over to the PxrPathTracer and update the 'maxSamples' 'numLightSamples' and 'numBxdfSamples' to the same numbers you had set in the DirectLighting integrator.
-* Render again and this time look at any indirectly lit areas.  If there is noise you should raise the 'numIndirectSamples' parameter in powers of two until this noise is reduced to an acceptable level.
+* Render again and this time look at any indirectly lit areas.  If there is noise you should raise the 'numIndirectSamples' parameter in powers of two until this noise is reduced to an acceptable level.<br><br>
+Examples:<br><br>
+1 indirect sample:<br>
+![](https://github.com/jdent02/wiki-images/blob/master/1%20indirect.png)<br><br>
+4 indirect samples:<br>
+![](https://github.com/jdent02/wiki-images/blob/master/4%20indirect.png)<br>
+In this case we can see that even 4 indirect samples isn't quite enough to get rid of the bounce light noise.  raising it to 8 should be enough.
 * After your ray counts are set, you can re-enable adaptive rendering by setting the variance to the appropriate level.  This will likely save rendering time in areas of the image that are flat and with little detail.
 
 While this method of rendering doesn't lead to much (if any) time reduction in simple scenes like a Cornell Box, once you start adding in heavy displacement, geometry, motion blur and DoF the benefits in render time can be significant.
