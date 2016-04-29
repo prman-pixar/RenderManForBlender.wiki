@@ -18,7 +18,11 @@ There are several different sources of noise, and each one can be reduced using 
 * <i>Specular highlight/Shadow edge noise</i>: This noise is caused by insufficient light/BXDF samples.
 
 #Reducing Noise#
-The simplest and most direct way of reducing noise is to increase the max samples parameter to an extremely large value (like 1024 or 2048) and use the 'variance' setting to enable adaptive sampling.  This is not ideal and can lead to long render times if abused.  Camera rays are the most expensive ray to generate, but they themselves are not responsible for many of the noise sources in a scene, so the goal should be to keep the max sample parameter as low as possible and use the indirect and light/BXDF sample parameters to reduce most of the noise.  A sample workflow is as follows:
+The simplest and most direct way of reducing noise is to increase the max samples parameter to an extremely large value (like 1024 or 2048) and use the 'variance' setting to enable adaptive sampling.  This is not ideal and can lead to long render times if abused.  Camera rays are the most expensive ray to generate, but they themselves are not responsible for many of the noise sources in a scene, so the goal should be to keep the max sample parameter as low as possible and use the indirect and light/BXDF sample parameters to reduce most of the noise.<br><br>
+Take the following images:<br><br>
+![](https://github.com/jdent02/wiki-images/blob/master/Full%20Render-no%20opto.png)<br><br>
+![](https://github.com/jdent02/wiki-images/blob/master/Optomized%20render.png)<br><br>
+Both are pretty much noise free, but the second one rendered a full minute faster than the first.  A sample workflow for achieving this time reduction is as follows:
 * Switch to the Default integrator, this removes all shadows and indirect lighting.  Set the 'variance' control to '0' so adaptive rendering is disabled.  
 * Render a section of the scene that features high detail, displacement and/or motion blur/DoF.  Look at the image.  Is the detail aliased (i.e. looks like a staircase rather than a smooth line)?  Is the motion trail noisy?  If so increase the max samples parameter in powers of two (1, 2, 4, 8, 16, 32, etc) until the noise resolves to an acceptable level.
 * Switch to the DirecLighting Integrator, this adds shadows and specular reflection but not indirect lighting.  Update the 'maxSamples' parameter to the number you settled on from the last step.
