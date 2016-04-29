@@ -46,7 +46,7 @@ Examples:<br><br>
 ![](https://github.com/jdent02/wiki-images/blob/master/1%20indirect.png)<br><br>
 4 indirect samples:<br>
 ![](https://github.com/jdent02/wiki-images/blob/master/4%20indirect.png)<br>
-In this case we can see that even 4 indirect samples isn't quite enough to get rid of the bounce light noise.  raising it to 8 should be enough.
+In this case we can see that even 4 indirect samples isn't quite enough to get rid of the bounce light noise.  Raising it to 8 should be enough.
 * After your ray counts are set, you can re-enable adaptive rendering by setting the variance to the appropriate level.  This will likely save rendering time in areas of the image that are flat and with little detail.
 
 While this method of rendering doesn't lead to much (if any) time reduction in simple scenes like a Cornell Box, once you start adding in heavy displacement, geometry, motion blur and DoF the benefits in render time can be significant.
