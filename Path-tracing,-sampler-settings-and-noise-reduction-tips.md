@@ -32,7 +32,13 @@ Examples:<br><br>
 ![](https://github.com/jdent02/wiki-images/blob/master/64%20sample%20detail.png)<br>
 At 64 samples the motion blur has lost it's speckled appearance.  This should be an acceptable detail level for the camera rays.
 * Switch to the DirecLighting Integrator, this adds shadows and specular reflection but not indirect lighting.  Update the 'maxSamples' parameter to the number you settled on from the last step.
-* Render a portion of the scene that contains shadow edges or specular highlights.  Are they noisy?  If so increase both the  'numLightSamples' and 'numBxdfSamples' parameters in powers of two until both clean up.  While you can set the light/BXDF parameters to different numbers, often this will create additional noise rather than clean it up.  For all intents the numbers should always be the same.
+* Render a portion of the scene that contains shadow edges or specular highlights.  Are they noisy?  If so increase both the  'numLightSamples' and 'numBxdfSamples' parameters in powers of two until both clean up.  While you can set the light/BXDF parameters to different numbers, often this will create additional noise rather than clean it up.  For all intents the numbers should always be the same.<br.<br>
+Examples:<br><br>
+1 bxdf/light sample:<br>
+![](https://github.com/jdent02/wiki-images/blob/master/1bxdf.png)<br><br>
+4 bxdf/light samples:<br>
+![](https://github.com/jdent02/wiki-images/blob/master/4bxdf.png)<br>
+At 4 bxdf/light samples the shadow edge is clean enough to continue.
 * Switch over to the PxrPathTracer and update the 'maxSamples' 'numLightSamples' and 'numBxdfSamples' to the same numbers you had set in the DirectLighting integrator.
 * Render again and this time look at any indirectly lit areas.  If there is noise you should raise the 'numIndirectSamples' parameter in powers of two until this noise is reduced to an acceptable level.
 * After your ray counts are set, you can re-enable adaptive rendering by setting the variance to the appropriate level.  This will likely save rendering time in areas of the image that are flat and with little detail.
