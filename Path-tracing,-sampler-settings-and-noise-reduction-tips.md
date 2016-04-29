@@ -24,7 +24,13 @@ Take the following images:<br><br>
 ![](https://github.com/jdent02/wiki-images/blob/master/Optomized%20render.png)<br><br>
 Both are pretty much noise free, but the second one rendered a full minute faster than the first.  A sample workflow for achieving this time reduction is as follows:
 * Switch to the Default integrator, this removes all shadows and indirect lighting.  Set the 'variance' control to '0' so adaptive rendering is disabled.  
-* Render a section of the scene that features high detail, displacement and/or motion blur/DoF.  Look at the image.  Is the detail aliased (i.e. looks like a staircase rather than a smooth line)?  Is the motion trail noisy?  If so increase the max samples parameter in powers of two (1, 2, 4, 8, 16, 32, etc) until the noise resolves to an acceptable level.
+* Render a section of the scene that features high detail, displacement and/or motion blur/DoF.  Look at the image.  Is the detail aliased (i.e. looks like a staircase rather than a smooth line)?  Is the motion trail noisy?  If so increase the max samples parameter in powers of two (1, 2, 4, 8, 16, 32, etc) until the noise resolves to an acceptable level.<br><br>
+Examples:<br><br>
+32 max samples:<br>
+![](https://github.com/jdent02/wiki-images/blob/master/32%20sample%20detail.png)<br><br>
+64 max samples:<br>
+![](https://github.com/jdent02/wiki-images/blob/master/64%20sample%20detail.png)<br>
+At 64 samples the motion blur has lost it's speckled appearance.  This should be an acceptable detail level for the camera rays.
 * Switch to the DirecLighting Integrator, this adds shadows and specular reflection but not indirect lighting.  Update the 'maxSamples' parameter to the number you settled on from the last step.
 * Render a portion of the scene that contains shadow edges or specular highlights.  Are they noisy?  If so increase both the  'numLightSamples' and 'numBxdfSamples' parameters in powers of two until both clean up.  While you can set the light/BXDF parameters to different numbers, often this will create additional noise rather than clean it up.  For all intents the numbers should always be the same.
 * Switch over to the PxrPathTracer and update the 'maxSamples' 'numLightSamples' and 'numBxdfSamples' to the same numbers you had set in the DirectLighting integrator.
