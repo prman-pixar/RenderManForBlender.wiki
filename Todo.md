@@ -10,7 +10,8 @@
 * RIS Bxdf's and pattern nodes 
 * Dupli objects
 * Smoke export
-* Motion Blur (deformation motion blur currently seems to need an armature on the object, though it can be empty. If existing other deformations will affect it as well), Depth of Field, etc
+* Motion Blur
+* Depth of Field
 * Displacement
 * Interactive Rendering (currently requires IT [image tool], which you get from installing the maya tools [version 2016 confirmed works, don't know about others, you don't need to install maya - run the Renderman-NC installer again, when it says there is no new version select 'show all' and install the maya tools)
 * OSL support
