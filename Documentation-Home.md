@@ -54,9 +54,9 @@ Interactive Rendering is rendering mode that allows instant updates to a render 
 # Other Features
 * [[Rendering Particles|particles]]
 * [[Rendering Hair|hair]]
-  - currently hair guides (normal hair) are not rendered unless export hair guides is checked (otherwise only children are rendered). https://github.com/bsavery/PRMan-for-Blender/issues/167#issuecomment-168501662
 * [[Rendering Smoke/Flame|smoke]]
 * [[Object Settings|object_settings]]
 * [[Light Linking|light_linking]]
+* [[Rib Archiving|rib_archiving]]
 * [[OSL|osl]]
 * [[Meta Operators|metaOperators]]
