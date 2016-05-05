@@ -27,7 +27,6 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 <br>
 ####Display Driver####
 <b>It,</b> a specialized viewing software.<br>
-<b>PNG</b>, an image format with web-support and high (lossless) compression.<br>
 <b>TIFF</b>, a standard image data container (format).<br>
 <b>OpenEXR</b>, an standard image container (format) that supports High Dynamic Range values.<br>
 <br>
