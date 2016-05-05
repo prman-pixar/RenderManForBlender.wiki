@@ -80,7 +80,7 @@ An <i>Interactive Rendering </i>mode is also available, and is used to allow pre
 <b>Caustics</b>, displays reflected and refracted light projected towards receiving (diffuse) surfaces.<br>
 <b>Custom</b>, a customized AOV that can contain any combination of passes.<br>
 
-<b>LPE String</b> <i>(string)</i>.  Box used to enter custom AOV variables and arguments (<i>for advanced users</i>).<br>
+<b>LPE String</b> <i>(string)</i>.  Box used to enter custom lpe (light path expression) variables and arguments.  NOTE: Using custom lpe's can be confusing and is an advanced feature.<br>
 <br>
 
 ####Advanced####
