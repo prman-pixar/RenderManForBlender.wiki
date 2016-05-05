@@ -13,7 +13,8 @@ If you are used to [rendering in Blender](https://www.blender.org/manual/render/
 * [[Outputs (AOVs)|outputs]]
 * [[Advanced Settings|advanced_rendering]]
 * [[Exporting , Rendering and Denoising outside of Blender]]
-* [[Path tracing, sampler settings and noise reduction tips]]
+* [[Path tracing, sampler settings and noise reduction tips]]<br><br><br>
+* [[Tutorial: LPE's for Dummies (and the rest of us)]]
 
 <br>
 
