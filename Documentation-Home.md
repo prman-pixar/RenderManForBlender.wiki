@@ -14,7 +14,7 @@ If you are used to [rendering in Blender](https://www.blender.org/manual/render/
 * [[Advanced Settings|advanced_rendering]]
 * [[Exporting , Rendering and Denoising outside of Blender]]
 * [[Path tracing, sampler settings and noise reduction tips]]<br><br><br>
-* [[Tutorial: LPE's for Dummies (and the rest of us)]]
+* [[Tutorial: AOV's and LPE's for Dummies (and the rest of us)]]
 
 <br>
 
