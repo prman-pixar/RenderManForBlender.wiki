@@ -12,7 +12,7 @@
 <b>Pixel Variance</b>, a tolerance value used to determine when to automatically calculate additional samples. A lower value can reduce noise at the cost of more samples and rendering time.<br>
 _Note_ Pixel Variance only applies to adaptive sampling, When pixelvariance is greater than zero, adaptive sampling is enabled.<b>  However, if you set minsamples equal to maxsamples, the sampling is fixed and is no longer adaptive.
 
-<b>Min Samples</b>, used to set a required minimal level of samples for each pixel.  After this limit is reached, adaptive sampling is enabled and the pixel will stop rendering when either the pixel variance value is reached or the max sample count is hit.<br>
+<b>Min Samples</b>, used to set a required minimal level of samples for each pixel.  After this limit is reached, adaptive sampling is enabled and the pixel will stop rendering when either the pixel variance value is reached or the max sample count is hit.  Entering '0' will automatically set the min samples to the square root of the max sample parameter.<br>
 <b>Max Samples</b>, used to limit the maximum amount of samples any pixel may receive.  Rendering will stop at this point even if the pixel variance value is not reached.  if the pixel variance is set to 0 then every pixel will render for this many samples.<br>
 <b>Specular Depth</b>, used to limit the maximum amount of bounces for reflections and refractions.<br> 
 <b>Diffuse Depth</b>, used to limit the maximum allowed bounces for diffuse (dull) light-rays.<br>
