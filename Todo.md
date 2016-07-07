@@ -17,6 +17,7 @@
 * OSL support
 * Test all Geometry type
 * Scene setting presets
+* Renderman Shelf UI
 
 ## Todo
 * More pattern nodes - 21
@@ -28,6 +29,3 @@
 
 ## InProgress
 * RIB archive generation - Ryan 21
-* Custom display driver for blender (needed for interactive rendering directly in blender) - Brian 21
-* Macro System - for custom workflow operators. - Ryan 21
-* Renderman Shelf UI - Wazou 21
