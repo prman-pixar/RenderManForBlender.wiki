@@ -20,8 +20,11 @@ There are render settings that do not belong to any other category or section. T
 <b><i>Properties > Render > Advanced</i></b><br>
 <br><br>
 
-<b>Shading Rate</b> <i>(decimal number)</i>, a value of one will provide near pixel level details as seen from the render camera. Lower values provide additionally finer details and values above one can be useful for faster preview calculations. May be overridden by attributes found in <i>Properties > Object > Shading and Visibility > Override Default Shading Rate</i>.  Please note that in RIS mode, the shading rate mainly affects how an object is tesellated by the renderer, and this typically only comes into play when displacement is used.<br><br>
-
+<b>Shading Rate</b> <i>(float number)</i>, a value of one will provide near pixel level details as seen from the render camera. Lower values provide additionally finer details and values above one can be useful for faster preview calculations. May be overridden by attributes found in <i>Properties > Object > Shading and Visibility > Override Default Shading Rate</i>.  Please note that in RIS mode, the shading rate mainly affects how an object is tesellated by the renderer, and this typically only comes into play when displacement is used.<br><br>
+<b>Cache Sizes</b> <i>(integer)</i>.  these settings control the sizes of several caches Renderman uses while rendering.  Under most situations these do not need to be altered unless errors are being generated.<br><br>
+<b>Dark Falloff</b> <i>(float number)</i>, this feature can potentially speed up rendering by making the integrator spend less time working on darker areas of the image.<br><br>
+<b>Separate Diffuse/Specular Depths</b>, this option only applies to the default Path Tracing integrator.  It causes the renderer to track the number of diffuse or specular ray bounces independently of each other.  This makes the resulting image more realistic, but can also increase render times.<br><br>
+<b>Sample Motion Blur</b>, if this is enabled, Renderman will blur the areas of the image that are moving from frame to frame.  If it is disabled the output image will not be blurred, but the motion will still be calculated and can be output using the dPdtime AOV.  This allows for an image to be blurred in post production.<br><br>
 ####Pixel Filter####
 <b>Gaussian</b>  This filter changes each pixels color by averaging it with the surrounding pixels.  This is a good all around filter to use although it sometimes blurs out fine detail.</i><br>
 <b>Sinc</b>  This filter works to remove high frequency noise while leaving details intact.  Can cause ringing artifacts around high contrast areas though.</i><br>
@@ -43,11 +46,7 @@ There are render settings that do not belong to any other category or section. T
 <b>Horizontal</b>  Render boxes will move across the image one column at a time left to right.<br>
 <br>
 
-####Action####
-<b>Export RIB Only</b>, exports <i>.rib</i> files for the scene but does not render them.  This allows a user to render the file at a later point using the <i>PRMan command line utility</i>.<br>
-<b>Export RIB and Render</b>, exports <i>.rib</i> files for the scene and then runs <i>PRMan</i> to render them.  Depending on the display driver selection, the rendered result will appear in either Blender's image editor or the 'it' viewer.<br>
-<b>RIB Output Path</b> <i>(text, example) </i> //../rib/{blend}_####.rib, where "//" is the path of current blender file. *".."* means go up one folder. *"/rib/"* is a useful subfolder for scene description files. The identifier *{blend}* is conveniently labeled with the matching scene name. The number signs "####" will be replaced by the current animation frame prefixed by zeroes as needed. Alternatively the identifier *$OUT* can be used instead of *"//"*, which is set in the add-on preferences.<br>
-<br>
+
 
 ####Misc####
 <b>Output Stats</b> <i>(enable/disable)</i>, used to print detailed rendering statistics to /<i>(Output Directory)</i>/stats.xml after rendering.  This XML file can be opened with a web browser such as Google Chrome<br>
