@@ -1,15 +1,19 @@
 ## Implemented features
 * PRMan RIS rendering and most geometry export
-* Python based rib generation
+* Python based .rib generation
 * Display via 'it' (framebuffer) or file
+* Render from within Blender or export .rib files for external rendering
 * RIS Integrator Settings loading from Args files
 * Denoise 
 * Render Layers
+* Multilayer EXR output
+* Deep EXR output
 * Physical Camera settings (vignetting, chromatic aberration, etc)
 * Geo Area lights for lamp attachment or surface emission
 * RIS Bxdf's and pattern nodes 
 * Dupli objects
 * Smoke export
+* Hair export
 * Motion Blur
 * Depth of Field
 * Displacement
@@ -18,6 +22,7 @@
 * Test all Geometry type
 * Scene setting presets
 * Renderman Shelf UI
+* RIB archive export
 
 ## Todo
 * More pattern nodes - 21
@@ -25,7 +30,3 @@
 * Settings cleanup
 * Documentation - Anyone who wants to help.
 * Tutorials - Anyone who wants to help.
-
-
-## InProgress
-* RIB archive generation - Ryan 21
