@@ -4,7 +4,9 @@
 * Display via 'it' (framebuffer) or file
 * Render from within Blender or export .rib files for external rendering
 * RIS Integrator Settings loading from Args files
-* Denoise 
+* Denoise
+* Custom AOV and LPE outputs
+* Object groups, light groups and light linking
 * Render Layers
 * Multilayer EXR output
 * Deep EXR output
