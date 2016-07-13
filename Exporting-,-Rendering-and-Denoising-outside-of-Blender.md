@@ -26,4 +26,9 @@ Etc......<br><br>
 * Run the denoiser in batch mode with crossframe denoising on the image sequence:<br>
 "denoise --crossframe -v variance -b on C:/Program Files/Renderman/<i>(name of framelist file)</i>.txt" <i>(without quotes)</i>
 * After the denoiser has run on the images, a new set of image files will be created that have '_filtered' on the end of the filename.  These are the resulting denoised images.<br><br>
+
+#Denoising AOV's#
+The denoiser can also work on color AOV outputs aside from the main RGBA beauty pass (it will not work on data AOV's).  In order for this to work, the output channels have to have specific names relating to the image type they contain.  The exporter will automatically ensure that the channels are named correctly, but you must enable a few options first.  In the render layers panel there is a section for render passes.  You first have to enable the "Use Renderman AOV's" button.  After that you can add additional AOV's to the output file.  Each AOV that is able to be denoised has an option called 'format for denoising'.  Make sure this is enabled.  Once you render out your files, you'll have the main .variance EXR file and another file for your AOV.  Run the denoiser manaully using the steps listed above, but substitute this command instruction instead:<br>
+"denoise --override filterLayersIndependently true -- <i>(image output)</i>.variance.exr <i>(AOV file)</i>.exr"
+
 <i>The steps to use the denoiser are the same for Linux, just use Linux paths in place of the Windows ones.
