@@ -19,7 +19,8 @@ There are render settings that do not belong to any other category or section. T
 #Advanced#
 <b><i>Properties > Render > Advanced</i></b><br>
 <br><br>
-
+<b>Display Update Interval</b>, this determines how often the image is updated when rendering directly to Blender.  Setting this too low may result in slow rendering due to constant disc write activity.  Tip: If using the denoise feature while rendering internally, setting this to a high number will help counteract the slowdowns that come from writing the large EXR files that this mode requires.<br>
+<b>Import AOV's</b>, when rendering into Blender, activating this will attempt to load any extra AOV outputs into the image editor.  This makes them available to the compositor through the image read node.
 <b>Shading Rate</b> <i>(float number)</i>, a value of one will provide near pixel level details as seen from the render camera. Lower values provide additionally finer details and values above one can be useful for faster preview calculations. May be overridden by attributes found in <i>Properties > Object > Shading and Visibility > Override Default Shading Rate</i>.  Please note that in RIS mode, the shading rate mainly affects how an object is tesellated by the renderer, and this typically only comes into play when displacement is used.<br><br>
 <b>Cache Sizes</b> <i>(integer)</i>.  these settings control the sizes of several caches Renderman uses while rendering.  Under most situations these do not need to be altered unless errors are being generated.<br><br>
 <b>Dark Falloff</b> <i>(float number)</i>, this feature can potentially speed up rendering by making the integrator spend less time working on darker areas of the image.<br><br>
@@ -44,6 +45,8 @@ There are render settings that do not belong to any other category or section. T
 <b>Reverse Horizontal</b>  Opposite of <i>Horizontal</i>, lines move from right to left.<br>
 <b>Vertical</b>  Render boxes will move down the image one row at a time top to bottom.<br>
 <b>Horizontal</b>  Render boxes will move across the image one column at a time left to right.<br>
+<i>NOTE:</i>Some render features require specific bucket orders to work correctly.  For instance, recovery will not work with Spiral, Hilbert or Random modes.  A good rule of thumb is to only use Hilbert, Spiral or Random mode if you are rendering to the 'it' viewer. 
+<br>
 <br>
 
 
