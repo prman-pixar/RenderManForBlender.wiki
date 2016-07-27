@@ -28,6 +28,7 @@
 
 ## Todo
 * More pattern nodes - 21
+* More advanced options for external rendering - 21
 * Workflow organization
 * Settings cleanup
 * Documentation - Anyone who wants to help.
