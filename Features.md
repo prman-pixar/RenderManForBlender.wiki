@@ -21,8 +21,6 @@
 * Displacement
 * Interactive Rendering (currently requires IT [image tool], which you get from installing the maya tools [version 2016 confirmed works, don't know about others, you don't need to install maya - run the Renderman-NC installer again, when it says there is no new version select 'show all' and install the maya tools)
 * OSL support
-* Test all Geometry type
-* Scene setting presets
 * Renderman Shelf UI
 * RIB archive export
 
@@ -30,6 +28,7 @@
 * More pattern nodes - 21
 * More advanced options for external rendering - 21
 * Workflow organization
+* Scene setting presets
 * Settings cleanup
 * Documentation - Anyone who wants to help.
 * Tutorials - Anyone who wants to help.
