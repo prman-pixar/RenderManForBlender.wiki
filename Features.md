@@ -27,6 +27,8 @@
 ## Todo
 * More pattern nodes - 21
 * More advanced options for external rendering - 21
+* Light Filters - 21
+* Materials use internal node system - 21
 * Workflow organization
 * Scene setting presets
 * Settings cleanup
