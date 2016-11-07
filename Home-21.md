@@ -1,0 +1,49 @@
+#Introduction#
+This is the home of the PRMan for Blender addon. The addon is a free way to try and learn how to use Pixar's RenderMan rendering software with the Blender animation solution. If you're just getting started, please take a look at the links below.
+* Download and Install the Addon
+* Feedback and Support
+
+#Rendering#
+* Sampling
+* Motion Blur
+* Integrators
+* Outputs
+* Advanced Settings
+* Internal Rendering
+* External Rendering
+
+#Objects#
+* Renderman Objects
+* Object Settings
+
+#Materials#
+* The Node Tree
+* Renderman Materials
+* Textures
+* Displacements
+* Volumes
+
+#Lamps#
+* Adding a light
+* Light Types and Controls
+* Light Filters
+
+#Camera#
+* Camera Options
+* Camera Projections
+* Depth of Field
+
+#IPR (Interactive Rendering)#
+Interactive Rendering is rendering mode that allows instant updates to a render while editing lights, materials. It performs full lighting and shading calculations in real time to give the actual image one would see from rendering.
+* IPR Features
+* Using IPR
+
+#Other Features#
+* Particles
+* Hair
+* Smoke/Flame
+* Light/Object Groups
+* AOV’s/LPE’s
+* Light Linking
+* Rib archives
+* OSL
