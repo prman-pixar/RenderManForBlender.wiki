@@ -1,6 +1,7 @@
 # Welcome to the documentation for PRMan For Blender!
 
 Here you will find:
-* [[Documentation|Documentation Home]]
+* [[Documentation (Version 20.x)|Documentation Home]]
+* [[Documentation (Version 21.x)|Home-21]]
 * [[Tutorials|tutorials]]
 * [[Available and planned features|features]]
