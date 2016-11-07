@@ -4,7 +4,7 @@ This is the home of the PRMan for Blender addon. The addon is a free way to try 
 * Feedback and Support
 
 #Rendering#
-* Sampling
+* [[Sampling|Sampling-21]]
 * Motion Blur
 * Integrators
 * Outputs
