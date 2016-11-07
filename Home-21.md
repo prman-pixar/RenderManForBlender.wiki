@@ -6,7 +6,7 @@ This is the home of the PRMan for Blender addon for Renderman 21.x. The addon is
 #Rendering#
 * [[Sampling|Sampling-21]]
 * Motion Blur
-* Integrators
+* [[Integrators|Integrator Settings 21]]
 * Outputs
 * Advanced Settings
 * Internal Rendering
