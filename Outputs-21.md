@@ -9,5 +9,5 @@ The format for any external rendering is set in the *External Render* panel in t
 * **TIFF**.  This is a compressed range legacy image format.  Unless there is a compelling reason to use this, you’re better off using the EXR output.
 * **IT**.  This is not an image output, per se.  Rather it states that the rendering buffer will be sent to the IT viewing program, which is included with the Renderman download.  Once the image has finished rendering, a number of additional processes can be done in IT before exporting the buffer to a standard image format (such as PNG or TIFF).<br><br><br>
 
-#Tips#
+#Notes#
 Please note that there are no options for setting EXR format or compression here.  The output format setting only applies to the single layer ‘beauty pass’ that is exported with every render.  Multilayer files, however, do have EXR options in the layer tab.  This gives you increased flexibility when creating multiple output files.
