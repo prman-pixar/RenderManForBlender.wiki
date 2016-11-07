@@ -1,5 +1,5 @@
 #Introduction#
-This is the home of the PRMan for Blender addon. The addon is a free way to try and learn how to use Pixar's RenderMan rendering software with the Blender animation solution. If you're just getting started, please take a look at the links below.
+This is the home of the PRMan for Blender addon for Renderman 21.x. The addon is a free way to try and learn how to use Pixar's RenderMan rendering software with the Blender animation solution. If you're just getting started, please take a look at the links below.
 * Download and Install the Addon
 * Feedback and Support
 
