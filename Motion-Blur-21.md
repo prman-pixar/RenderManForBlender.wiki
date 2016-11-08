@@ -2,10 +2,12 @@
 In traditional motion picture photography the shutter is a rotating disc with an opening the size of a given angle. Movements during the shutter open time will blur the exposed image. This feature is essential to making computer generated images appear more realistic.
 <br><br>
 
+![](https://github.com/jdent02/wiki-images/blob/master/Motion%20Blur.PNG)
+
 #Motion Blur Settings#
 <br>
 <b>Motion Blur</b>, <i>enable/disable</i><br>
-<b>Motion Segments</b> is the amount of additional motion snapshots taken during shutter open time. The blurring effect will be a continuous straight movement between the snapshots. Values higher than one allow smoother and very fast rounded motion in the blurred effect. A value of two will create a total of three motion snapshots with two linear segments between them during the shutter's open time.<br>
+<b>Motion Samples</b> is the amount of additional motion snapshots taken during shutter open time. The blurring effect will be a continuous straight movement between the snapshots. Values higher than one allow smoother and very fast rounded motion in the blurred effect. A value of two will create a total of three motion snapshots with two linear segments between them during the shutter's open time.<br>
 <b>Sample Motion Blur</b>: If this is enabled, then the output image will be blurred when objects are moving.  If it is unchecked, the output image will not be blurred, but the motion vectors for any moving objects will still be calculated and available for output as a vector AOV.  This allows for post processing motion blur in a 3rd party application (such as Nuke).<br><br>
 <b>Shutter Timing</b>: This determines the range of the time span the motion blur is sampled from.  Try visualizing frames as existing on a continuous line:<br>
 ![](https://github.com/jdent02/wiki-images/blob/master/Shutter%20Center.png)
