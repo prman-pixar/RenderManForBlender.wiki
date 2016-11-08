@@ -11,8 +11,8 @@ This is the home of the PRMan for Blender addon for Renderman 21.x. The addon is
 * [[Integrators|Integrator Settings-21]]
 * [[Outputs|Outputs-21]]
 * [[Advanced Settings|Advanced Settings-21]]
-* Internal Rendering
-* External Rendering
+* [[Internal Rendering|Internal Rendering-21]]
+* [[External Rendering|External Rendering-21]]
 
 #Objects#
 * Renderman Objects
