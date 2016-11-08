@@ -3,5 +3,5 @@
 Here you will find:
 * [[Documentation (Version 20.x)|Documentation Home]]
 * [[Documentation (Version 21.x) - In Progress|Home-21]]
-* [[Tutorials|tutorials]]
+* [[Tutorials|Tutorials]]
 * [[Available and planned features|features]]
