@@ -1,6 +1,8 @@
 #Introduction#
 <b><i>Why advanced settings?</i></b><br><br>
 There are render settings that do not belong to any other category or section. They provide access to general optimization as well as changing the overall behavior of the rendering process. <br><br>
+
+![](https://github.com/jdent02/wiki-images/blob/master/Advanced%20Settings.PNG)
 #Advanced Settings#
 <b>Shading Rate</b> :  A value of one will provide near pixel level details as seen from the render camera. Lower values provide additionally finer details and values above one can be useful for faster preview calculations. May be overridden by attributes found in <i>Properties > Object > Shading and Visibility > Override Default Shading Rate</i>.  Please note that in RIS mode, the shading rate mainly affects how an object is tesellated by the renderer, and this typically only comes into play when displacement is used.<br><br>
 <b>Cache Sizes</b> :  These settings control the sizes of several caches Renderman uses while rendering.  Under most situations these do not need to be altered unless errors are being generated.<br><br>
