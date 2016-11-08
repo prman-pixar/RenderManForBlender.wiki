@@ -26,7 +26,7 @@ This is the home of the PRMan for Blender addon for Renderman 21.x. The addon is
 * Volumes
 
 #Lamps#
-* Adding a light
+* Adding a Light
 * Light Types and Controls
 * Light Filters
 
