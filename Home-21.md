@@ -19,7 +19,7 @@ This is the home of the PRMan for Blender addon for Renderman 21.x. The addon is
 * Object Settings
 
 #Materials#
-* The Node Tree
+* Adding a New Material
 * Renderman Materials
 * Textures
 * Displacements
