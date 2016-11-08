@@ -1,6 +1,8 @@
 #Introduction#
-The sampling panel controls the appearance and quality of the final render.  It is where you select the rendering integrator and set it’s behavior.
-<br><br>
+The sampling panel controls the appearance and quality of the final render.  It is where you select the rendering integrator and set it’s behavior.<br><br>
+
+
+![](https://github.com/jdent02/wiki-images/blob/master/Sampling.PNG)
 
 
 #Sampling Settings#
