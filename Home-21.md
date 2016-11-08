@@ -12,6 +12,8 @@ This is the home of the PRMan for Blender addon for Renderman 21.x. The addon is
 * [[Advanced Settings|Advanced Settings-21]]
 * [[Internal Rendering|Internal Rendering-21]]
 * [[External Rendering|External Rendering-21]]
+<br><br>
+* [[Path tracing, sampler settings and noise reduction tips|Path tracing, sampler settings and noise reduction tips]]
 
 #Objects#
 * Renderman Objects
