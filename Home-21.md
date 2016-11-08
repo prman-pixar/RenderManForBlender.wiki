@@ -46,6 +46,7 @@ Interactive Rendering is rendering mode that allows instant updates to a render 
 * Smoke/Flame
 * Light/Object Groups
 * AOV’s/LPE’s
+* Sample/Display Filters
 * Light Linking
 * Rib archives
 * OSL
