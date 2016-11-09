@@ -21,7 +21,7 @@ This is the home of the PRMan for Blender addon for Renderman 21.x. The addon is
 
 #Materials#
 * Adding a New Material
-* Renderman Materials
+* [[Renderman Materials|Materials]]
 * Textures
 * Displacements
 * Volumes
