@@ -39,8 +39,7 @@ This is the home of the PRMan for Blender addon for Renderman 21.x. The addon is
 
 #IPR (Interactive Rendering)#
 Interactive Rendering is rendering mode that allows instant updates to a render while editing lights, materials. It performs full lighting and shading calculations in real time to give the actual image one would see from rendering.
-* IPR Features
-* Using IPR
+* IPR Features & Use
 
 #Other Features#
 * Particles
