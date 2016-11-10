@@ -7,9 +7,9 @@ An LPE is a particular type of AOV that allows you to isolate specific light ray
 ## Great!  So what are the downsides?<br>
 Exporting AOV's takes extra memory and can slow down the render a bit as PRMan sorts through it's data to populate the AOV image.<br><br>
 ##How to use custom AOV's<br>
-In the Layers tab, press the button that says 'use Renderman AOV's'.  This will create a new box at the bottom where you can select from a number of Renderman's pre-defined AOV's.  These AOV's cover pretty much any kind of extra information you'd need from a scene.  There is also an option for entering AOV names manually, but this option is geared towards high level users who also have custom integrators. 
+In the Layers tab, press the button that says 'use Renderman AOV's'.  This will create a new box at the bottom where you can select from a number of Renderman's pre-defined AOV's.  These AOV's cover pretty much any kind of extra information you'd need from a scene. 
 ##How to use custom LPE's<br>
-The non-data AOV"s are generated through LPE's.  Each one isolates a particular type of lighting in the output image.  In addition to isolating the type of lighting, you can also isolate particular light or object groups.  This is done with the search boxes at the bottom of the AOV tab.<br><br>
+The non-data AOV"s are generated through LPE's.  Each one isolates a particular type of lighting in the output image.  In addition to isolating the type of lighting, you can also isolate particular light or object groups.  This is done with the search boxes in the layer tab.<br><br>
 If you want to create pass types that aren't covered by the pre-selected options, you can also use the custom dropdown to enter a raw LPE string.  Be careful when doing this, while you won't break anything by entering an invalid LPE, you do need to make sure that you follow the formatting requirements, otherwise you'll be greeted by a blank image<br><br>
 <b>LPE Syntax</b>: The LPE syntax can appear daunting, but it helps to picture the instruction as an order of lighting interactions from left to right.  For instance, take the following LPE:<br><br>
 lpe:CD\<L.\><br><br>
