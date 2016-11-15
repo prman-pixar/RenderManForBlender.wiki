@@ -4,7 +4,7 @@ Rendering internally is the easiest way to turn your 3D scene into an image.  It
 ##Options##
 * *Render, Start IPR and Render Animation*:  These control buttons are pretty self explanatory.  Choosing *render* will start the rendering process.  *Start IPR* will launch an interactive render session, where materials and lighting can be changed in realtime.  *Render Animation* will render out each frame between the *Start Frame* and *End Frame* settings.
 * *Display*:  These options are the same ones used for Cycles or BI renders, and it determines how the ui changes to accomodate the in progress render.
-* *Render To*:  This option determines where the render output is sent.  If it is *Blender* then the renser results will be displayed in the image editor.  Choosing *IT* will send the output to the IT viewer (which will launch automatically).  In both cases the render progression will be displayed in the Blender info header.
+* *Render To*:  This option determines where the render output is sent.  If it is *Blender* then the render results will be displayed in the image editor.  Choosing *IT* will send the output to the IT viewer (which will launch automatically).  In both cases the render progression will be displayed in the Blender info header.
 * *Only Render Selected*:  This option will render the objects that are currently selected in the 3D View.  This is a quick way of previewing part of a scene without having to manage render visibility in the scene outliner.
 * *Denoise Post-Process*:  This enables the Renderman denoiser, which is run on the image after rendering has finished.  Once the denoiser has finished it's processing, the final clean image will be loaded into either the image editor or the IT viewer.<br><br>
 
