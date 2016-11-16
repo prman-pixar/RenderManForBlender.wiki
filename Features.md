@@ -12,6 +12,7 @@
 * Deep EXR output
 * Physical Camera settings (vignetting, chromatic aberration, etc)
 * Geo Area lights for lamp attachment or surface emission
+* Light Filters
 * RIS Bxdf's and pattern nodes 
 * Dupli objects
 * Smoke export
@@ -19,16 +20,14 @@
 * Motion Blur
 * Depth of Field
 * Displacement
-* Interactive Rendering (currently requires IT [image tool], which you get from installing the maya tools [version 2016 confirmed works, don't know about others, you don't need to install maya - run the Renderman-NC installer again, when it says there is no new version select 'show all' and install the maya tools)
+* Interactive Rendering
 * OSL support
 * Renderman Shelf UI
 * RIB archive export
-* More pattern nodes - 21
-* More advanced options for external rendering - 21
-* Materials use internal node system - 21
+* More pattern nodes
+* More advanced options for external rendering
 
 ## Todo
-* Light Filters - 21
 * Workflow organization
 * Scene setting presets
 * Settings cleanup
