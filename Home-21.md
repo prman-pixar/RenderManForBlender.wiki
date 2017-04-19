@@ -51,6 +51,7 @@ Interactive Rendering is rendering mode that allows instant updates to a render 
 * Light Linking
 * Rib archives
 * OSL
+* Baking
 
 # Output File References
 If you have a real burning desire to understand the formatting of the .rib and .alf files that PRMan for Blender outputs, please see below.  A lot of simple problems can be solved when you understand how they work.
