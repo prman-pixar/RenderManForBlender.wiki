@@ -10,7 +10,8 @@ In traditional motion picture photography the shutter is a rotating disc with an
 <b>Motion Samples</b> is the amount of additional motion snapshots taken during shutter open time. The blurring effect will be a continuous straight movement between the snapshots. Values higher than one allow smoother and very fast rounded motion in the blurred effect. A value of two will create a total of three motion snapshots with two linear segments between them during the shutter's open time.<br>
 <b>Sample Motion Blur</b>: If this is enabled, then the output image will be blurred when objects are moving.  If it is unchecked, the output image will not be blurred, but the motion vectors for any moving objects will still be calculated and available for output as a vector AOV.  This allows for post processing motion blur in a 3rd party application (such as Nuke).<br><br>
 <b>Shutter Timing</b>: This determines the range of the time span the motion blur is sampled from.  Try visualizing frames as existing on a continuous line:<br>
-![](https://github.com/jdent02/wiki-images/blob/master/Shutter%20Center.png)
+
+![](https://github.com/jdent02/wiki-images/blob/master/Shutter%20Center.png)<br>
 
 If you set a keyframe (for say, an object transformation) at frame -1 and another at frame +1, then the object will be transitioning between those two keyframes.  When *Frame* is rendered it takes a snapshot of a moment along that line of movement.  To use motion blur we need to tell the renderer where, in regards to that frame marker, we should take the extra time samples that create the blur.<br>
 For ease of this example we will say that the Shutter angle is set to 180 degrees, or half of a frame.<br>
