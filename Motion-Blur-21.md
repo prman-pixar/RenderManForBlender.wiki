@@ -1,10 +1,10 @@
-#Introduction#
+# Introduction
 In traditional motion picture photography the shutter is a rotating disc with an opening the size of a given angle. Movements during the shutter open time will blur the exposed image. This feature is essential to making computer generated images appear more realistic.
 <br><br>
 
 ![](https://github.com/jdent02/wiki-images/blob/master/Motion%20Blur.PNG)
 
-#Motion Blur Settings#
+# Motion Blur Settings
 <br>
 <b>Motion Blur</b>, <i>enable/disable</i><br>
 <b>Motion Samples</b> is the amount of additional motion snapshots taken during shutter open time. The blurring effect will be a continuous straight movement between the snapshots. Values higher than one allow smoother and very fast rounded motion in the blurred effect. A value of two will create a total of three motion snapshots with two linear segments between them during the shutter's open time.<br>
