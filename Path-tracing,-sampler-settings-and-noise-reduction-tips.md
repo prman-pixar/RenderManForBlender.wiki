@@ -1,23 +1,25 @@
-#Introduction#
+# Introduction
 PRMan's RIS mode uses a sophisticated brute force path tracer to render a 2D image from a 3D scene.  While it is much easier to produce high quality images compared to PRMan's historic REYES mode, RIS is often noticeably slower to render due to the high computational requirements for path tracing.  However, there are a number of settings that can be tweaked to optimize the rendering process, so it helps to understand what those settings do and how they affect the results.<br><br>
 
 WARNING: Dry and boring technical discussion below......<br><br>
 
-#Ray Types#
+# Ray Types
 There are several different types of rays used in PRMan depending on what part of the tracing process is being acted on.
 * <i>Camera rays</i>: These are the initial rays sent out from the camera plane into the 3D space.  When you set the min/max number of samples you are controlling how many of these rays will be fired, per pixel, in order to generate the image.  They are one of the most important ray types as they determine how well detail is resolved in the final image, especially when motion blur or defocus effects are used.  They are also the most computationally expensive ray type.
 * <i>Indirect rays</i>: These are the rays that are generated once a camera ray hits an object.  They are then responsible for tracing the light path through the remainder of it's bounces.
 * <i>Light/BXDF rays</i>: When a camera or indirect ray hits a surface, an indirect ray(s) is fired off based on the surface characteristics.  In addition, a second ray(s) will be sent out directly towards a known light source (such as an area lamp).  This ray(s) determines if (and how) that light source directly affects the surface.
 * <i>Diffuse, Specular, Subsurface, Refractive rays</i>: These are specific indirect rays that can be fired from a surface.  Exactly which ray is used depends on material settings as well as sampling options.<br><br>
 
-#Noise#
+# Noise
 Image noise is an unfortunate side effect of the path tracing process.  It occurs when a pixel isn't sampled enough times to account for every possible light path that might affect it.  Sampling every path for every pixel to get a perfectly noise free image is pretty much impossible, so the goal is to reduce the noise to a level where it isn't objectionable.  Of course, what is considered objectionable will vary with what the project goals are.  For instance, film based projects may not mind a little image noise, as it mimics film grain.  Animation, on the other hand, usually requires noise free images, which can be achieved with PRMan's built in denoiser.<br> 
 There are several different sources of noise, and each one can be reduced using certain parameters in the sampler settings.  The following parameter examples use the PxrPathTracer integrator.
 * <i>Aliasing noise, DoF noise and motion blur noise</i>: This noise is caused by an insufficient number of camera rays being traced.
 * <i>Diffuse/Specular/Refraction/Subsurface indirect noise</i>: This noise is caused by insufficient indirect rays being fired for a particular surface type.  this noise is most noticeable in shadowed or indirectly lit areas.
 * <i>Specular highlight/Shadow edge noise</i>: This noise is caused by insufficient light/BXDF samples.
 
-#Reducing Noise#
+## Note: The workflow below is geared towards faster rendering of a still image.  For animations it is best to leave all path settings at 1 and use the pixel variance setting to reduce noise.
+
+# Reducing Noise
 The simplest and most direct way of reducing noise is to increase the max samples parameter to an extremely large value (like 1024 or 2048) and use the 'variance' setting to enable adaptive sampling.  This is not ideal and can lead to long render times if abused.  Camera rays are the most expensive ray to generate, but they themselves are not responsible for many of the noise sources in a scene, so the goal should be to keep the max sample parameter as low as possible and use the indirect and light/BXDF sample parameters to reduce most of the noise.<br><br>
 Take the following images:<br><br>
 ![](https://github.com/jdent02/wiki-images/blob/master/Full%20Render-no%20opto.png)<br><br>
