@@ -4,7 +4,7 @@
 * Display via 'it' (framebuffer) or file
 * Render from within Blender or export .rib files for external rendering
 * RIS Integrator Settings loading from Args files
-* Denoise
+* Denoise (per frame and crossframe)
 * Custom AOV and LPE outputs
 * Object groups, light groups and light linking
 * Render Layers
@@ -15,7 +15,7 @@
 * Light Filters
 * RIS Bxdf's and pattern nodes 
 * Dupli objects
-* Smoke export
+* Smoke/Fire export
 * Hair export
 * Motion Blur
 * Depth of Field
@@ -23,6 +23,8 @@
 * Interactive Rendering
 * OSL support
 * Renderman Shelf UI
+* Renderman Material Presets
+* Baking
 * RIB archive export
 * More pattern nodes
 * More advanced options for external rendering
