@@ -26,6 +26,9 @@ Supporting all the RIS [patterns](https://renderman.pixar.com/resources/current/
 * [[Emissive Geometry|emissive]]
 * [[Volumes|volumes_shading]]
 
+## Videos
+* [Layering PBR Materials with PxrSurface video](https://www.youtube.com/watch?v=0zF3qE1FPMs)
+
 For more information on a specific node please see the [RenderMan documentation](https://renderman.pixar.com/resources/current/RenderMan/risOverview.html) or mouse over a parameter on a node for the tooltips.
 
 <br>
