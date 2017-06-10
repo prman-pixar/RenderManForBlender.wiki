@@ -1,6 +1,7 @@
 The PRMan for Blender add-on works as a bridge between *Pixar's RenderMan* and the *Blender animation software*. RenderMan is free for non-commercial uses. If you want to use it commercially or need more than one license, please contact rendermansales@pixar.com.
 
 <br>
+[Installing and starting RenderMan for Blender Video](https://www.youtube.com/watch?v=-8m6udHf24Y)
 
 #Simple Installation#
 ***For most users***
