@@ -19,7 +19,7 @@ If you are used to [rendering in Blender](https://www.blender.org/manual/render/
 <br>
 
 # Materials
-Supporting all the RIS [patterns](https://renderman.pixar.com/resources/current/RenderMan/risPatterns.html) and [bxdfs](https://renderman.pixar.com/resources/current/RenderMan/risShaders.html) from RenderMan, as nodes in a standard Blender node graph.
+Supporting all the RIS patterns and bxdfs from RenderMan, as nodes in a standard Blender node graph.
 * [[Bxdfs and pattern graphs|pattern_graphs]]
 * [[Textures|textures]]
 * [[Displacements|displacements]]
