@@ -34,7 +34,7 @@ For more information on a specific node please see the [RenderMan documentation]
 <br>
 
 # Lamps
-Standard Blender light types are supported.  Simply translated to the [RenderMan equivalent](https://renderman.pixar.com/resources/current/RenderMan/risLights.html).
+Standard Blender light types are supported. Simply translated to the RenderMan equivalent.
 * [[Adding a light|adding_lights]]
 * [[Light Types|light_types]]
 * [[Light Shaders|light_shaders]]
