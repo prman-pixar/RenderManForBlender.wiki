@@ -42,6 +42,7 @@ Standard Blender light types are supported.  Simply translated to the [RenderMan
 * [[Camera types|camera_types]]
 * [[Depth of Field|dof]]
 * [[Physical Camera|physical_camera]]
+* [[Image Plane|image_plane]]
 
 <br>
 
