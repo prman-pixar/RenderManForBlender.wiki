@@ -47,6 +47,9 @@ Standard Blender light types are supported.  Simply translated to the [RenderMan
 * [[Physical Camera|physical_camera]]
 * [[Image Plane|image_plane]]
 
+## Videos
+* [Primvars, UVSets and Filmic Tonemapper in RenderMan for Blender video](https://www.youtube.com/watch?v=Z4L8ayF674g)
+
 <br>
 
 # Interactive Rendering
