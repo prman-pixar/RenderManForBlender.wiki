@@ -27,7 +27,7 @@ Supporting all the RIS [patterns](https://renderman.pixar.com/resources/current/
 * [[Volumes|volumes_shading]]
 
 ## Videos
-* [Layering PBR Materials with PxrSurface video](https://www.youtube.com/watch?v=0zF3qE1FPMs)
+* [Layering PBR Materials with PxrSurface](https://www.youtube.com/watch?v=0zF3qE1FPMs)
 
 For more information on a specific node please see the [RenderMan documentation](https://renderman.pixar.com/resources/current/RenderMan/risOverview.html) or mouse over a parameter on a node for the tooltips.
 
@@ -48,7 +48,7 @@ Standard Blender light types are supported.  Simply translated to the [RenderMan
 * [[Image Plane|image_plane]]
 
 ## Videos
-* [Primvars, UVSets and Filmic Tonemapper in RenderMan for Blender video](https://www.youtube.com/watch?v=Z4L8ayF674g)
+* [Primvars, UVSets and Filmic Tonemapper in RenderMan for Blender](https://www.youtube.com/watch?v=Z4L8ayF674g)
 
 <br>
 
