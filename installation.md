@@ -2,7 +2,7 @@ The PRMan for Blender add-on works as a bridge between *Pixar's RenderMan* and t
 
 <br>
 
-[Installing and_starting_RenderMan_for_Blender_Video](https://www.youtube.com/watch?v=-8m6udHf24Y)
+[Installing and starting RenderMan for Blender Video](https://www.youtube.com/watch?v=-8m6udHf24Y)
 
 #Simple Installation#
 ***For most users***
