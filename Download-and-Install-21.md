@@ -18,7 +18,7 @@ The PRMan for Blender add-on works as a bridge between *Pixar's RenderMan* and t
 <br>
 
 ###PRMan-for-Blender Add-on###
-<b>[Download this add-on](https://github.com/bsavery/PRMan-for-Blender/archive/master.zip)</b>. This is the only place to find the official RfB release.  Do not download it from anywhere else.<br>
+<b>[Download this add-on](https://github.com/prman-pixar/RenderManForBlender/archive/master.zip)</b>. This is the only place to find the official RfB release.  Do not download it from anywhere else.<br>
 
 <b>Unzip and install the addon folder</b><br>
 
